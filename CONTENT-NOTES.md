@@ -22,7 +22,7 @@ How to change the lists in `src/data`. `npm run build` stops if a file is broken
    - `words`: the meaning
    - `forms`: forms that no rule finds ("struck" → "strike")
    - `ownSentencesOnly`: phrases that often stand together by chance ("get in")
-5. [Update the recordings](VOICE-RECORDINGS.md#update-the-recordings).
+5. After any change of English text, also a deleted one: [update the recordings](VOICE-RECORDINGS.md#update-the-recordings).
 
 ## Decisions
 

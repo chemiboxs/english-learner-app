@@ -1,9 +1,16 @@
 # Voice recordings
 
-**Heart** (American) is a set of recordings: one file per text in `public/voices/heart/`, about 126 MB. **Emma** (British) is
-prepared but not finished, so she is not in the app yet. They are made on a Mac with the free model Kokoro-82M. All other voices come from the device.
+**Heart** (American) is the recorded voice of the app: one file per text in `public/voices/heart/`, about 123 MB. The
+recordings are made on a Mac with the free model Kokoro-82M. All other voices come from the device. **Emma** (British) is
+paused and not in the app.
 
-The file name is calculated from the text. A changed sentence is read by a device voice until it is recorded.
+The file name is calculated from the text. So a changed text needs a new recording, and until then a device voice reads it.
+
+| I want to | Go to |
+| --- | --- |
+| add, change or delete words or phrases | [Update the recordings](#update-the-recordings) |
+| correct a recording with a wrong or extra sound | [A recording sounds wrong](#a-recording-sounds-wrong) |
+| correct a word that is read wrongly | [Fix a pronunciation](#fix-a-pronunciation) |
 
 ## Once on each computer
 
@@ -18,52 +25,94 @@ are free, stay on the computer and are not part of the app.
 
 ## Update the recordings
 
-After adding, changing or removing English words or sentences:
+Do this after every change of English text in `src/data/`. Changes of Ukrainian text need no recordings.
 
-```bash
-npm run voices -- --check        # shows what is missing, changes nothing
-npm run voices                   # records what is missing, for every voice in public/voices
-npm run voices -- --remove-old   # deletes recordings that no text needs
-```
+1. **See what is missing.** Nothing is changed yet:
 
-Every text is recorded, measured and listened to. If something is wrong, it is recorded again with other settings, up to
-four times. What is still doubtful is listed at the end:
+   ```bash
+   npm run voices -- --check
+   ```
 
-```
-Please listen to these 2:
-  heart: cook | heard as "Hooked"
-  emma: egg | extra syllable
-```
+   | You did this | What you see |
+   | --- | --- |
+   | added a phrase | the phrase, and each word in it that is new to the app: words can be tapped and heard |
+   | changed a phrase, even a comma | the new phrase as "not recorded", the earlier one as an old recording |
+   | deleted a phrase | old recordings only |
+   | added a verb or mix-up | its single forms, their sentences and the whole set ("meet, met, met") |
+   | moved a word to another list | nothing |
 
-Forms like "meet, met, met" are not spoken together: `join.mjs` joins the recordings of the single words with a pause.
-If one form sounds wrong, record that word again (`--again "met"`); every set of forms with it is joined again too.
+   If there is much more than you changed, find out why before going on.
 
-Play only these (see "A recording sounds wrong"). Then commit `public/voices` together with the changed words and deploy.
-If `--check` finds many more old or missing recordings than you changed, find out why first.
+2. **Record what is missing.** It takes some seconds per text. Finished recordings are not touched:
+
+   ```bash
+   npm run voices
+   ```
+
+   If you stop it, start it again: it goes on where it was. Record the text shown last after `now:` again with `--again`.
+
+3. **Listen.** Each text is recorded, measured and listened to by the computer, and repeated up to four times if something
+   is wrong. What is still doubtful is listed at the end:
+
+   ```
+   Please listen to these 2:
+     heart: cook | heard as "Hooked"
+     heart: My cat likes milk. | noise before
+   ```
+
+   Play these and all new phrases: `npm run dev`, then Word list → Find any word. Not everything listed is wrong. If
+   something is, see [A recording sounds wrong](#a-recording-sounds-wrong).
+
+4. **Delete the old recordings.** This command only deletes, it does not record:
+
+   ```bash
+   npm run voices -- --remove-old
+   ```
+
+5. **Finish.** `--check` must show `0 not recorded` and `0 old recordings`. Commit `public/voices` together with the changed
+   texts, then `npm run deploy`.
+
+**If you change only `speech` of a verb or mix-up** (how a form is spoken), its set is not found as missing. Join it again
+with the forms as they are written: `npm run voices -- --again "read, read, read"`.
 
 ## A recording sounds wrong
 
-1. **Hear it alone.** This records a trial with every voice in the app, prints the sounds and what is wrong, and writes
-   `scripts/voices/preview/heart.m4a`. The app is not changed.
+1. **Record a trial.** The app is not changed. It prints the sounds and what is wrong, and writes
+   `scripts/voices/preview/heart.m4a`:
 
    ```bash
    npm run voices -- --say "cook"
+   open scripts/voices/preview/heart.m4a
    ```
 
-2. **Is it an extra or missing sound?** See the patterns below. If the trial is fine, record it again for the app:
+2. **The trial sounds right:** record it for the app.
 
    ```bash
-   npm run voices -- --again "cook"                 # every text with this word
-   npm run voices -- --again "cook" --voice heart   # only one voice
+   npm run voices -- --again "Can you cook?"   # only this sentence, written exactly as in the app
+   npm run voices -- --again "cook"            # EVERY text with this word, also the good ones
    ```
 
-3. **Is the word itself said wrongly**, like "close" in "close the door"? See "Fix a pronunciation".
-4. **Look for the same fault in other recordings.** One fault is rarely alone. This only listens and changes nothing:
+3. **The trial sounds wrong too:** recording it again does not help, because the same text always gives the same result.
+   Something must be changed first:
+   - the word is read wrongly, like "close" in "close the door": [Fix a pronunciation](#fix-a-pronunciation)
+   - a sound is extra or missing: [Patterns](#patterns) and [How it works](#how-it-works)
+   - only one phrase is bad: often the quickest way is to word it a little differently
+4. **Listen to the new recordings,** then commit `public/voices` and deploy. If they are worse, and nothing is committed yet,
+   this brings back the recordings of the last commit, and drops everything you recorded again since:
 
    ```bash
-   npm run voices -- --listen --only "cook"         # recordings with this word
-   npm run voices -- --listen --voice heart         # a whole voice, takes hours
+   git restore public/voices
    ```
+
+5. **Look for the same fault in other recordings.** One fault is rarely alone. This only listens and changes nothing:
+
+   ```bash
+   npm run voices -- --listen --only "cook"       # recordings with this word
+   npm run voices -- --listen                     # all recordings, takes hours
+   ```
+
+**Sets of forms** like "meet, met, met" are not spoken together: `join.mjs` joins the recordings of the single words with a
+pause. If one form sounds wrong, correct that word (`--again "met"`): every set with it is joined again too.
 
 ### Patterns
 
@@ -112,15 +161,17 @@ If a fault keeps coming back:
 
 2. Correct it in `scripts/voices/pronunciation.mjs`:
    - `RESPELL`, the easy way: `{ find: /\bSpongeBob\b/g, say: 'Sponge Bob' }`. The learner never sees this spelling.
-   - `SOUNDS`, for words with two pronunciations: replace the printed sounds. Check both voices, their sounds differ.
+   - `SOUNDS`, for words with two pronunciations: replace the printed sounds. American (`a`) and British (`b`) sounds differ.
    - `PAST_READ`: sentences where "read" sounds like "red".
-3. Repeat step 1 until it sounds right. Then record every text with this word again:
+3. Repeat step 1 until it sounds right. Try a sentence with the other meaning too. Then record every text with this word
+   again:
 
    ```bash
    npm run voices -- --again "close"
    ```
 
-4. Commit and deploy. A device that has played the old recording uses the new one from the second time.
+4. Listen, commit `public/voices` and `pronunciation.mjs`, and deploy. A device that has played the old recording uses the
+   new one from the second time.
 
 Always listen to new sentences with: close, excuse, house, lead, live, lives, minute, object, present, read, record, tear,
 use, wind, wound.
@@ -133,7 +184,9 @@ use, wind, wound.
   run `npm run voices -- --voice <name>`. It takes a few hours.
   [List of voices](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)
 
+- **Emma:** her state and the next steps are in `.claude/voice-build/EMMA.md`, only on the Mac where she was started.
+
 ## Limits
 
-GitHub Pages allows 1 GB per site; one voice takes about 126 MB. Git keeps every old version, so record a whole voice
-again only if it is really needed.
+GitHub Pages allows 1 GB per site; one voice takes about 123 MB, 100 new recordings less than 1 MB. Git keeps every old
+version, so record a whole voice again only if it is really needed.

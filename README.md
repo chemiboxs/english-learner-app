@@ -14,7 +14,7 @@ Node 22.12 or newer.
 | `npm run dev` | Starts the app at <http://localhost:3000> |
 | `npm run build` | Checks the types and word lists and builds the app into `dist/` |
 | `npm run deploy` | Builds the app and publishes it in the repository `daily-lingo/daily-lingo.github.io` |
-| `npm run voices` | Records new texts for the voices Heart and Emma |
+| `npm run voices` | Records new and changed texts for the voice Heart |
 
 ## Where things are
 
@@ -25,7 +25,7 @@ Node 22.12 or newer.
 | `src/glossary.json` | Meanings shown when a word in a sentence is tapped |
 | `src/progress/` | Learned words, reviews, weekly summary, progress file |
 | `src/index.css` | Color themes |
-| `public/voices/` | Recordings of Heart and Emma |
+| `public/voices/` | Recordings of the voice Heart |
 
 ## Good to know
 
@@ -40,6 +40,6 @@ Node 22.12 or newer.
 ## More
 
 - [CONTENT-NOTES.md](CONTENT-NOTES.md): how to add or change words and sentences
-- [VOICE-RECORDINGS.md](VOICE-RECORDINGS.md): how to update the recorded voices
+- [VOICE-RECORDINGS.md](VOICE-RECORDINGS.md): how to record new or changed texts and correct a recording
 
 Voices: Kokoro-82M (Apache 2.0). "More in English": Simple English Wiktionary (CC BY-SA).
