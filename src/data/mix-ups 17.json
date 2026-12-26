@@ -1,0 +1,262 @@
+[
+  {
+    "id": "5143",
+    "tip": "Interested — мені цікаво (in...). Interesting — щось цікаве: книжка, фільм.",
+    "words": [
+      {
+        "english": "interested",
+        "ukrainian": "зацікавлений (мені цікаво)",
+        "phrases": [
+          "I'm interested in space.",
+          "Are you interested in music?",
+          "He isn't interested in sports.",
+          "She became interested in animals when she was five."
+        ]
+      },
+      {
+        "english": "interesting",
+        "ukrainian": "цікавий (фільм, книжка)",
+        "phrases": [
+          "This book is very interesting.",
+          "We had an interesting lesson today.",
+          "He told us an interesting story.",
+          "The museum has a lot of interesting things."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5144",
+    "tip": "Excited — я в захваті, не можу дочекатися. Exciting — щось захопливе: гра, поїздка.",
+    "words": [
+      {
+        "english": "excited",
+        "ukrainian": "у захваті, схвильований (я)",
+        "phrases": [
+          "I'm so excited about my birthday!",
+          "The kids are excited because it's snowing.",
+          "She was too excited to sleep.",
+          "The dog gets excited when Dad comes home."
+        ]
+      },
+      {
+        "english": "exciting",
+        "ukrainian": "захопливий (гра, поїздка)",
+        "phrases": [
+          "It was an exciting game.",
+          "I have some exciting news!",
+          "The end of the movie was very exciting.",
+          "We had an exciting trip to the mountains."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5145",
+    "tip": "Good — який? Good book. Well — як? Sing well.",
+    "words": [
+      {
+        "english": "good",
+        "ukrainian": "добрий, хороший",
+        "phrases": [
+          "This is a good book.",
+          "She is good at math.",
+          "Did you have a good day?",
+          "He is a good swimmer."
+        ]
+      },
+      {
+        "english": "well",
+        "ukrainian": "добре (як?)",
+        "phrases": [
+          "She sings very well.",
+          "He speaks English well.",
+          "You did well on the test.",
+          "Penguins can't fly, but they swim well."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5146",
+    "tip": "Hard — важкий; старанно, сильно. Hardly — майже не, ледве. Це не «важко»!",
+    "words": [
+      {
+        "english": "hard",
+        "ukrainian": "важкий, твердий; старанно",
+        "phrases": [
+          "The test was very hard.",
+          "She works hard every day.",
+          "This bread is as hard as a stone.",
+          "It rained hard all night."
+        ]
+      },
+      {
+        "english": "hardly",
+        "ukrainian": "ледве, майже не",
+        "phrases": [
+          "Speak louder, I can hardly hear you.",
+          "She was so tired that she could hardly walk.",
+          "It hardly ever snows here.",
+          "I hardly know him, we met only once."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5147",
+    "tip": "Alone — сам, без інших. Lonely — самотній: сумно, що нікого немає.",
+    "words": [
+      {
+        "english": "alone",
+        "ukrainian": "сам, без інших",
+        "phrases": [
+          "My grandpa lives alone.",
+          "Don't go into the forest alone.",
+          "I did my homework alone, nobody helped me.",
+          "I don't like to walk alone at night."
+        ]
+      },
+      {
+        "english": "lonely",
+        "ukrainian": "самотній (і сумний)",
+        "phrases": [
+          "The lonely dog sat by the door and cried.",
+          "It's a sad story about a lonely bear.",
+          "A lonely old man came to the park every day.",
+          "Call Grandma often, so she doesn't get lonely."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5148",
+    "tip": "Another — ще один або якийсь інший: завжди про одне. Other — інший після the, my або про кілька.",
+    "words": [
+      {
+        "english": "other",
+        "ukrainian": "інший, інші (the other, my other)",
+        "phrases": [
+          "I can't find my other shoe.",
+          "The other children went home.",
+          "One of my cats is black, and the other is white.",
+          "Be kind to other people."
+        ]
+      },
+      {
+        "english": "another",
+        "ukrainian": "ще один; якийсь інший (один)",
+        "phrases": [
+          "Can I have another cookie?",
+          "This glass is dirty, give me another one.",
+          "We waited another hour.",
+          "Let's play another game."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5149",
+    "tip": "For — скільки часу: for two hours. Since — з якого моменту: since Monday.",
+    "words": [
+      {
+        "english": "for",
+        "ukrainian": "протягом (скільки часу)",
+        "phrases": [
+          "We have lived here for ten years.",
+          "I waited for two hours.",
+          "She was sick for a week.",
+          "He has had this bike for three months."
+        ]
+      },
+      {
+        "english": "since",
+        "ukrainian": "з, відтоді (з якого моменту)",
+        "phrases": [
+          "I have been here since Monday.",
+          "It has been raining since morning.",
+          "We have been friends since 2020.",
+          "She has played tennis since she was six."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5150",
+    "tip": "Already — вже зробив. Yet — ще не (not... yet) або «вже?» в кінці запитання.",
+    "words": [
+      {
+        "english": "already",
+        "ukrainian": "вже",
+        "phrases": [
+          "I have already done my homework.",
+          "He is already asleep.",
+          "We have already seen this movie.",
+          "It's already ten o'clock, go to bed!"
+        ]
+      },
+      {
+        "english": "yet",
+        "ukrainian": "ще (не); вже? (у запитанні)",
+        "phrases": [
+          "I haven't finished yet.",
+          "Don't open your eyes yet!",
+          "The cake isn't ready yet.",
+          "She hasn't called me yet."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5151",
+    "tip": "Few — те, що можна порахувати: a few apples. Little — те, що не рахуємо: a little water.",
+    "words": [
+      {
+        "english": "few",
+        "ukrainian": "мало, кілька (можна порахувати)",
+        "phrases": [
+          "I have a few friends at school.",
+          "Only a few people came to the party.",
+          "I'll be back in a few minutes.",
+          "There are a few apples in the bowl."
+        ]
+      },
+      {
+        "english": "little",
+        "ukrainian": "мало, трохи (не можна порахувати)",
+        "phrases": [
+          "Can I have a little water?",
+          "There is only a little milk in the bottle.",
+          "I speak a little English.",
+          "Add a little salt to the soup."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5152",
+    "tip": "Some — «кілька, трохи» у звичайних реченнях. Any — після not і часто в запитаннях.",
+    "words": [
+      {
+        "english": "some",
+        "ukrainian": "кілька, трохи",
+        "phrases": [
+          "I bought some apples.",
+          "There is some juice in the fridge.",
+          "I need some help.",
+          "She gave me some candy."
+        ]
+      },
+      {
+        "english": "any",
+        "ukrainian": "ніякий, жодний (після not); якийсь (у запитанні)",
+        "phrases": [
+          "I don't have any money.",
+          "There isn't any bread at home.",
+          "She doesn't have any brothers.",
+          "We didn't see any animals in the forest."
+        ]
+      }
+    ]
+  }
+]

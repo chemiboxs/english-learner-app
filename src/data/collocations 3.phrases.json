@@ -1,0 +1,368 @@
+[
+  {
+    "id": "2179",
+    "ukrainian": "заводити друзів",
+    "english": "make friends",
+    "phrases": [
+      "It's easy to make friends at camp.",
+      "I want to make friends at my new school.",
+      "She makes friends wherever she goes.",
+      "How did you make friends with him?",
+      "My dog likes to make friends with everyone.",
+      "We made friends on the first day."
+    ]
+  },
+  {
+    "id": "2311",
+    "ukrainian": "близький друг",
+    "english": "close friend",
+    "alternatives": [
+      "good friend"
+    ],
+    "phrases": [
+      "She's a close friend of mine.",
+      "I only told one close friend.",
+      "Tom is a close friend of my brother.",
+      "A close friend always listens to you.",
+      "I invited just a few close friends.",
+      "We've been close friends since first grade."
+    ]
+  },
+  {
+    "id": "2332",
+    "ukrainian": "привітатися",
+    "english": "say hello",
+    "alternatives": [
+      "say hi"
+    ],
+    "phrases": [
+      "Say hello to your grandma for me.",
+      "He didn't even say hello!",
+      "Come and say hello to my cousin.",
+      "The parrot can say hello.",
+      "I just stopped by to say hello.",
+      "She said hello and smiled."
+    ]
+  },
+  {
+    "id": "2331",
+    "ukrainian": "попрощатися",
+    "english": "say goodbye",
+    "alternatives": [
+      "say bye"
+    ],
+    "phrases": [
+      "I don't want to say goodbye.",
+      "Say goodbye to your friends, we're leaving.",
+      "He left and didn't say goodbye.",
+      "It's time to say goodbye.",
+      "We said goodbye at the airport.",
+      "Wait! I didn't say goodbye to the dog!"
+    ]
+  },
+  {
+    "id": "2422",
+    "ukrainian": "вибачитися, попросити вибачення",
+    "english": "say sorry",
+    "alternatives": [
+      "apologize"
+    ],
+    "british": [
+      "apologise"
+    ],
+    "phrases": [
+      "Say sorry to your sister!",
+      "I came to say sorry.",
+      "He never says sorry.",
+      "It's hard to say sorry sometimes.",
+      "She said sorry and gave me a hug.",
+      "You broke it, so you should say sorry."
+    ]
+  },
+  {
+    "id": "2330",
+    "ukrainian": "сказати правду",
+    "english": "tell the truth",
+    "alternatives": [
+      "say the truth"
+    ],
+    "phrases": [
+      "Tell the truth. Did you eat the cake?",
+      "I always tell the truth.",
+      "If you tell the truth, I won't be angry.",
+      "I'm telling the truth!",
+      "He finally told the truth.",
+      "Do you promise to tell the truth?"
+    ]
+  },
+  {
+    "id": "2329",
+    "ukrainian": "збрехати, сказати неправду",
+    "english": "tell a lie",
+    "alternatives": [
+      "lie"
+    ],
+    "phrases": [
+      "I would never tell a lie.",
+      "Don't tell a lie to your mom.",
+      "He told a lie, and everybody found out.",
+      "It's wrong to tell a lie.",
+      "His ears turn red when he tells a lie.",
+      "Have you ever told a lie?"
+    ]
+  },
+  {
+    "id": "2423",
+    "ukrainian": "розповісти жарт",
+    "english": "tell a joke",
+    "phrases": [
+      "Can you tell a joke?",
+      "Tell us a joke!",
+      "Dad told a joke, but nobody laughed.",
+      "He always tells the same joke.",
+      "I want to tell a joke, but I forgot the end.",
+      "She can tell a joke with a serious face."
+    ]
+  },
+  {
+    "id": "2328",
+    "ukrainian": "розповісти історію",
+    "english": "tell a story",
+    "phrases": [
+      "Grandpa, tell us a story!",
+      "He told a scary story by the fire.",
+      "Do you want me to tell a story?",
+      "She can tell a story about anything.",
+      "Every picture tells a story.",
+      "He told a funny story about a goat."
+    ]
+  },
+  {
+    "id": "2211",
+    "ukrainian": "зберігати таємницю",
+    "english": "keep a secret",
+    "alternatives": [
+      "keep the secret"
+    ],
+    "phrases": [
+      "Can your sister keep a secret?",
+      "I can't keep a secret!",
+      "She's really good at keeping secrets.",
+      "Promise me you'll keep it a secret.",
+      "My little brother can never keep a secret.",
+      "He kept the secret for a whole year."
+    ]
+  },
+  {
+    "id": "2424",
+    "ukrainian": "дати обіцянку",
+    "english": "make a promise",
+    "phrases": [
+      "Don't make a promise you can't keep.",
+      "I made a promise to my mom.",
+      "You made a promise!",
+      "Let's make a promise to be friends forever.",
+      "He made a promise and forgot about it.",
+      "I can't make a promise, but I'll try."
+    ]
+  },
+  {
+    "id": "2210",
+    "ukrainian": "дотримати обіцянки",
+    "english": "keep a promise",
+    "alternatives": [
+      "keep your promise",
+      "keep the promise"
+    ],
+    "phrases": [
+      "It's important to keep a promise.",
+      "He always keeps his promises.",
+      "Can you keep a promise?",
+      "I'll keep my promise, you'll see.",
+      "Good friends keep their promises.",
+      "She kept her promise and came back."
+    ]
+  },
+  {
+    "id": "2251",
+    "ukrainian": "порушити обіцянку",
+    "english": "break a promise",
+    "alternatives": [
+      "break your promise"
+    ],
+    "phrases": [
+      "I would never break a promise.",
+      "You broke your promise!",
+      "If you break a promise, people won't trust you.",
+      "Dad never breaks a promise.",
+      "He said he'd come, but he broke his promise.",
+      "Please don't break your promise."
+    ]
+  },
+  {
+    "id": "2326",
+    "ukrainian": "попросити про допомогу",
+    "english": "ask for help",
+    "phrases": [
+      "Don't be afraid to ask for help.",
+      "If it's too heavy, ask for help.",
+      "I asked for help, but nobody heard me.",
+      "She never asks for help.",
+      "It's okay to ask for help.",
+      "Why didn't you ask for help?"
+    ]
+  },
+  {
+    "id": "2327",
+    "ukrainian": "попросити поради",
+    "english": "ask for advice",
+    "phrases": [
+      "Can I ask for your advice?",
+      "She asked for advice about her hair.",
+      "I always ask my sister for advice.",
+      "Why don't you ask for advice?",
+      "He came to me to ask for advice.",
+      "I didn't ask for advice, I asked for ice cream!"
+    ]
+  },
+  {
+    "id": "2203",
+    "ukrainian": "дати пораду, радити",
+    "english": "give advice",
+    "phrases": [
+      "Can you give me some advice?",
+      "My grandma gives the best advice.",
+      "It's easy to give advice.",
+      "He gave me good advice about school.",
+      "Let me give you some advice. Don't touch that!",
+      "She loves to give advice to everyone."
+    ]
+  },
+  {
+    "id": "2425",
+    "ukrainian": "передумати, змінити думку",
+    "english": "change your mind",
+    "phrases": [
+      "Did you change your mind?",
+      "I changed my mind. I want the blue one.",
+      "Call me if you change your mind.",
+      "Nothing can change my mind!",
+      "It's not too late to change your mind.",
+      "She changes her mind every five minutes."
+    ]
+  },
+  {
+    "id": "2426",
+    "ukrainian": "змінити тему розмови",
+    "english": "change the subject",
+    "phrases": [
+      "Don't change the subject!",
+      "I'm bored. Can we change the subject?",
+      "He always changes the subject when I ask about homework.",
+      "Let's change the subject.",
+      "She changed the subject very quickly.",
+      "Nice try, but don't change the subject."
+    ]
+  },
+  {
+    "id": "2219",
+    "ukrainian": "підтримувати зв'язок",
+    "english": "keep in touch",
+    "alternatives": [
+      "stay in touch"
+    ],
+    "phrases": [
+      "Let's keep in touch!",
+      "We keep in touch by phone.",
+      "I hope we'll keep in touch.",
+      "Do you keep in touch with your old friends?",
+      "She moved away, but we kept in touch.",
+      "Bye! Keep in touch!"
+    ]
+  },
+  {
+    "id": "2427",
+    "ukrainian": "посваритися; побитися",
+    "english": "have a fight",
+    "alternatives": [
+      "get into a fight",
+      "have an argument"
+    ],
+    "phrases": [
+      "They had a fight about a toy.",
+      "I don't want to have a fight with you.",
+      "My parents never have fights.",
+      "We had a big fight, but now we're friends again.",
+      "Did you have a fight with your brother?",
+      "The cats are having a fight outside."
+    ]
+  },
+  {
+    "id": "2428",
+    "ukrainian": "насміхатися з, кепкувати з",
+    "english": "make fun of",
+    "phrases": [
+      "Don't make fun of me!",
+      "They made fun of his haircut.",
+      "It's not nice to make fun of people.",
+      "Why do you always make fun of my drawings?",
+      "Nobody will make fun of you.",
+      "He makes fun of everyone, even himself."
+    ]
+  },
+  {
+    "id": "2259",
+    "ukrainian": "триматися за руки",
+    "english": "hold hands",
+    "phrases": [
+      "Hold hands when you cross the road.",
+      "They were holding hands in the park.",
+      "Let's hold hands and make a circle.",
+      "My little sister always wants to hold hands.",
+      "I'm too old to hold hands with my mom!",
+      "Grandma and Grandpa still hold hands."
+    ]
+  },
+  {
+    "id": "2429",
+    "ukrainian": "обійняти когось",
+    "english": "give someone a hug",
+    "alternatives": [
+      "hug someone"
+    ],
+    "phrases": [
+      "Come here and give me a hug!",
+      "She gave him a big hug.",
+      "Go and give your grandma a hug.",
+      "You look sad. Can I give you a hug?",
+      "He gave the dog a hug.",
+      "I gave my dad a hug and said thank you."
+    ]
+  },
+  {
+    "id": "2206",
+    "ukrainian": "дати комусь шанс",
+    "english": "give someone a chance",
+    "phrases": [
+      "Please give me a chance!",
+      "Give him a chance to explain.",
+      "You didn't even give her a chance.",
+      "Please give her a chance to try.",
+      "They gave us a second chance.",
+      "Come on, give me one more chance!"
+    ]
+  },
+  {
+    "id": "2430",
+    "ukrainian": "образити когось, зачепити почуття",
+    "english": "hurt someone's feelings",
+    "phrases": [
+      "I didn't mean to hurt your feelings.",
+      "You hurt her feelings.",
+      "Be nice and don't hurt his feelings.",
+      "That joke really hurt my feelings.",
+      "I didn't want to hurt your feelings, so I said nothing.",
+      "She said sorry because she hurt my feelings."
+    ]
+  }
+]

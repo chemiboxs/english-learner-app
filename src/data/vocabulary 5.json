@@ -1,0 +1,671 @@
+[
+  {
+    "id": "65",
+    "ukrainian": "січень",
+    "english": "January",
+    "phrases": [
+      "We go back to school in January after the winter holidays.",
+      "January is the first month of the year.",
+      "My birthday is in January, so it's always cold!",
+      "It snowed so much last January that our school closed.",
+      "In January everybody says they're going to do more sport.",
+      "We go skiing in the mountains every January."
+    ]
+  },
+  {
+    "id": "66",
+    "ukrainian": "лютий",
+    "english": "February",
+    "phrases": [
+      "February is the shortest month of the year.",
+      "February has 28 days, but sometimes it has 29.",
+      "My sister was born on the last day of February.",
+      "It's still cold in February, and I wear a warm coat.",
+      "The lake is covered with ice in February.",
+      "We're going skiing for a week in February."
+    ]
+  },
+  {
+    "id": "67",
+    "ukrainian": "березень",
+    "english": "March",
+    "phrases": [
+      "March is the first month of spring.",
+      "The snow starts to melt in March.",
+      "It snowed in March, just when we thought winter was over!",
+      "The days start to get longer in March.",
+      "My birthday is in March, and I'm going to be eleven.",
+      "We're moving to a new flat at the end of March."
+    ]
+  },
+  {
+    "id": "68",
+    "ukrainian": "квітень",
+    "english": "April",
+    "phrases": [
+      "People play jokes on each other on the first of April.",
+      "It often rains in April, so take your umbrella.",
+      "It was so warm in April that we ate lunch outside.",
+      "The trees become green in April.",
+      "I have a week off school in April.",
+      "We're going to Paris in April for my mom's birthday."
+    ]
+  },
+  {
+    "id": "69",
+    "ukrainian": "травень",
+    "english": "May",
+    "phrases": [
+      "The last school exams are in May.",
+      "It's usually warm in May, but take a jacket for the evening.",
+      "My brother and I both have our birthdays in May.",
+      "There are flowers everywhere in May, and I can't stop sneezing!",
+      "School finishes at the end of May, so I'm counting the days.",
+      "We planted the tomatoes in May, and now they're huge."
+    ]
+  },
+  {
+    "id": "70",
+    "ukrainian": "червень",
+    "english": "June",
+    "phrases": [
+      "The days are long and warm in June.",
+      "I can't wait for June because then the holidays start!",
+      "We pick strawberries at my grandma's house in June.",
+      "In June it's still light at ten o'clock in the evening.",
+      "My cousin is getting married in June.",
+      "We had our last exam in June and then went to the beach."
+    ]
+  },
+  {
+    "id": "71",
+    "ukrainian": "липень",
+    "english": "July",
+    "phrases": [
+      "My best friend is away for the whole of July.",
+      "It's often very hot in July.",
+      "We don't go to school in July.",
+      "We went to the lake almost every day in July.",
+      "I'm going to summer camp for two weeks in July.",
+      "It was so hot last July that we slept on the balcony."
+    ]
+  },
+  {
+    "id": "72",
+    "ukrainian": "серпень",
+    "english": "August",
+    "phrases": [
+      "August is the last month of summer.",
+      "We always visit my grandparents in the village in August.",
+      "By the end of August, I'm ready to see my friends again.",
+      "The beach is full of people in August, so we go early.",
+      "In August you can see lots of shooting stars.",
+      "We pick apples in my grandmother's garden in August."
+    ]
+  },
+  {
+    "id": "73",
+    "ukrainian": "вересень",
+    "english": "September",
+    "phrases": [
+      "In September we have to buy new books and pens for school.",
+      "The sea is still warm in September, and the beaches are quiet.",
+      "My little sister starts school this September, and she's very excited.",
+      "The new school year starts in September.",
+      "We got a new math teacher in September.",
+      "It was sunny all through September, so we played outside every day."
+    ]
+  },
+  {
+    "id": "74",
+    "ukrainian": "жовтень",
+    "english": "October",
+    "phrases": [
+      "In October the leaves turn yellow and red.",
+      "We have a week off school at the end of October.",
+      "My parents got married in October, twelve years ago.",
+      "Last October we made soup from a huge pumpkin.",
+      "We pick mushrooms in the forest in October.",
+      "It gets colder in October, and I wear a jacket."
+    ]
+  },
+  {
+    "id": "75",
+    "ukrainian": "листопад",
+    "english": "November",
+    "phrases": [
+      "The last leaves fall from the trees in November.",
+      "In November the days are short and dark.",
+      "It often rains in November.",
+      "The first snow sometimes falls in November.",
+      "My birthday is in November, so I never have a party outside.",
+      "We stay at home and play board games on cold November evenings."
+    ]
+  },
+  {
+    "id": "76",
+    "ukrainian": "грудень",
+    "english": "December",
+    "phrases": [
+      "December is the last month of the year.",
+      "I start making a list of presents at the beginning of December.",
+      "It gets dark very early in December.",
+      "We decorate the Christmas tree in December.",
+      "The children hope for snow in December.",
+      "The shops are full of people buying presents in December."
+    ]
+  },
+  {
+    "id": "77",
+    "ukrainian": "весна",
+    "english": "spring",
+    "phrases": [
+      "It's finally spring! We can put our winter coats away.",
+      "Many birds come back in spring.",
+      "I love spring because everything is green again.",
+      "My grandmother plants flowers in her garden every spring.",
+      "In spring it can be warm one day and cold the next.",
+      "We found a nest with three eggs in it last spring."
+    ]
+  },
+  {
+    "id": "78",
+    "ukrainian": "літо",
+    "english": "summer",
+    "phrases": [
+      "Last summer we spent two weeks at my uncle's house by the sea.",
+      "What are you going to do this summer?",
+      "The best thing about summer is that there's no homework!",
+      "I learned to ride a horse at camp in the summer.",
+      "It was the hottest summer that anyone could remember.",
+      "In summer we can play outside until nine in the evening."
+    ]
+  },
+  {
+    "id": "79",
+    "ukrainian": "осінь",
+    "english": "autumn",
+    "alternatives": [
+      "fall"
+    ],
+    "phrases": [
+      "I love jumping in the piles of leaves in autumn.",
+      "It gets dark earlier in autumn, so I have to come home sooner.",
+      "We go back to school in autumn, just when I'm getting used to the holidays.",
+      "My grandpa and I pick mushrooms in the forest every autumn.",
+      "It rained all autumn, and my boots were never dry.",
+      "In autumn the park near our house is full of red and yellow leaves."
+    ]
+  },
+  {
+    "id": "80",
+    "ukrainian": "зима",
+    "english": "winter",
+    "phrases": [
+      "In winter it's very cold and it often snows.",
+      "We go skiing every winter with our family.",
+      "In winter it's already dark when I come home from school.",
+      "Last winter the lake froze, and we went skating on it.",
+      "The trees have no leaves in winter.",
+      "I wear two pairs of socks in winter because my feet are always cold."
+    ]
+  },
+  {
+    "id": "270",
+    "ukrainian": "місяць (як одиниця часу)",
+    "english": "month",
+    "phrases": [
+      "I'm going to camp for a whole month!",
+      "We moved here about a month ago.",
+      "My birthday is at the end of the month.",
+      "Next month I'm getting braces.",
+      "My mom goes to London once a month.",
+      "There's only a month left until summer."
+    ]
+  },
+  {
+    "id": "150",
+    "ukrainian": "кінь",
+    "english": "horse",
+    "phrases": [
+      "I'd love to have my own horse one day.",
+      "We rode a horse along the beach.",
+      "She gave the horse an apple.",
+      "The horse got scared and ran away from us.",
+      "Have you ever ridden a horse?",
+      "A horse can sleep standing up."
+    ]
+  },
+  {
+    "id": "149",
+    "ukrainian": "корова",
+    "english": "cow",
+    "phrases": [
+      "A cow was standing in the middle of the road.",
+      "My grandma has one cow, and it gives lots of milk.",
+      "The cow looked at us and went \"moo\".",
+      "I've never seen a cow this close before.",
+      "We get milk, butter and cheese from cows.",
+      "My little brother is scared of cows because they're so big."
+    ]
+  },
+  {
+    "id": "240",
+    "ukrainian": "свиня",
+    "english": "pig",
+    "phrases": [
+      "Pigs are cleaner and smarter than people think.",
+      "The pigs were lying in the mud and looked very happy.",
+      "The pig ate everything we gave it, even the paper bag!",
+      "One of the little pigs ran away, and we had to catch it.",
+      "You eat like a pig! Use a fork.",
+      "My uncle has two pigs and lots of chickens."
+    ]
+  },
+  {
+    "id": "441",
+    "ukrainian": "вівця",
+    "english": "sheep",
+    "phrases": [
+      "I can't sleep, so I'm counting sheep.",
+      "There were sheep all over the road.",
+      "The sheep all ran away when they saw our dog.",
+      "We get wool from sheep.",
+      "One sheep got lost, and the dog found it.",
+      "Look, that sheep is black!"
+    ]
+  },
+  {
+    "id": "2",
+    "ukrainian": "качка",
+    "english": "duck",
+    "phrases": [
+      "The duck put its head under the water to look for food.",
+      "A mother duck and her babies were crossing the road.",
+      "We fed the duck some grain by the pond.",
+      "A white duck was swimming across the lake.",
+      "Look, that duck has five little ducklings behind it!",
+      "The duck started to quack when we stopped feeding it."
+    ]
+  },
+  {
+    "id": "442",
+    "ukrainian": "курка",
+    "english": "chicken",
+    "alternatives": [
+      "hen"
+    ],
+    "phrases": [
+      "Our chickens give us fresh eggs every day.",
+      "Would you like some more chicken?",
+      "One of the chickens got out of the yard.",
+      "I'd like the chicken with rice, please.",
+      "The dog was running after the chickens.",
+      "I had chicken soup when I was ill."
+    ]
+  },
+  {
+    "id": "151",
+    "ukrainian": "кролик",
+    "english": "rabbit",
+    "alternatives": [
+      "bunny"
+    ],
+    "phrases": [
+      "Our rabbit got out and ate all the lettuce in the garden.",
+      "The rabbit ran away as soon as it saw the dog.",
+      "A white rabbit jumped out of the bush.",
+      "My little brother has a rabbit and feeds it every day.",
+      "Can I hold your rabbit? I'll be really careful.",
+      "My rabbit thumps its foot on the floor when it's scared."
+    ]
+  },
+  {
+    "id": "84",
+    "ukrainian": "миша",
+    "english": "mouse",
+    "phrases": [
+      "There's a mouse in the kitchen! I saw it behind the fridge.",
+      "The cat is running after a mouse.",
+      "The mouse was so small that it went under the door.",
+      "A small gray mouse ran across the kitchen floor.",
+      "My cousin has a pet mouse, and it sleeps in her pocket.",
+      "The mouse ate a piece of cheese."
+    ]
+  },
+  {
+    "id": "115",
+    "ukrainian": "лев",
+    "english": "lion",
+    "phrases": [
+      "A lion sleeps for about twenty hours a day.",
+      "The lion is called the king of the animals.",
+      "We heard the lion roar at the zoo.",
+      "The lion opened its mouth, and we could see all its teeth.",
+      "The baby lions were playing with their mother's tail.",
+      "The lion was sleeping under a tree."
+    ]
+  },
+  {
+    "id": "114",
+    "ukrainian": "тигр",
+    "english": "tiger",
+    "phrases": [
+      "A tiger can eat up to forty kilos of meat in one night.",
+      "The tiger is orange with black stripes.",
+      "The tiger was hiding in the long grass.",
+      "No two tigers have the same stripes.",
+      "The tiger walked up to the glass and looked straight at me.",
+      "A tiger is a very good swimmer, but most cats hate water."
+    ]
+  },
+  {
+    "id": "117",
+    "ukrainian": "мавпа",
+    "english": "monkey",
+    "phrases": [
+      "A monkey stole my sandwich when I wasn't looking.",
+      "The baby monkey was holding on to its mother's back.",
+      "The monkeys at the zoo were throwing fruit at each other.",
+      "The monkey is eating a banana.",
+      "My little brother climbs everything. He's like a monkey!",
+      "A monkey was jumping from tree to tree."
+    ]
+  },
+  {
+    "id": "154",
+    "ukrainian": "слон",
+    "english": "elephant",
+    "phrases": [
+      "The elephant is the biggest animal on land.",
+      "An elephant has a long trunk and big ears.",
+      "The elephant is drinking water from the river.",
+      "The elephant picked up the apple with its trunk.",
+      "We saw a baby elephant at the zoo.",
+      "They say that an elephant never forgets."
+    ]
+  },
+  {
+    "id": "155",
+    "ukrainian": "ведмідь",
+    "english": "bear",
+    "phrases": [
+      "If you ever see a bear, don't run!",
+      "A big brown bear lives in this forest.",
+      "I still have the teddy bear I got when I was born.",
+      "The bear stood up on its back legs and looked around.",
+      "The bears here sleep all winter and wake up in spring.",
+      "The bear is catching fish in the river."
+    ]
+  },
+  {
+    "id": "440",
+    "ukrainian": "жаба",
+    "english": "frog",
+    "alternatives": [
+      "toad"
+    ],
+    "phrases": [
+      "I caught a frog, but it jumped away.",
+      "A frog jumped into my grandpa's boot.",
+      "The princess kissed the frog, but nothing happened.",
+      "A frog was sitting in the middle of the path.",
+      "My brother put a frog in my bed!",
+      "This tiny frog is very poisonous."
+    ]
+  },
+  {
+    "id": "126",
+    "ukrainian": "сонце",
+    "english": "sun",
+    "phrases": [
+      "Don't look straight at the sun. It's bad for your eyes.",
+      "The sun went behind a cloud, and it got cold.",
+      "I sat in the sun for too long, and now my skin is red.",
+      "The Earth goes around the sun once a year.",
+      "The sun was in my eyes, so I couldn't see the ball.",
+      "Come and sit in the sun. It's lovely out here!"
+    ]
+  },
+  {
+    "id": "130",
+    "ukrainian": "дощ",
+    "english": "rain",
+    "phrases": [
+      "The rain stopped and the sun came out.",
+      "We got wet in the rain.",
+      "There was heavy rain last night.",
+      "I like the sound of rain on the roof.",
+      "We stayed at home because of the rain.",
+      "The plants need some rain because the ground is very dry."
+    ]
+  },
+  {
+    "id": "1102",
+    "ukrainian": "сніг",
+    "english": "snow",
+    "phrases": [
+      "Look! Snow!",
+      "The snow is up to my knees.",
+      "The dog loves playing in the snow.",
+      "There was no snow at Christmas.",
+      "Our car got stuck in the snow.",
+      "The snow melted before we got outside."
+    ]
+  },
+  {
+    "id": "260",
+    "ukrainian": "вітер",
+    "english": "wind",
+    "phrases": [
+      "The wind was so strong that I couldn't open the door.",
+      "I love the feeling of the wind in my hair.",
+      "The wind blew all my papers away.",
+      "The cold wind made my eyes water.",
+      "There's no wind today, so we can't fly the kite.",
+      "I could hear the wind all night."
+    ]
+  },
+  {
+    "id": "259",
+    "ukrainian": "хмара",
+    "english": "cloud",
+    "phrases": [
+      "That cloud looks just like a dragon!",
+      "There wasn't a cloud in the sky all week.",
+      "See those dark clouds? It's going to rain.",
+      "The top of the mountain was hidden in clouds.",
+      "The plane went up through the clouds.",
+      "The sun came out from behind a cloud."
+    ]
+  },
+  {
+    "id": "5",
+    "ukrainian": "небо",
+    "english": "sky",
+    "phrases": [
+      "There isn't a single cloud in the sky today.",
+      "The sky turned dark, and then it started to rain.",
+      "The sky was pink and orange when the sun went down.",
+      "Look up at the sky! Can you see that plane?",
+      "On clear nights the sky is full of stars.",
+      "We lay on the grass and looked up at the sky."
+    ]
+  },
+  {
+    "id": "9",
+    "ukrainian": "сонячно",
+    "english": "sunny",
+    "phrases": [
+      "It's too sunny here, so let's sit under the tree.",
+      "It's going to be sunny all week, so let's go camping.",
+      "It was sunny this morning, but now it's raining.",
+      "If it's sunny tomorrow, we'll go to the beach.",
+      "Don't forget your hat. It's really sunny out there.",
+      "When it's sunny outside, I like to ride my bike."
+    ]
+  },
+  {
+    "id": "13",
+    "ukrainian": "літати (у повітрі)",
+    "english": "fly",
+    "phrases": [
+      "Most birds can fly, but penguins can't.",
+      "Planes fly high above the clouds.",
+      "I wish I could fly like a bird.",
+      "We're going to fly to Italy this summer.",
+      "Some birds fly south before winter.",
+      "It took three hours to fly from Kyiv to London."
+    ]
+  },
+  {
+    "id": "420",
+    "ukrainian": "дивитися (на щось)",
+    "english": "look",
+    "phrases": [
+      "Look at that funny dog!",
+      "You look just like your dad.",
+      "Don't look! It's a surprise.",
+      "I looked everywhere, but I couldn't find it.",
+      "That cake looks amazing!",
+      "She looked at me and smiled."
+    ]
+  },
+  {
+    "id": "322",
+    "ukrainian": "знаходити",
+    "english": "find",
+    "phrases": [
+      "I can't find my other glove.",
+      "Guess what I found in the attic!",
+      "Did you find your keys?",
+      "She found ten euros on the street.",
+      "It was hard to find a parking space.",
+      "We found a great place to swim."
+    ]
+  },
+  {
+    "id": "347",
+    "ukrainian": "думати",
+    "english": "think",
+    "phrases": [
+      "I think it's going to rain.",
+      "What do you think of my new haircut?",
+      "I'm thinking about getting a dog.",
+      "Let me think for a minute.",
+      "I think you're right.",
+      "I never thought it would be this hard!"
+    ]
+  },
+  {
+    "id": "411",
+    "ukrainian": "жити",
+    "english": "live",
+    "phrases": [
+      "We live on the fifth floor.",
+      "Do you live near here?",
+      "I used to live in a village.",
+      "How long have you lived here?",
+      "Penguins don't live at the North Pole.",
+      "Who lives in that old house?"
+    ]
+  },
+  {
+    "id": "45",
+    "ukrainian": "швидко; швидкий",
+    "english": "fast",
+    "alternatives": [
+      "quick",
+      "quickly"
+    ],
+    "phrases": [
+      "My brother can run very fast.",
+      "This car is very fast.",
+      "You're speaking too fast, and I can't understand you.",
+      "We took the fast train to the city.",
+      "The river is deep and fast.",
+      "She's the fastest swimmer in our class."
+    ]
+  },
+  {
+    "id": "46",
+    "ukrainian": "повільно; повільний",
+    "english": "slow",
+    "alternatives": [
+      "slowly"
+    ],
+    "phrases": [
+      "The old bus is very slow.",
+      "My computer is slow today.",
+      "Turtles are slow on land.",
+      "He's a slow reader, but he remembers everything.",
+      "The traffic is always slow in the morning.",
+      "I like slow songs more than fast ones."
+    ]
+  },
+  {
+    "id": "300",
+    "ukrainian": "довгий",
+    "english": "long",
+    "phrases": [
+      "It's a long way to the station.",
+      "How long is the film?",
+      "Rapunzel had very long hair.",
+      "It's been a long day, and I'm tired.",
+      "We had to wait a long time for our food.",
+      "That giraffe has such a long tongue!"
+    ]
+  },
+  {
+    "id": "301",
+    "ukrainian": "короткий",
+    "english": "short",
+    "phrases": [
+      "My mom's hair is really short now.",
+      "It's only a short walk from here.",
+      "These pants are too short for you now.",
+      "We had a short break between lessons.",
+      "Can you read us a short story?",
+      "The days are so short in winter."
+    ]
+  },
+  {
+    "id": "475",
+    "ukrainian": "перед; до того як; раніше",
+    "english": "before",
+    "phrases": [
+      "Wash your hands before you eat.",
+      "I've never seen this before.",
+      "Let's go before it gets dark.",
+      "Think before you speak!",
+      "I tidied my room before my friends came.",
+      "Have we met before?"
+    ]
+  },
+  {
+    "id": "1104",
+    "ukrainian": "під",
+    "english": "under",
+    "phrases": [
+      "The cat is under the car.",
+      "I found my sock under the bed.",
+      "We sat under a big umbrella.",
+      "Look under your chair!",
+      "The river goes under the bridge.",
+      "Children under five don't pay."
+    ]
+  },
+  {
+    "id": "490",
+    "ukrainian": "тому що (оскільки, через те що, бо)",
+    "english": "because",
+    "phrases": [
+      "I'm late because I missed the bus.",
+      "Why? Because I said so!",
+      "We couldn't go out because of the rain.",
+      "I like him because he makes me laugh.",
+      "She was crying because she'd lost her cat.",
+      "I didn't buy it because it was too expensive."
+    ]
+  }
+]

@@ -1,0 +1,661 @@
+[
+  {
+    "id": "704",
+    "ukrainian": "квасоля",
+    "english": "beans",
+    "phrases": [
+      "I had beans on toast for lunch.",
+      "I don't really like beans.",
+      "Cook the beans for an hour.",
+      "Jack got some magic beans for his cow.",
+      "Would you like rice and beans?",
+      "We opened a can of beans."
+    ]
+  },
+  {
+    "id": "705",
+    "ukrainian": "капуста",
+    "english": "cabbage",
+    "phrases": [
+      "Something was eating our cabbages!",
+      "My rabbit loves cabbage.",
+      "The whole house smells of cabbage.",
+      "Cut the cabbage into thin pieces.",
+      "This cabbage is as big as my head!",
+      "My grandma puts cabbage in everything."
+    ]
+  },
+  {
+    "id": "939",
+    "ukrainian": "трикутник; трикутний",
+    "english": "triangle",
+    "phrases": [
+      "Draw a triangle and color it red.",
+      "That road sign is a red triangle.",
+      "Cut the sandwiches into triangles.",
+      "The three houses form a triangle.",
+      "The dog has a white triangle on its chest.",
+      "Can you find the biggest triangle in the picture?"
+    ]
+  },
+  {
+    "id": "723",
+    "ukrainian": "перець",
+    "english": "pepper",
+    "phrases": [
+      "Too much pepper makes me sneeze.",
+      "Can you pass the pepper?",
+      "This sauce has a lot of pepper in it.",
+      "Add some salt and pepper.",
+      "No pepper on mine, please.",
+      "The pepper is next to the salt."
+    ]
+  },
+  {
+    "id": "714",
+    "ukrainian": "борошно",
+    "english": "flour",
+    "phrases": [
+      "I got flour all over my clothes.",
+      "We're out of flour, so we can't make pancakes.",
+      "Mix the flour with the eggs.",
+      "How much flour do I need?",
+      "There was flour everywhere after we made pizza.",
+      "Oh no, that's sugar, not flour!"
+    ]
+  },
+  {
+    "id": "721",
+    "ukrainian": "олія",
+    "english": "oil",
+    "phrases": [
+      "The oil is hot. Be careful!",
+      "Fry the onions in a little oil.",
+      "There's oil all over my shirt.",
+      "Do you want oil on your salad?",
+      "We've run out of oil.",
+      "This pizza has too much oil on it."
+    ]
+  },
+  {
+    "id": "607",
+    "ukrainian": "малина",
+    "english": "raspberry",
+    "phrases": [
+      "I ate more raspberries than I put in the basket.",
+      "There's a little bug on that raspberry!",
+      "Raspberry ice cream is my favorite.",
+      "We have raspberry bushes behind the house.",
+      "Would you like some raspberries with your yogurt?",
+      "The raspberries will be ripe in July."
+    ]
+  },
+  {
+    "id": "608",
+    "ukrainian": "лохина",
+    "english": "blueberry",
+    "phrases": [
+      "These blueberries are huge!",
+      "I love blueberry pancakes.",
+      "Can I have a blueberry muffin, please?",
+      "Add some blueberries to your cereal.",
+      "The blueberries turned my teeth blue!",
+      "We froze some blueberries for the winter."
+    ]
+  },
+  {
+    "id": "563",
+    "ukrainian": "гриб",
+    "english": "mushroom",
+    "phrases": [
+      "Don't touch that mushroom! It might be poisonous.",
+      "We picked a whole basket of mushrooms.",
+      "I'd like the pizza with mushrooms, please.",
+      "I don't like mushrooms because they feel strange.",
+      "My grandpa knows which mushrooms are safe to eat.",
+      "Look at this mushroom! It's bigger than my hand."
+    ]
+  },
+  {
+    "id": "656",
+    "ukrainian": "локшина",
+    "english": "noodles",
+    "phrases": [
+      "It's hard to eat noodles with a spoon!",
+      "Just add hot water to the noodles.",
+      "I burned my tongue on the noodles.",
+      "I'll have the noodles with chicken.",
+      "He got noodles all over his shirt.",
+      "These noodles are too spicy for me."
+    ]
+  },
+  {
+    "id": "881",
+    "ukrainian": "десерт",
+    "english": "dessert",
+    "british": [
+      "pudding"
+    ],
+    "phrases": [
+      "What's for dessert?",
+      "I'm too full for dessert.",
+      "Can we have dessert first?",
+      "We had strawberries and cream for dessert.",
+      "No dessert until you finish your dinner!",
+      "My brother always eats my dessert."
+    ]
+  },
+  {
+    "id": "884",
+    "ukrainian": "перекус; легка їжа",
+    "english": "snack",
+    "phrases": [
+      "I usually have a snack in the afternoon.",
+      "Did you bring any snacks for the trip?",
+      "Apples are a good snack for school.",
+      "I always have a snack when I get home.",
+      "Don't eat too many snacks before dinner.",
+      "There's a snack bar next to the pool."
+    ]
+  },
+  {
+    "id": "883",
+    "ukrainian": "страва; посуд",
+    "english": "dish",
+    "phrases": [
+      "This is my grandma's favorite dish.",
+      "Whose turn is it to wash the dishes?",
+      "This is a typical Italian dish.",
+      "I dropped a dish, and it broke.",
+      "It's a very spicy dish.",
+      "We ordered three dishes and shared them."
+    ]
+  },
+  {
+    "id": "713",
+    "ukrainian": "орел",
+    "english": "eagle",
+    "phrases": [
+      "An eagle can see a mouse from very far away.",
+      "Look! Is that an eagle?",
+      "The eagle caught a fish in the lake.",
+      "The eagle's nest is on top of that rock.",
+      "That eagle's wings are huge!",
+      "We watched an eagle flying over the mountains."
+    ]
+  },
+  {
+    "id": "722",
+    "ukrainian": "сова",
+    "english": "owl",
+    "phrases": [
+      "I heard an owl last night.",
+      "Owls can turn their heads almost all the way around.",
+      "Harry Potter has a white owl.",
+      "There's an owl living in that tree.",
+      "The owl flew right over our heads.",
+      "I'm a night owl. I never sleep before midnight!"
+    ]
+  },
+  {
+    "id": "1173",
+    "ukrainian": "чудовисько; монстр",
+    "english": "monster",
+    "phrases": [
+      "There's a monster under my bed!",
+      "I drew a monster with three heads.",
+      "The monster in this story is really friendly.",
+      "He was dressed as a monster for Halloween.",
+      "Do you believe in sea monsters?",
+      "The kids ran away from the monster, laughing."
+    ]
+  },
+  {
+    "id": "712",
+    "ukrainian": "осел",
+    "english": "donkey",
+    "phrases": [
+      "The donkey just stopped and wouldn't move.",
+      "I rode a donkey on the beach.",
+      "The donkey was carrying two big bags.",
+      "That donkey is so noisy!",
+      "Shrek's best friend is a donkey.",
+      "We gave the donkey a carrot."
+    ]
+  },
+  {
+    "id": "744",
+    "ukrainian": "кенгуру",
+    "english": "kangaroo",
+    "phrases": [
+      "A kangaroo can't walk backwards.",
+      "The baby kangaroo was looking out of its mother's pocket.",
+      "We saw a kangaroo next to the road.",
+      "The kangaroo stood up and looked at us.",
+      "That kangaroo is taller than my dad!",
+      "In Australia, there are more kangaroos than people."
+    ]
+  },
+  {
+    "id": "652",
+    "ukrainian": "перо (птаха)",
+    "english": "feather",
+    "phrases": [
+      "I found a blue feather in the park.",
+      "It's as light as a feather!",
+      "There were feathers all over the floor.",
+      "A peacock has beautiful long feathers.",
+      "People used to write with feathers.",
+      "She was wearing a hat with a feather."
+    ]
+  },
+  {
+    "id": "653",
+    "ukrainian": "гніздо",
+    "english": "nest",
+    "phrases": [
+      "Don't touch the nest!",
+      "The nest is full of hungry baby birds.",
+      "The baby bird fell out of its nest.",
+      "We watched them build their nest.",
+      "The nest is empty. They've all flown away.",
+      "There's a wasps' nest under our roof!"
+    ]
+  },
+  {
+    "id": "935",
+    "ukrainian": "коло; круг",
+    "english": "circle",
+    "phrases": [
+      "Everybody sit in a circle.",
+      "Draw a circle around the right answer.",
+      "The dog was running in circles.",
+      "We're walking in circles!",
+      "Cut the paper into a circle.",
+      "They danced in a big circle."
+    ]
+  },
+  {
+    "id": "761",
+    "ukrainian": "кущ",
+    "english": "bush",
+    "phrases": [
+      "The ball went into the bushes.",
+      "There's something moving in that bush!",
+      "We hid behind a bush.",
+      "The cat jumped out of the bush and scared me.",
+      "I tore my shirt on a rose bush.",
+      "These berries grow on small bushes."
+    ]
+  },
+  {
+    "id": "650",
+    "ukrainian": "корінь",
+    "english": "root",
+    "phrases": [
+      "I fell over the root of a tree.",
+      "The tree's roots broke the path.",
+      "Carrots are roots, and we eat them!",
+      "Pull it out by the root, or it'll grow back.",
+      "Some trees have very long roots.",
+      "We sat between the roots of a huge old tree."
+    ]
+  },
+  {
+    "id": "938",
+    "ukrainian": "квадрат; квадратний",
+    "english": "square",
+    "phrases": [
+      "A square has four equal sides.",
+      "Fold the paper into a square.",
+      "The room is small and square.",
+      "There are 64 squares on a chess board.",
+      "We met in the main square.",
+      "I ate just one square of chocolate."
+    ]
+  },
+  {
+    "id": "727",
+    "ukrainian": "грім",
+    "english": "thunder",
+    "phrases": [
+      "Was that thunder?",
+      "There was a loud crash of thunder.",
+      "Our dog barks at the thunder.",
+      "First you see the lightning, then you hear the thunder.",
+      "The thunder woke the baby.",
+      "I love the sound of thunder at night."
+    ]
+  },
+  {
+    "id": "524",
+    "ukrainian": "світанок",
+    "english": "dawn",
+    "phrases": [
+      "We got up at dawn to go fishing.",
+      "The birds outside my window start singing at dawn.",
+      "They walked all night and arrived at dawn.",
+      "It's beautiful by the lake at dawn.",
+      "My uncle is a baker, so he starts work before dawn.",
+      "We left at dawn to miss the traffic."
+    ]
+  },
+  {
+    "id": "920",
+    "ukrainian": "природа",
+    "english": "nature",
+    "phrases": [
+      "I love being out in nature.",
+      "We watched a nature program about whales.",
+      "You have to respect nature.",
+      "We learned about nature on our school trip.",
+      "I'd rather be in nature than in a city.",
+      "It's just nature. Lions have to eat too."
+    ]
+  },
+  {
+    "id": "896",
+    "ukrainian": "подавати; обслуговувати",
+    "english": "serve",
+    "phrases": [
+      "Dinner is served!",
+      "They serve breakfast until ten.",
+      "Serve the soup hot.",
+      "We waited an hour before they served us.",
+      "It serves you right!",
+      "This café serves the best hot chocolate."
+    ]
+  },
+  {
+    "id": "886",
+    "ukrainian": "кип'ятити; варити",
+    "english": "boil",
+    "phrases": [
+      "Boil the water before you make tea.",
+      "How long do you boil an egg?",
+      "Boil the pasta for ten minutes.",
+      "I can't cook, but I can boil water.",
+      "Boil the potatoes until they're soft.",
+      "Don't let the milk boil over."
+    ]
+  },
+  {
+    "id": "887",
+    "ukrainian": "готувати; підготовляти",
+    "english": "prepare",
+    "phrases": [
+      "I didn't prepare for the test.",
+      "We spent all day preparing for the party.",
+      "Can you help me prepare lunch?",
+      "She was prepared for anything.",
+      "Prepare for a surprise!",
+      "They're preparing the room for our guests."
+    ]
+  },
+  {
+    "id": "690",
+    "ukrainian": "доставляти",
+    "english": "deliver",
+    "phrases": [
+      "Do you deliver to this street?",
+      "The pizza was delivered to the wrong house.",
+      "They're delivering our new sofa today.",
+      "My brother delivers newspapers on his bike.",
+      "Can you deliver it before Friday?",
+      "The package was delivered while we were out."
+    ]
+  },
+  {
+    "id": "685",
+    "ukrainian": "горіти; палити",
+    "english": "burn",
+    "phrases": [
+      "I burned my tongue on the soup.",
+      "Something's burning!",
+      "Ouch! I burned my hand.",
+      "The house burned down in the night.",
+      "I burned the toast again.",
+      "The fire was still burning in the morning."
+    ]
+  },
+  {
+    "id": "755",
+    "ukrainian": "трясти",
+    "english": "shake",
+    "phrases": [
+      "Shake the bottle before you open it.",
+      "My hands were shaking.",
+      "He shook his head and walked away.",
+      "The dog shook itself, and we all got wet.",
+      "The whole house shook when the truck went past.",
+      "They shook hands after the match."
+    ]
+  },
+  {
+    "id": "751",
+    "ukrainian": "піднімати",
+    "english": "lift",
+    "alternatives": [
+      "raise"
+    ],
+    "phrases": [
+      "Can you lift me up? I can't see.",
+      "This is too heavy to lift.",
+      "He lifted the car with one hand in the film!",
+      "Lift your feet. I'm cleaning the floor.",
+      "It took four people to lift the piano.",
+      "She lifted the lid and looked inside."
+    ]
+  },
+  {
+    "id": "1151",
+    "ukrainian": "прохолодний; крутий",
+    "english": "cool",
+    "phrases": [
+      "That's so cool!",
+      "It's nice and cool in here.",
+      "I love your jacket. It's really cool.",
+      "The evenings are cool in September.",
+      "My aunt has a cool job.",
+      "Keep the milk in a cool place."
+    ]
+  },
+  {
+    "id": "571",
+    "ukrainian": "схожий",
+    "english": "similar",
+    "alternatives": [
+      "alike"
+    ],
+    "phrases": [
+      "These two words look similar.",
+      "You and your sister sound so similar!",
+      "I had a similar idea.",
+      "Your bag is similar to mine.",
+      "Wolves and dogs are similar, but not the same.",
+      "Something similar happened to me once."
+    ]
+  },
+  {
+    "id": "351",
+    "ukrainian": "космос",
+    "english": "space",
+    "phrases": [
+      "There are billions of stars in space.",
+      "What do astronauts eat in space?",
+      "The first dog in space was called Laika.",
+      "I'd love to go to space one day.",
+      "Nobody can hear you scream in space.",
+      "We watched a film about life in space."
+    ]
+  },
+  {
+    "id": "352",
+    "ukrainian": "планета",
+    "english": "planet",
+    "phrases": [
+      "How many planets are there?",
+      "Mars is called the red planet.",
+      "Jupiter is the biggest planet.",
+      "Is there life on other planets?",
+      "Saturn is the planet with the rings.",
+      "That's not a star. It's a planet!"
+    ]
+  },
+  {
+    "id": "984",
+    "ukrainian": "прибулець; інопланетянин",
+    "english": "alien",
+    "phrases": [
+      "Do you think aliens are real?",
+      "The alien was small and green with one eye.",
+      "We dressed up as aliens for the party.",
+      "What would you say to an alien?",
+      "The aliens landed in the middle of a field.",
+      "In the film, a boy hides an alien in his house."
+    ]
+  },
+  {
+    "id": "943",
+    "ukrainian": "золото; золотий",
+    "english": "gold",
+    "phrases": [
+      "Is that real gold?",
+      "The pirates were looking for gold.",
+      "She won gold at the Olympics!",
+      "He has a gold tooth.",
+      "This old coin is made of gold.",
+      "I'll have the gold one, please."
+    ]
+  },
+  {
+    "id": "944",
+    "ukrainian": "срібло; срібний",
+    "english": "silver",
+    "phrases": [
+      "Is this ring silver or gold?",
+      "We came second and got silver medals.",
+      "My aunt has a silver car.",
+      "She has a little silver bell.",
+      "We only use the silver spoons at Christmas.",
+      "The fish looked silver in the water."
+    ]
+  },
+  {
+    "id": "918",
+    "ukrainian": "деревина; дерево (матеріал); ліс",
+    "english": "wood",
+    "phrases": [
+      "The house is made of wood.",
+      "We need more wood for the fire.",
+      "My grandpa makes toys out of wood.",
+      "We went for a walk in the wood.",
+      "There's an old house in the wood.",
+      "Is this table real wood?"
+    ]
+  },
+  {
+    "id": "848",
+    "ukrainian": "половина",
+    "english": "half",
+    "phrases": [
+      "Do you want half of my sandwich?",
+      "I'll be there in half an hour.",
+      "Cut it in half.",
+      "Half of the class was ill.",
+      "The film starts at half past six.",
+      "I've already finished half of the book."
+    ]
+  },
+  {
+    "id": "849",
+    "ukrainian": "чверть; чверть години",
+    "english": "quarter",
+    "phrases": [
+      "It's a quarter past four.",
+      "See you at a quarter to six.",
+      "Cut the apple into quarters.",
+      "A quarter of my class has a dog.",
+      "I waited for a quarter of an hour.",
+      "There's only a quarter of the pizza left."
+    ]
+  },
+  {
+    "id": "752",
+    "ukrainian": "замовляти",
+    "english": "order",
+    "phrases": [
+      "Are you ready to order?",
+      "We ordered pizza because nobody wanted to cook.",
+      "I ordered it last week, but it hasn't come yet.",
+      "That's not what I ordered.",
+      "I'd like to order a birthday cake.",
+      "We always order too much food."
+    ]
+  },
+  {
+    "id": "559",
+    "ukrainian": "шторм",
+    "english": "storm",
+    "phrases": [
+      "There's a storm coming. Let's go inside!",
+      "The storm broke our fence.",
+      "I couldn't sleep because of the storm.",
+      "All the lights went out during the storm.",
+      "The dog hides under the bed when there's a storm.",
+      "They were at sea when the storm started."
+    ]
+  },
+  {
+    "id": "450",
+    "ukrainian": "груша",
+    "english": "pear",
+    "phrases": [
+      "This pear is too hard. It isn't ripe.",
+      "I'd like a pear instead of an apple.",
+      "The pears are falling off the tree.",
+      "We made a pear cake yesterday.",
+      "The pear was so juicy that I needed a napkin.",
+      "Pears go brown very quickly."
+    ]
+  },
+  {
+    "id": "451",
+    "ukrainian": "персик",
+    "english": "peach",
+    "phrases": [
+      "The peach was so juicy that it ran down my arm.",
+      "Peaches have soft, fuzzy skin.",
+      "Is this a peach or an apricot?",
+      "I planted a peach stone, and a tree grew!",
+      "Would you like a peach? They're really sweet.",
+      "We ate peaches straight from the tree."
+    ]
+  },
+  {
+    "id": "530",
+    "ukrainian": "ставок",
+    "english": "pond",
+    "phrases": [
+      "My little brother fell into the pond.",
+      "The pond is frozen, but don't walk on it.",
+      "We feed the ducks at the pond every Sunday.",
+      "There are some big orange fish in the pond.",
+      "You can hear frogs in the pond at night.",
+      "The ball landed in the middle of the pond."
+    ]
+  },
+  {
+    "id": "531",
+    "ukrainian": "багнюка",
+    "english": "mud",
+    "phrases": [
+      "I fell in the mud on the way to school.",
+      "The dog was covered in mud from head to tail.",
+      "Take off your boots! They're covered in mud.",
+      "The car got stuck in the mud.",
+      "My little sister was making cakes out of mud.",
+      "We slid down the hill in the mud."
+    ]
+  }
+]

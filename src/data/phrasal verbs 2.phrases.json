@@ -1,0 +1,366 @@
+[
+  {
+    "id": "625",
+    "ukrainian": "сідати (в машину, таксі)",
+    "english": "get in",
+    "phrases": [
+      "Get in, I'll drive you home.",
+      "Everybody get in the car!",
+      "The dog doesn't want to get in the car.",
+      "We got in a taxi.",
+      "Hurry up and get in!",
+      "She got in and closed the door."
+    ]
+  },
+  {
+    "id": "626",
+    "ukrainian": "виходити (з машини, таксі); забирайся",
+    "english": "get out",
+    "phrases": [
+      "Get out of the car, please.",
+      "We're here, let's get out.",
+      "Get out of my room!",
+      "He got out and opened the gate.",
+      "The dog wants to get out.",
+      "How do we get out of here?"
+    ]
+  },
+  {
+    "id": "627",
+    "ukrainian": "сідати (в автобус, потяг, літак)",
+    "english": "get on",
+    "phrases": [
+      "We got on the wrong bus!",
+      "Get on the train, it's leaving!",
+      "Where do I get on the bus?",
+      "She got on the plane with a big bag.",
+      "Show your ticket when you get on.",
+      "Three people got on at the last stop."
+    ]
+  },
+  {
+    "id": "628",
+    "ukrainian": "виходити (з автобуса, потяга, літака)",
+    "english": "get off",
+    "phrases": [
+      "We get off at the next stop.",
+      "Where do we get off?",
+      "He got off the train in London.",
+      "Don't get off yet!",
+      "Let people get off first.",
+      "I fell when I got off the bus."
+    ]
+  },
+  {
+    "id": "615",
+    "ukrainian": "шукати (намагатися знайти)",
+    "english": "look for",
+    "alternatives": [
+      "search for"
+    ],
+    "phrases": [
+      "What are you looking for?",
+      "I'm looking for my keys.",
+      "Can you help me look for my phone?",
+      "We looked for the cat everywhere.",
+      "Let's look for shells on the beach.",
+      "I'll look for it tomorrow."
+    ]
+  },
+  {
+    "id": "616",
+    "ukrainian": "дізнатися, з'ясувати",
+    "english": "find out",
+    "phrases": [
+      "How did you find out?",
+      "Let's find out what's inside!",
+      "If Mom finds out, we're in trouble.",
+      "I want to find out who did it.",
+      "We found out that he was lying.",
+      "Did you ever find out her name?"
+    ]
+  },
+  {
+    "id": "640",
+    "ukrainian": "доглядати за",
+    "english": "look after",
+    "alternatives": [
+      "take care of",
+      "care for",
+      "watch"
+    ],
+    "phrases": [
+      "Can you look after my dog?",
+      "I look after my little sister on Fridays.",
+      "Who will look after the plants?",
+      "She looked after me when I was sick.",
+      "Look after yourself!",
+      "A babysitter looks after kids."
+    ]
+  },
+  {
+    "id": "637",
+    "ukrainian": "пошукати (у словнику, в інтернеті)",
+    "english": "look up",
+    "phrases": [
+      "Look it up on your phone.",
+      "I looked up the word, but I still don't get it.",
+      "You can look up the answer online.",
+      "Let's look up the bus times.",
+      "If you don't know, look it up!",
+      "Did you look up how to make a kite?"
+    ]
+  },
+  {
+    "id": "636",
+    "ukrainian": "записати",
+    "english": "write down",
+    "phrases": [
+      "Write down your name, please.",
+      "Write it down so you don't forget.",
+      "I wrote down her number.",
+      "Did you write down the homework?",
+      "Let me write that down.",
+      "She writes down all her dreams."
+    ]
+  },
+  {
+    "id": "2502",
+    "ukrainian": "заповнити (анкету, бланк)",
+    "english": "fill out",
+    "alternatives": [
+      "fill in"
+    ],
+    "phrases": [
+      "Please fill out this form.",
+      "I filled out the form, but I made a mistake.",
+      "Can you help me fill this out?",
+      "You need a pen to fill out the form.",
+      "We have to fill out a lot of papers.",
+      "Fill out both pages."
+    ]
+  },
+  {
+    "id": "2503",
+    "ukrainian": "здати (роботу вчителю)",
+    "english": "hand in",
+    "alternatives": [
+      "turn in"
+    ],
+    "phrases": [
+      "Did you hand in your homework?",
+      "We have to hand in the project on Friday.",
+      "I forgot to hand it in.",
+      "She handed in her test first.",
+      "Hand in your papers, please.",
+      "He always hands in his work late."
+    ]
+  },
+  {
+    "id": "638",
+    "ukrainian": "повернути (комусь)",
+    "english": "give back",
+    "alternatives": [
+      "return"
+    ],
+    "phrases": [
+      "Give it back!",
+      "Give me back my hat!",
+      "I'll give back the book tomorrow.",
+      "He never gave back my game.",
+      "You have to give the money back.",
+      "When will you give back my pencil?"
+    ]
+  },
+  {
+    "id": "641",
+    "ukrainian": "передзвонити",
+    "english": "call back",
+    "phrases": [
+      "I'll call you back in five minutes.",
+      "Can you call back later?",
+      "She didn't call me back.",
+      "Ask him to call back after six.",
+      "He called back right away.",
+      "I'm eating now, I'll call back."
+    ]
+  },
+  {
+    "id": "645",
+    "ukrainian": "іти геть",
+    "english": "go away",
+    "phrases": [
+      "Go away! I want to be alone.",
+      "Go away and leave me alone!",
+      "The rain won't go away.",
+      "Tell your brother to go away.",
+      "My headache finally went away.",
+      "The bee won't go away!"
+    ]
+  },
+  {
+    "id": "2504",
+    "ukrainian": "втекти",
+    "english": "run away",
+    "phrases": [
+      "The cat ran away.",
+      "Don't run away from me!",
+      "When the dog barked, the boys ran away.",
+      "In the story, a girl runs away from home.",
+      "You can't run away from your problems.",
+      "He took my hat and ran away."
+    ]
+  },
+  {
+    "id": "2505",
+    "ukrainian": "впасти (на землю)",
+    "english": "fall down",
+    "alternatives": [
+      "fall over"
+    ],
+    "phrases": [
+      "Be careful, don't fall down!",
+      "I fell down and hurt my knee.",
+      "Did you fall down?",
+      "The baby fell down, but she didn't cry.",
+      "The old tree fell down in the storm.",
+      "If you run on ice, you'll fall down."
+    ]
+  },
+  {
+    "id": "644",
+    "ukrainian": "вирости, подорослішати",
+    "english": "grow up",
+    "phrases": [
+      "What do you want to be when you grow up?",
+      "I grew up in a small town.",
+      "Kids grow up so fast.",
+      "I don't want to grow up!",
+      "When I grow up, I'll have ten dogs.",
+      "She grew up with three brothers."
+    ]
+  },
+  {
+    "id": "2506",
+    "ukrainian": "заспокоїтися",
+    "english": "calm down",
+    "phrases": [
+      "Calm down, everything is fine.",
+      "Please calm down and tell me what happened.",
+      "I need a minute to calm down.",
+      "Calm down! It's just a bug.",
+      "He finally calmed down.",
+      "Music helps me calm down."
+    ]
+  },
+  {
+    "id": "2507",
+    "ukrainian": "розвеселити; не сумуй",
+    "english": "cheer up",
+    "phrases": [
+      "Cheer up! It's not so bad.",
+      "Let's cheer her up with some ice cream.",
+      "I bought him a balloon to cheer him up.",
+      "Come on, cheer up!",
+      "What can I do to cheer you up?",
+      "She cheered up when she saw the puppy."
+    ]
+  },
+  {
+    "id": "2508",
+    "ukrainian": "проводити час, тусуватися",
+    "english": "hang out",
+    "phrases": [
+      "Do you want to hang out after school?",
+      "We hang out at the park.",
+      "I like to hang out with my cousins.",
+      "They were just hanging out at home.",
+      "Let's hang out this weekend.",
+      "Where do you usually hang out?"
+    ]
+  },
+  {
+    "id": "2509",
+    "ukrainian": "ладнати з",
+    "english": "get along with",
+    "british": [
+      "get on with"
+    ],
+    "phrases": [
+      "Do you get along with your sister?",
+      "I get along with everybody.",
+      "My cat doesn't get along with your dog.",
+      "She gets along with her new classmates.",
+      "It's easy to get along with him.",
+      "I didn't get along with Max at first."
+    ]
+  },
+  {
+    "id": "2260",
+    "ukrainian": "зачекай хвилинку; тримайся міцно",
+    "english": "hold on",
+    "alternatives": [
+      "wait",
+      "hang on"
+    ],
+    "phrases": [
+      "Hold on, I'm coming!",
+      "Can you hold on a minute?",
+      "Hold on tight, here we go!",
+      "Hold on, that's not right.",
+      "Hold on to my hand.",
+      "He held on to the rope."
+    ]
+  },
+  {
+    "id": "2510",
+    "ukrainian": "обережно, стережися",
+    "english": "watch out",
+    "alternatives": [
+      "look out",
+      "be careful"
+    ],
+    "phrases": [
+      "Watch out! There's a car!",
+      "Watch out for the dog.",
+      "Watch out, the floor is wet.",
+      "You should watch out for snakes here.",
+      "Watch out! It's hot!",
+      "I told him to watch out, but he fell."
+    ]
+  },
+  {
+    "id": "2511",
+    "ukrainian": "здатися, кинути (спроби)",
+    "english": "give up",
+    "alternatives": [
+      "quit"
+    ],
+    "phrases": [
+      "Don't give up!",
+      "I give up. What's the answer?",
+      "Never give up on your dreams.",
+      "He gave up after five minutes.",
+      "It's too early to give up.",
+      "We're losing, but we won't give up."
+    ]
+  },
+  {
+    "id": "2512",
+    "ukrainian": "продовжувати; відбуватися",
+    "english": "go on",
+    "alternatives": [
+      "continue",
+      "carry on",
+      "keep going"
+    ],
+    "phrases": [
+      "Go on, tell me more!",
+      "What's going on here?",
+      "We can't go on without a map.",
+      "Please go on with your story.",
+      "The movie went on for three hours.",
+      "Go on, don't stop!"
+    ]
+  }
+]

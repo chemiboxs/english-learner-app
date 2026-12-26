@@ -1,0 +1,373 @@
+[
+  {
+    "id": "2027",
+    "ukrainian": "поки що все добре",
+    "english": "so far, so good",
+    "alternatives": [
+      "so far so good"
+    ],
+    "phrases": [
+      "\"How's the new school?\" \"So far, so good.\"",
+      "So far, so good. Let's keep going.",
+      "We've finished half, and so far, so good.",
+      "So far, so good! Nobody has seen us.",
+      "\"Is the cake okay?\" \"So far, so good!\"",
+      "It's my third lesson. So far, so good."
+    ]
+  },
+  {
+    "id": "2151",
+    "ukrainian": "рано чи пізно",
+    "english": "sooner or later",
+    "phrases": [
+      "Sooner or later, they'll find out.",
+      "You'll have to tell her sooner or later.",
+      "Sooner or later, everybody makes a mistake.",
+      "Don't worry, he'll come back sooner or later.",
+      "Sooner or later, the rain will stop.",
+      "We'll find the key sooner or later."
+    ]
+  },
+  {
+    "id": "2033",
+    "ukrainian": "назавжди",
+    "english": "for good",
+    "alternatives": [
+      "forever",
+      "for ever"
+    ],
+    "phrases": [
+      "He left the city for good.",
+      "Are you back for good?",
+      "She stopped eating candy for good.",
+      "The old store closed for good.",
+      "This time I'm quitting for good.",
+      "Is he gone for good?"
+    ]
+  },
+  {
+    "id": "2038",
+    "ukrainian": "спільне (мати щось спільне)",
+    "english": "in common",
+    "phrases": [
+      "We have a lot in common.",
+      "What do you two have in common?",
+      "My brother and I have nothing in common.",
+      "We have one thing in common. We love dogs.",
+      "Cats and tigers have a lot in common.",
+      "They became friends because they had so much in common."
+    ]
+  },
+  {
+    "id": "2169",
+    "ukrainian": "іншими словами",
+    "english": "in other words",
+    "phrases": [
+      "In other words, you forgot.",
+      "In other words, we're lost!",
+      "He said he's busy. In other words, he's not coming.",
+      "In other words, the answer is no.",
+      "So, in other words, you like her?",
+      "She's very careful with money. In other words, no candy."
+    ]
+  },
+  {
+    "id": "2489",
+    "ukrainian": "зрештою, врешті-решт",
+    "english": "in the end",
+    "alternatives": [
+      "finally",
+      "eventually"
+    ],
+    "phrases": [
+      "In the end, we stayed home.",
+      "In the end, everything was fine.",
+      "We looked everywhere and found it in the end.",
+      "It was hard, but I did it in the end.",
+      "What happened in the end?",
+      "In the end, the good guys win."
+    ]
+  },
+  {
+    "id": "2028",
+    "ukrainian": "знову і знову",
+    "english": "over and over again",
+    "alternatives": [
+      "again and again",
+      "over and over"
+    ],
+    "phrases": [
+      "She watches the same movie over and over again.",
+      "He told the same joke over and over again.",
+      "I've told you over and over again!",
+      "I listened to that song over and over again.",
+      "We practiced it over and over again.",
+      "The baby threw the spoon on the floor over and over again."
+    ]
+  },
+  {
+    "id": "2029",
+    "ukrainian": "миттю, дуже швидко",
+    "english": "in no time",
+    "alternatives": [
+      "very quickly",
+      "very fast"
+    ],
+    "phrases": [
+      "We'll be there in no time.",
+      "Dinner will be ready in no time.",
+      "With your help, we'll finish in no time.",
+      "He ate the whole pizza in no time.",
+      "You'll feel better in no time.",
+      "She learned to ski in no time."
+    ]
+  },
+  {
+    "id": "2161",
+    "ukrainian": "особисто, наживо",
+    "english": "in person",
+    "alternatives": [
+      "face to face"
+    ],
+    "phrases": [
+      "I've never met him in person.",
+      "She's even nicer in person.",
+      "I want to say thank you in person.",
+      "Did you see the president in person?",
+      "We talk online, but never in person.",
+      "He's shorter in person."
+    ]
+  },
+  {
+    "id": "2156",
+    "ukrainian": "не працює, несправний (про пристрій)",
+    "english": "out of order",
+    "phrases": [
+      "The elevator is out of order.",
+      "Sorry, this toilet is out of order.",
+      "The sign says \"Out of order.\"",
+      "The coffee machine is out of order again.",
+      "We walked up because the elevator was out of order.",
+      "Half of the games there were out of order."
+    ]
+  },
+  {
+    "id": "2036",
+    "ukrainian": "відповідальний за, головний",
+    "english": "in charge of",
+    "alternatives": [
+      "responsible for"
+    ],
+    "phrases": [
+      "Who's in charge of the music?",
+      "I'm in charge of the snacks.",
+      "She's in charge of our team.",
+      "Mom's out, so I'm in charge of you two!",
+      "He was in charge of the tickets, and he lost them.",
+      "Let's put Anna in charge of the map."
+    ]
+  },
+  {
+    "id": "2490",
+    "ukrainian": "одночасно, водночас",
+    "english": "at the same time",
+    "phrases": [
+      "Don't all talk at the same time!",
+      "I can't eat and sing at the same time.",
+      "We said it at the same time.",
+      "They got to the door at the same time.",
+      "I was happy and sad at the same time.",
+      "Can you walk and read at the same time?"
+    ]
+  },
+  {
+    "id": "2147",
+    "ukrainian": "випадково (пощастило або так склалося)",
+    "english": "by chance",
+    "alternatives": [
+      "by accident",
+      "accidentally"
+    ],
+    "phrases": [
+      "We met by chance on the train.",
+      "I found this place by chance.",
+      "Do you have a pen, by chance?",
+      "He discovered it by chance.",
+      "Nothing happens by chance.",
+      "By chance, we had the same birthday."
+    ]
+  },
+  {
+    "id": "2018",
+    "ukrainian": "краще пізно, ніж ніколи",
+    "english": "better late than never",
+    "phrases": [
+      "You're an hour late! Well, better late than never.",
+      "He said sorry a year later. Better late than never!",
+      "Better late than never, I guess.",
+      "\"Your birthday card came in May!\" \"Better late than never.\"",
+      "I finally cleaned my room. Better late than never.",
+      "Better late than never! Come in and sit down."
+    ]
+  },
+  {
+    "id": "2116",
+    "ukrainian": "краще перестрахуватися",
+    "english": "better safe than sorry",
+    "phrases": [
+      "Wear your helmet. Better safe than sorry.",
+      "I locked both doors. Better safe than sorry!",
+      "Take a jacket, better safe than sorry.",
+      "Let's check it again. Better safe than sorry.",
+      "Better safe than sorry, so I made two copies.",
+      "I know it's only a small boat, but better safe than sorry."
+    ]
+  },
+  {
+    "id": "2168",
+    "ukrainian": "спочатку головне",
+    "english": "first things first",
+    "phrases": [
+      "First things first, where's the bathroom?",
+      "First things first. Wash your hands.",
+      "Okay, first things first, we need a plan.",
+      "First things first, let's eat!",
+      "You can play later. First things first.",
+      "First things first, is everyone okay?"
+    ]
+  },
+  {
+    "id": "2064",
+    "ukrainian": "почувайся як удома",
+    "english": "make yourself at home",
+    "alternatives": [
+      "feel at home"
+    ],
+    "phrases": [
+      "Come in and make yourself at home.",
+      "Make yourself at home, I'll make some tea.",
+      "Please make yourself at home.",
+      "Sit down, make yourself at home.",
+      "The cat came in and made itself at home on my bed.",
+      "He made himself at home and opened the fridge!"
+    ]
+  },
+  {
+    "id": "2040",
+    "ukrainian": "позбутися",
+    "english": "get rid of",
+    "phrases": [
+      "We need to get rid of these old toys.",
+      "How do I get rid of this smell?",
+      "I can't get rid of this cold.",
+      "She got rid of her old bike.",
+      "Let's get rid of the box.",
+      "Did you get rid of the spider?"
+    ]
+  },
+  {
+    "id": "2042",
+    "ukrainian": "з нетерпінням чекати на",
+    "english": "look forward to",
+    "phrases": [
+      "I look forward to the summer.",
+      "I'm really looking forward to your party.",
+      "What do you look forward to most?",
+      "We all look forward to Friday.",
+      "The kids look forward to the trip.",
+      "Are you looking forward to seeing him?"
+    ]
+  },
+  {
+    "id": "2062",
+    "ukrainian": "у гарному настрої",
+    "english": "in a good mood",
+    "alternatives": [
+      "be in a good mood"
+    ],
+    "phrases": [
+      "You're in a good mood today!",
+      "Ask Dad now, he's in a good mood.",
+      "Music puts me in a good mood.",
+      "She woke up in a good mood.",
+      "Why are you in such a good mood?",
+      "I'm always in a good mood on Fridays."
+    ]
+  },
+  {
+    "id": "2063",
+    "ukrainian": "у поганому настрої",
+    "english": "in a bad mood",
+    "alternatives": [
+      "be in a bad mood"
+    ],
+    "phrases": [
+      "Don't talk to him, he's in a bad mood.",
+      "I'm in a bad mood because I lost.",
+      "Why are you in such a bad mood?",
+      "She woke up in a bad mood.",
+      "Rain puts me in a bad mood.",
+      "He can't stay in a bad mood for long."
+    ]
+  },
+  {
+    "id": "2136",
+    "ukrainian": "час летить",
+    "english": "time flies",
+    "phrases": [
+      "Time flies when you're having fun.",
+      "You're eleven already? Time flies!",
+      "Wow, time flies! It's almost dinner.",
+      "Is it really September? Time flies.",
+      "Time flies so fast in summer.",
+      "Grandma always says that time flies."
+    ]
+  },
+  {
+    "id": "2491",
+    "ukrainian": "одного разу, жили-були (початок казки)",
+    "english": "once upon a time",
+    "phrases": [
+      "Once upon a time, there was a princess.",
+      "Once upon a time, a dragon lived in a cave.",
+      "Every fairy tale starts with \"once upon a time.\"",
+      "Once upon a time, there lived a poor boy.",
+      "Once upon a time, there were three bears.",
+      "Once upon a time, people had no phones."
+    ]
+  },
+  {
+    "id": "2067",
+    "ukrainian": "пам'ятати, мати на увазі",
+    "english": "keep in mind",
+    "alternatives": [
+      "bear in mind",
+      "keep something in mind",
+      "remember"
+    ],
+    "phrases": [
+      "Keep in mind that it's a school night.",
+      "Keep in mind that he's only five.",
+      "That's a good idea. I'll keep it in mind.",
+      "Keep in mind that the store closes at six.",
+      "Please keep in mind what I told you.",
+      "Here's one thing to keep in mind."
+    ]
+  },
+  {
+    "id": "2492",
+    "ukrainian": "в останню хвилину",
+    "english": "at the last minute",
+    "alternatives": [
+      "at the last moment"
+    ],
+    "phrases": [
+      "He always does his homework at the last minute.",
+      "She changed her mind at the last minute.",
+      "We got the tickets at the last minute.",
+      "I found my passport at the last minute.",
+      "Don't pack at the last minute!",
+      "The party was canceled at the last minute."
+    ]
+  }
+]

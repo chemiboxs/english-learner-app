@@ -1,0 +1,378 @@
+[
+  {
+    "id": "2513",
+    "ukrainian": "зрозуміти, розібратися",
+    "english": "figure out",
+    "alternatives": [
+      "work out"
+    ],
+    "phrases": [
+      "I can't figure out this puzzle.",
+      "We need to figure out what to do.",
+      "Did you figure out the answer?",
+      "I finally figured it out!",
+      "Can you figure out how it works?",
+      "She figured out the password in a minute."
+    ]
+  },
+  {
+    "id": "2514",
+    "ukrainian": "вигадати (історію, виправдання)",
+    "english": "make up",
+    "alternatives": [
+      "invent",
+      "think up"
+    ],
+    "phrases": [
+      "Did you make up that story?",
+      "Let's make up a song!",
+      "He made up a silly excuse.",
+      "I didn't make it up, it's true!",
+      "Kids love to make up games.",
+      "She makes up stories for her little brother."
+    ]
+  },
+  {
+    "id": "2043",
+    "ukrainian": "придумати (ідею, план)",
+    "english": "come up with",
+    "alternatives": [
+      "think of"
+    ],
+    "phrases": [
+      "We have to come up with a plan.",
+      "Who came up with this idea?",
+      "Can you come up with a name for the puppy?",
+      "She always comes up with great games.",
+      "I can't come up with anything.",
+      "He came up with a funny answer."
+    ]
+  },
+  {
+    "id": "2041",
+    "ukrainian": "не мати більше, вичерпати",
+    "english": "run out of",
+    "phrases": [
+      "We ran out of milk.",
+      "Hurry, we're running out of time!",
+      "Don't run out of water on a hike.",
+      "The car ran out of gas.",
+      "I never run out of ideas.",
+      "What if we run out of food?"
+    ]
+  },
+  {
+    "id": "2049",
+    "ukrainian": "з'явитися, прийти",
+    "english": "show up",
+    "alternatives": [
+      "turn up",
+      "come"
+    ],
+    "phrases": [
+      "He didn't show up.",
+      "What time did she show up?",
+      "Nobody showed up for the game.",
+      "If you don't show up, I'll be sad.",
+      "He always shows up when dinner is ready.",
+      "Do you think they'll show up?"
+    ]
+  },
+  {
+    "id": "2515",
+    "ukrainian": "зламатися (про машину)",
+    "english": "break down",
+    "phrases": [
+      "Our car broke down on the way.",
+      "I hope the bus doesn't break down.",
+      "The elevator broke down again.",
+      "If the car breaks down, we'll walk.",
+      "Old machines often break down.",
+      "The train broke down in the middle of nowhere."
+    ]
+  },
+  {
+    "id": "649",
+    "ukrainian": "тренуватися, займатися спортом",
+    "english": "work out",
+    "alternatives": [
+      "exercise"
+    ],
+    "phrases": [
+      "Dad works out every morning.",
+      "Do you work out?",
+      "She works out at the gym.",
+      "I worked out for an hour, and now I can't move.",
+      "You don't need a gym to work out.",
+      "Let's work out together!"
+    ]
+  },
+  {
+    "id": "2516",
+    "ukrainian": "зіпсувати, наробити помилок",
+    "english": "mess up",
+    "alternatives": [
+      "ruin"
+    ],
+    "phrases": [
+      "Sorry, I messed up.",
+      "Don't mess up my hair!",
+      "I messed up my test.",
+      "Everyone can mess up sometimes.",
+      "He messed up the whole plan.",
+      "Try not to mess it up this time."
+    ]
+  },
+  {
+    "id": "2517",
+    "ukrainian": "встановити, підготувати до роботи",
+    "english": "set up",
+    "phrases": [
+      "Help me set up the tent.",
+      "Did you set up the game?",
+      "We set up the chairs for the show.",
+      "It's easy to set up.",
+      "Can you set up my new phone?",
+      "They set up a lemonade stand."
+    ]
+  },
+  {
+    "id": "2518",
+    "ukrainian": "увійти (в обліковий запис)",
+    "english": "log in",
+    "alternatives": [
+      "sign in",
+      "log on"
+    ],
+    "phrases": [
+      "I can't log in!",
+      "Log in with your email.",
+      "I forgot my password, so I can't log in.",
+      "Did you log in to the game?",
+      "She logged in and checked her messages.",
+      "You have to log in first."
+    ]
+  },
+  {
+    "id": "2519",
+    "ukrainian": "вийти (з облікового запису)",
+    "english": "log out",
+    "alternatives": [
+      "sign out",
+      "log off"
+    ],
+    "phrases": [
+      "Don't forget to log out.",
+      "I logged out by mistake.",
+      "How do I log out?",
+      "Log out before you leave.",
+      "He never logs out of his account.",
+      "Click here to log out."
+    ]
+  },
+  {
+    "id": "2520",
+    "ukrainian": "зареєструватися, записатися",
+    "english": "sign up",
+    "alternatives": [
+      "register"
+    ],
+    "phrases": [
+      "I want to sign up for the swimming club.",
+      "Did you sign up for the trip?",
+      "It's free to sign up.",
+      "She signed up for dance classes.",
+      "You need an email to sign up.",
+      "Who wants to sign up?"
+    ]
+  },
+  {
+    "id": "2521",
+    "ukrainian": "увімкнути в розетку",
+    "english": "plug in",
+    "phrases": [
+      "Did you plug it in?",
+      "Plug in your phone, the battery is low.",
+      "It works better when you plug it in!",
+      "I plugged in the lamp.",
+      "Where can I plug in my laptop?",
+      "Don't plug it in with wet hands."
+    ]
+  },
+  {
+    "id": "2522",
+    "ukrainian": "наздогнати",
+    "english": "catch up with",
+    "alternatives": [
+      "catch up to"
+    ],
+    "phrases": [
+      "Wait! I can't catch up with you.",
+      "Go ahead, I'll catch up with you later.",
+      "She ran fast to catch up with her friends.",
+      "He caught up with us at the corner.",
+      "I missed a week and have to catch up with the class.",
+      "The dog caught up with the bike."
+    ]
+  },
+  {
+    "id": "2523",
+    "ukrainian": "не відставати від",
+    "english": "keep up with",
+    "phrases": [
+      "Slow down, I can't keep up with you!",
+      "He walks so fast that I can't keep up with him.",
+      "It's hard to keep up with my big brother.",
+      "She kept up with the older kids.",
+      "Can you keep up with me?",
+      "I can't keep up with all these messages."
+    ]
+  },
+  {
+    "id": "2524",
+    "ukrainian": "зрештою опинитися, закінчити чимось",
+    "english": "end up",
+    "phrases": [
+      "We got lost and ended up at the beach.",
+      "If you're not careful, you'll end up in the water.",
+      "How did we end up here?",
+      "I ended up doing it myself.",
+      "You'll end up in trouble.",
+      "They ended up as best friends."
+    ]
+  },
+  {
+    "id": "2525",
+    "ukrainian": "рухатися далі, перейти до наступного",
+    "english": "move on",
+    "phrases": [
+      "Let's move on to the next question.",
+      "It's time to move on.",
+      "We lost. Let's move on.",
+      "Can we move on, please?",
+      "He said sorry, and we moved on.",
+      "Finish this page before you move on."
+    ]
+  },
+  {
+    "id": "2526",
+    "ukrainian": "глянути, зацінити",
+    "english": "check out",
+    "alternatives": [
+      "take a look at"
+    ],
+    "phrases": [
+      "Check out my new bike!",
+      "Hey, check this out!",
+      "You should check out this game.",
+      "We checked out the new skate park.",
+      "Let's check out that store.",
+      "Did you check out the video I sent?"
+    ]
+  },
+  {
+    "id": "2527",
+    "ukrainian": "підвезти й висадити",
+    "english": "drop off",
+    "phrases": [
+      "Can you drop me off at school?",
+      "Dad drops off my sister first.",
+      "Can we drop off Grandma at the station?",
+      "Drop me off here, please.",
+      "Mom will drop us off at the party.",
+      "I have to drop off this book at the library."
+    ]
+  },
+  {
+    "id": "2528",
+    "ukrainian": "нарядитися, переодягтися (в костюм)",
+    "english": "dress up",
+    "phrases": [
+      "Let's dress up as pirates!",
+      "Do I have to dress up for the party?",
+      "She dressed up as a cat.",
+      "I love to dress up.",
+      "We dressed up for the theater.",
+      "My dog hates it when I dress him up."
+    ]
+  },
+  {
+    "id": "2529",
+    "ukrainian": "обернутися, розвернутися",
+    "english": "turn around",
+    "phrases": [
+      "Turn around, he's behind you!",
+      "Don't turn around yet, it's a surprise.",
+      "She turned around and smiled.",
+      "We went the wrong way, so turn around.",
+      "Turn around and close your eyes.",
+      "I turned around, and nobody was there."
+    ]
+  },
+  {
+    "id": "2530",
+    "ukrainian": "надути; вибухнути",
+    "english": "blow up",
+    "alternatives": [
+      "inflate",
+      "explode"
+    ],
+    "phrases": [
+      "Can you blow up this balloon?",
+      "We blew up fifty balloons.",
+      "In the movie, the car blew up.",
+      "Don't put that in the microwave, it'll blow up!",
+      "Help me blow up the air mattress.",
+      "The spaceship is going to blow up!"
+    ]
+  },
+  {
+    "id": "2531",
+    "ukrainian": "оговтатися від, пережити",
+    "english": "get over",
+    "alternatives": [
+      "recover from"
+    ],
+    "phrases": [
+      "It took me a week to get over my cold.",
+      "You'll get over it.",
+      "She can't get over losing the game.",
+      "I got over my fear of the dark.",
+      "Get over it, it's just a game!",
+      "Did he get over his flu?"
+    ]
+  },
+  {
+    "id": "2532",
+    "ukrainian": "підвести когось, розчарувати",
+    "english": "let someone down",
+    "alternatives": [
+      "disappoint someone"
+    ],
+    "phrases": [
+      "I won't let you down.",
+      "You let me down!",
+      "She never lets her friends down.",
+      "Don't let the team down.",
+      "I'm sorry I let you down.",
+      "He promised to help, but he let us down."
+    ]
+  },
+  {
+    "id": "2533",
+    "ukrainian": "розраховувати на, покладатися на",
+    "english": "count on",
+    "alternatives": [
+      "rely on",
+      "depend on"
+    ],
+    "phrases": [
+      "You can count on me!",
+      "Can I count on you?",
+      "I'm counting on your help.",
+      "We can always count on Grandma.",
+      "Don't count on good weather.",
+      "She knew she could count on her friends."
+    ]
+  }
+]

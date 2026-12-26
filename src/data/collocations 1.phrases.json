@@ -1,0 +1,391 @@
+[
+  {
+    "id": "2186",
+    "ukrainian": "снідати",
+    "english": "have breakfast",
+    "alternatives": [
+      "eat breakfast"
+    ],
+    "phrases": [
+      "I never have breakfast in bed.",
+      "What time do you have breakfast?",
+      "Let's have breakfast in the garden!",
+      "We had breakfast at a little cafe.",
+      "You can't go to school until you have breakfast.",
+      "Do you want to have breakfast with us?"
+    ]
+  },
+  {
+    "id": "2187",
+    "ukrainian": "обідати",
+    "english": "have lunch",
+    "alternatives": [
+      "eat lunch"
+    ],
+    "phrases": [
+      "We have lunch at school.",
+      "Do you want to have lunch together?",
+      "Where did you have lunch today?",
+      "I'm starving! Can we have lunch now?",
+      "Let's have lunch by the lake.",
+      "She had lunch with her grandpa."
+    ]
+  },
+  {
+    "id": "2188",
+    "ukrainian": "вечеряти",
+    "english": "have dinner",
+    "alternatives": [
+      "eat dinner"
+    ],
+    "phrases": [
+      "We always have dinner at seven.",
+      "Wash your hands before we have dinner.",
+      "Can Max stay and have dinner with us?",
+      "Dad's late, so we'll have dinner without him.",
+      "Let's have dinner outside tonight.",
+      "We had dinner in front of the TV."
+    ]
+  },
+  {
+    "id": "2401",
+    "ukrainian": "перекусити",
+    "english": "have a snack",
+    "alternatives": [
+      "eat a snack",
+      "get a snack"
+    ],
+    "phrases": [
+      "Can I have a snack?",
+      "Let's have a snack before the game.",
+      "I always have a snack after school.",
+      "Don't have a snack now, dinner is almost ready.",
+      "We stopped to have a snack in the park.",
+      "He had a snack at midnight."
+    ]
+  },
+  {
+    "id": "2189",
+    "ukrainian": "приймати душ",
+    "english": "take a shower",
+    "british": [
+      "have a shower"
+    ],
+    "phrases": [
+      "I need to take a shower.",
+      "Did you take a shower this morning?",
+      "Don't take a shower now, there's no hot water!",
+      "I always take a shower after football.",
+      "He sings when he takes a shower.",
+      "Take a shower, you smell like a wet dog!"
+    ]
+  },
+  {
+    "id": "2402",
+    "ukrainian": "чистити зуби",
+    "english": "brush your teeth",
+    "alternatives": [
+      "clean your teeth"
+    ],
+    "phrases": [
+      "Did you brush your teeth?",
+      "Brush your teeth and go to bed.",
+      "Don't forget to brush your teeth!",
+      "You should brush your teeth twice a day.",
+      "I brush my teeth before breakfast.",
+      "He forgot to brush his teeth again."
+    ]
+  },
+  {
+    "id": "2224",
+    "ukrainian": "одягатися (вдягнути одяг)",
+    "english": "get dressed",
+    "phrases": [
+      "Get dressed, we're leaving in five minutes!",
+      "I got dressed in the dark.",
+      "It takes her an hour to get dressed.",
+      "Can your little brother get dressed by himself?",
+      "I'm not ready, I still have to get dressed.",
+      "Hurry up and get dressed!"
+    ]
+  },
+  {
+    "id": "2223",
+    "ukrainian": "готуватися, збиратися",
+    "english": "get ready",
+    "phrases": [
+      "Get ready, the bus is coming!",
+      "I need ten minutes to get ready.",
+      "We have to get ready for the party.",
+      "Get ready for a big surprise!",
+      "She takes forever to get ready.",
+      "Three, two, one... get ready to jump!"
+    ]
+  },
+  {
+    "id": "2403",
+    "ukrainian": "лягати спати",
+    "english": "go to bed",
+    "phrases": [
+      "What time do you go to bed?",
+      "Do I have to go to bed now?",
+      "Go to bed, it's really late.",
+      "I went to bed at nine last night.",
+      "Can I go to bed later on Saturday?",
+      "He was so tired that he went to bed without dinner."
+    ]
+  },
+  {
+    "id": "2404",
+    "ukrainian": "засинати, йти спати",
+    "english": "go to sleep",
+    "alternatives": [
+      "fall asleep",
+      "get to sleep"
+    ],
+    "phrases": [
+      "Turn off the light and go to sleep.",
+      "I can't go to sleep without my teddy bear.",
+      "The baby won't go to sleep.",
+      "Close your eyes and go to sleep.",
+      "I read until I go to sleep.",
+      "Stop talking and go to sleep!"
+    ]
+  },
+  {
+    "id": "2405",
+    "ukrainian": "застелити ліжко",
+    "english": "make the bed",
+    "alternatives": [
+      "make your bed"
+    ],
+    "phrases": [
+      "Don't forget to make the bed.",
+      "I make the bed every morning.",
+      "Who made the bed? It looks great!",
+      "My brother never makes the bed.",
+      "Can you help me make the bed?",
+      "Why make the bed? I'll sleep in it again tonight!"
+    ]
+  },
+  {
+    "id": "2406",
+    "ukrainian": "накрити на стіл",
+    "english": "set the table",
+    "british": [
+      "lay the table"
+    ],
+    "phrases": [
+      "Can you set the table, please?",
+      "It's your turn to set the table.",
+      "I'll cook and you set the table.",
+      "We set the table for six people.",
+      "Dinner's ready! Who's going to set the table?",
+      "I forgot the forks when I set the table."
+    ]
+  },
+  {
+    "id": "2182",
+    "ukrainian": "мити посуд",
+    "english": "do the dishes",
+    "alternatives": [
+      "wash the dishes"
+    ],
+    "british": [
+      "do the washing-up",
+      "wash up"
+    ],
+    "phrases": [
+      "Whose turn is it to do the dishes?",
+      "I hate doing the dishes.",
+      "If you cook, I'll do the dishes.",
+      "Can you do the dishes tonight?",
+      "I'll play with you after I do the dishes.",
+      "Dad does the dishes and sings."
+    ]
+  },
+  {
+    "id": "2407",
+    "ukrainian": "прати (одяг)",
+    "english": "do the laundry",
+    "alternatives": [
+      "do laundry"
+    ],
+    "british": [
+      "do the washing"
+    ],
+    "phrases": [
+      "We need to do the laundry, I have no clean socks!",
+      "Mom does the laundry on Saturdays.",
+      "Can you show me how to do the laundry?",
+      "I did the laundry and everything turned pink.",
+      "Who's going to do the laundry this week?",
+      "It's too much work to do the laundry every day."
+    ]
+  },
+  {
+    "id": "2181",
+    "ukrainian": "робити домашнє завдання",
+    "english": "do your homework",
+    "alternatives": [
+      "do homework"
+    ],
+    "phrases": [
+      "Do your homework before you play.",
+      "Did you do your homework?",
+      "I can't go out, I have to do my homework.",
+      "She does her homework on the bus.",
+      "Who helps you do your homework?",
+      "I did my homework, but the dog ate it!"
+    ]
+  },
+  {
+    "id": "2231",
+    "ukrainian": "ходити за покупками",
+    "english": "go shopping",
+    "phrases": [
+      "Let's go shopping!",
+      "I don't like to go shopping with my sister.",
+      "We have to go shopping, the fridge is empty.",
+      "Do you want to go shopping on Saturday?",
+      "We went shopping for new shoes.",
+      "My aunt loves to go shopping."
+    ]
+  },
+  {
+    "id": "2408",
+    "ukrainian": "піти на прогулянку",
+    "english": "go for a walk",
+    "alternatives": [
+      "take a walk"
+    ],
+    "phrases": [
+      "Let's go for a walk.",
+      "The dog wants to go for a walk.",
+      "Do you want to go for a walk after dinner?",
+      "We went for a walk on the beach.",
+      "It's too cold to go for a walk.",
+      "Grandpa goes for a walk every morning."
+    ]
+  },
+  {
+    "id": "2229",
+    "ukrainian": "дістатися додому, повернутися додому",
+    "english": "get home",
+    "alternatives": [
+      "arrive home"
+    ],
+    "phrases": [
+      "Call me when you get home.",
+      "What time did you get home?",
+      "I'm so hungry! When will we get home?",
+      "It was dark when we got home.",
+      "We can play when I get home from school.",
+      "I got home and there was nobody there."
+    ]
+  },
+  {
+    "id": "2409",
+    "ukrainian": "подрімати вдень",
+    "english": "take a nap",
+    "alternatives": [
+      "have a nap"
+    ],
+    "phrases": [
+      "Grandpa takes a nap after lunch.",
+      "I'm so tired. I need to take a nap.",
+      "Shh! The baby is taking a nap.",
+      "The cat found a sunny place to take a nap.",
+      "Why don't you take a nap before the party?",
+      "I'm not a baby, I don't take naps!"
+    ]
+  },
+  {
+    "id": "2196",
+    "ukrainian": "зробити перерву",
+    "english": "take a break",
+    "alternatives": [
+      "have a break"
+    ],
+    "phrases": [
+      "Let's take a break.",
+      "You've worked hard. Take a break!",
+      "Can we take a break? My legs hurt.",
+      "We took a break and ate some cookies.",
+      "Take a break from your phone.",
+      "I need to take a break from math."
+    ]
+  },
+  {
+    "id": "2342",
+    "ukrainian": "дивитися телевізор",
+    "english": "watch TV",
+    "alternatives": [
+      "watch television"
+    ],
+    "phrases": [
+      "Can I watch TV now?",
+      "We watch TV on the couch.",
+      "You can't watch TV all day!",
+      "I watched TV until ten.",
+      "Do you watch TV while you eat?",
+      "There's nothing to do. Let's watch TV."
+    ]
+  },
+  {
+    "id": "2345",
+    "ukrainian": "слухати музику",
+    "english": "listen to music",
+    "phrases": [
+      "I listen to music on the bus.",
+      "Do you listen to music when you study?",
+      "She likes to listen to music in bed.",
+      "Let's listen to music and dance!",
+      "He can't hear you, he's listening to music.",
+      "What do you do to relax? I listen to music."
+    ]
+  },
+  {
+    "id": "2410",
+    "ukrainian": "запізнюватися",
+    "english": "be late",
+    "phrases": [
+      "Run, or we'll be late!",
+      "Don't be late for school.",
+      "Sorry I'm late, I missed the bus.",
+      "The train is always late.",
+      "You can't be late for your own birthday party!",
+      "I don't want to be late again."
+    ]
+  },
+  {
+    "id": "2228",
+    "ukrainian": "втомлюватися",
+    "english": "get tired",
+    "phrases": [
+      "Do you ever get tired?",
+      "My legs got tired after the long walk.",
+      "If you get tired, we can stop.",
+      "The baby cries when she gets tired.",
+      "I never get tired of pizza.",
+      "We played until we got tired."
+    ]
+  },
+  {
+    "id": "2411",
+    "ukrainian": "поставити будильник",
+    "english": "set an alarm",
+    "alternatives": [
+      "set the alarm",
+      "set your alarm"
+    ],
+    "phrases": [
+      "Did you set an alarm?",
+      "I set an alarm for seven o'clock.",
+      "Set an alarm so we don't miss the train.",
+      "I forgot to set an alarm and slept until ten!",
+      "Can you set an alarm on your phone?",
+      "You don't have to set an alarm on Sunday."
+    ]
+  }
+]

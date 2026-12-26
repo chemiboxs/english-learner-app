@@ -1,0 +1,698 @@
+[
+  {
+    "id": "107",
+    "ukrainian": "серйозний",
+    "english": "serious",
+    "phrases": [
+      "Our teacher is serious, but she's very kind.",
+      "This is a serious problem and we need help.",
+      "Why do you look so serious today?",
+      "He had a serious accident last year.",
+      "Please be serious and stop laughing.",
+      "We had a serious talk about my marks at school."
+    ]
+  },
+  {
+    "id": "436",
+    "ukrainian": "печера",
+    "english": "cave",
+    "phrases": [
+      "It was so dark in the cave that I couldn't see my hand.",
+      "There are bats in this cave.",
+      "People lived in caves thousands of years ago.",
+      "They found old pictures on the walls of the cave.",
+      "We hid in a cave until the rain stopped.",
+      "I shouted into the cave and heard an echo."
+    ]
+  },
+  {
+    "id": "525",
+    "ukrainian": "сутінки",
+    "english": "dusk",
+    "phrases": [
+      "The park closes at dusk.",
+      "It's hard to see the road at dusk.",
+      "Bats come out at dusk to look for food.",
+      "We played outside until dusk.",
+      "The street lights come on at dusk.",
+      "Be home by dusk, please!"
+    ]
+  },
+  {
+    "id": "529",
+    "ukrainian": "гілка",
+    "english": "branch",
+    "phrases": [
+      "The branch broke, and I fell out of the tree!",
+      "There's an owl on that branch.",
+      "We hung a swing from a big branch.",
+      "After the storm there were branches all over the road.",
+      "The dog brought back a whole branch!",
+      "I hit my head on a low branch."
+    ]
+  },
+  {
+    "id": "564",
+    "ukrainian": "пилосос",
+    "english": "vacuum",
+    "alternatives": [
+      "vacuum cleaner"
+    ],
+    "british": [
+      "hoover"
+    ],
+    "phrases": [
+      "Our cat is scared of the vacuum.",
+      "The vacuum is so loud that I can't hear you.",
+      "Where do you keep the vacuum?",
+      "I broke a glass, so I got the vacuum.",
+      "Oh no! The vacuum ate my sock!",
+      "The vacuum isn't working. I think it's full."
+    ]
+  },
+  {
+    "id": "605",
+    "ukrainian": "журавлина",
+    "english": "cranberry",
+    "phrases": [
+      "I'd like a cranberry juice, please.",
+      "Cranberries are too sour to eat on their own.",
+      "They eat turkey with cranberry sauce.",
+      "I put some dried cranberries in the cookies.",
+      "Mom makes a hot cranberry drink when we're ill.",
+      "We buy frozen cranberries in winter."
+    ]
+  },
+  {
+    "id": "606",
+    "ukrainian": "ожина",
+    "english": "blackberry",
+    "phrases": [
+      "The best blackberries are always at the top!",
+      "We stopped to pick some blackberries.",
+      "Blackberries are red before they're ripe.",
+      "I got blackberry juice on my T-shirt.",
+      "Let's make a blackberry pie.",
+      "The blackberry bush has sharp thorns."
+    ]
+  },
+  {
+    "id": "628",
+    "ukrainian": "підвал",
+    "english": "basement",
+    "alternatives": [
+      "cellar"
+    ],
+    "phrases": [
+      "I don't like going down to the basement.",
+      "We keep our bikes in the basement.",
+      "There's a strange noise coming from the basement!",
+      "The basement was full of water after the storm.",
+      "My brother plays the drums in the basement.",
+      "Dad has a table tennis table in the basement."
+    ]
+  },
+  {
+    "id": "629",
+    "ukrainian": "горище",
+    "english": "attic",
+    "british": [
+      "loft"
+    ],
+    "phrases": [
+      "We found Grandpa's old letters in the attic.",
+      "There's something moving in the attic!",
+      "The Christmas tree is up in the attic.",
+      "My bedroom is in the attic, so it's hot in summer.",
+      "The attic is full of dust and spiders.",
+      "You need a ladder to get to the attic."
+    ]
+  },
+  {
+    "id": "630",
+    "ukrainian": "коридор",
+    "english": "corridor",
+    "alternatives": [
+      "hallway",
+      "hall"
+    ],
+    "phrases": [
+      "Don't run in the corridor!",
+      "It's the last door on the corridor.",
+      "The corridor was dark and empty.",
+      "I met the teacher in the corridor.",
+      "We waited in the corridor for an hour.",
+      "They ran down the corridor, laughing."
+    ]
+  },
+  {
+    "id": "631",
+    "ukrainian": "паркан",
+    "english": "fence",
+    "phrases": [
+      "The dog jumped over the fence.",
+      "There's a hole in the fence.",
+      "We talked to our neighbor over the fence.",
+      "I'm helping Dad to paint the fence.",
+      "The cat was walking along the top of the fence.",
+      "My jacket got caught on the fence."
+    ]
+  },
+  {
+    "id": "632",
+    "ukrainian": "ручка (дверей, чашки); держак",
+    "english": "handle",
+    "phrases": [
+      "The handle came off in my hand!",
+      "Hold it by the handle. It's hot.",
+      "I turned the handle, but the door didn't open.",
+      "The handle on my suitcase is broken.",
+      "This knife has a wooden handle.",
+      "My little sister can't reach the door handle."
+    ]
+  },
+  {
+    "id": "642",
+    "ukrainian": "черга",
+    "english": "queue",
+    "alternatives": [
+      "line"
+    ],
+    "phrases": [
+      "Is this the queue for the tickets?",
+      "Hey! There's a queue!",
+      "The queue was so long that we gave up and went home.",
+      "There's always a queue at the café, so let's come back later.",
+      "I was at the front of the queue, but then the shop closed!",
+      "We had to wait in a queue for twenty minutes before getting inside."
+    ]
+  },
+  {
+    "id": "643",
+    "ukrainian": "лінія; ряд",
+    "english": "line",
+    "phrases": [
+      "The children stood in a line outside the classroom.",
+      "There was a long line of cars at the bridge.",
+      "Draw a straight line from the first dot to the last one.",
+      "Write your name on the top line.",
+      "The ball went over the line. It's a goal!",
+      "There's a yellow line on the road."
+    ]
+  },
+  {
+    "id": "646",
+    "ukrainian": "перехрестя",
+    "english": "crossroads",
+    "alternatives": [
+      "intersection"
+    ],
+    "british": [
+      "junction"
+    ],
+    "phrases": [
+      "Go straight on at the crossroads.",
+      "There was an accident at the crossroads.",
+      "We came to a crossroads and didn't know which way to go.",
+      "Turn left at the crossroads by the church.",
+      "There used to be an old tree at this crossroads.",
+      "I'll wait for you at the crossroads."
+    ]
+  },
+  {
+    "id": "649",
+    "ukrainian": "водоспад",
+    "english": "waterfall",
+    "phrases": [
+      "We could hear the waterfall before we saw it.",
+      "You can walk behind the waterfall!",
+      "I got wet just standing near the waterfall.",
+      "There's a small waterfall in the forest.",
+      "We swam under a waterfall.",
+      "That's the highest waterfall in the country."
+    ]
+  },
+  {
+    "id": "651",
+    "ukrainian": "кора дерева",
+    "english": "bark",
+    "phrases": [
+      "Our cat scratches the bark of that tree.",
+      "Someone cut their name into the bark.",
+      "There are lots of bugs under the bark.",
+      "The bark feels rough and dry.",
+      "This tree has white bark.",
+      "I made a little picture frame out of bark."
+    ]
+  },
+  {
+    "id": "709",
+    "ukrainian": "узбережжя",
+    "english": "coast",
+    "alternatives": [
+      "shore"
+    ],
+    "british": [
+      "seaside"
+    ],
+    "phrases": [
+      "We drove along the coast.",
+      "There's a storm on the coast today.",
+      "They live on the coast, so they swim every day.",
+      "There are lots of little towns on the coast.",
+      "The ship was near the coast when it hit a rock.",
+      "It's always windy on the coast."
+    ]
+  },
+  {
+    "id": "726",
+    "ukrainian": "лебідь",
+    "english": "swan",
+    "phrases": [
+      "A swan came right up to our boat.",
+      "The ugly duckling turned into a beautiful swan.",
+      "Don't go too close to the swans.",
+      "We fed the swans on the lake.",
+      "The swan was sitting on her nest.",
+      "I've never seen a black swan before."
+    ]
+  },
+  {
+    "id": "985",
+    "ukrainian": "тунець",
+    "english": "tuna",
+    "phrases": [
+      "I'd like a tuna sandwich, please.",
+      "The cat got into the tuna!",
+      "Do you want tuna on your pizza?",
+      "We had pasta with tuna last night.",
+      "A real tuna can be bigger than you!",
+      "Can you open this can of tuna?"
+    ]
+  },
+  {
+    "id": "702",
+    "ukrainian": "художник",
+    "english": "artist",
+    "phrases": [
+      "An artist drew a funny picture of me on the beach.",
+      "My sister is a real artist.",
+      "Who's your favorite artist?",
+      "This artist only paints cats.",
+      "You don't have to be an artist to enjoy drawing.",
+      "The artist sold his first painting for ten euros."
+    ]
+  },
+  {
+    "id": "720",
+    "ukrainian": "музикант",
+    "english": "musician",
+    "phrases": [
+      "A musician was playing in the street.",
+      "My cousin is a musician in a band.",
+      "The musicians were getting ready to play.",
+      "You have to practice a lot to be a musician.",
+      "All the musicians wore black.",
+      "He's a great musician, but he can't sing."
+    ]
+  },
+  {
+    "id": "1088",
+    "ukrainian": "вчений",
+    "english": "scientist",
+    "phrases": [
+      "The scientist discovered a new planet.",
+      "I want to be a scientist and study sharks.",
+      "Scientists still don't know why.",
+      "She's a famous scientist.",
+      "The scientist was working in her lab all night.",
+      "Ask a scientist, not me!"
+    ]
+  },
+  {
+    "id": "758",
+    "ukrainian": "керівник; менеджер",
+    "english": "manager",
+    "alternatives": [
+      "boss"
+    ],
+    "phrases": [
+      "I'd like to speak to the manager.",
+      "The manager gave us a free dessert.",
+      "The team has a new manager.",
+      "Are you the manager here?",
+      "My aunt is the manager of a hotel.",
+      "The manager said sorry for the mistake."
+    ]
+  },
+  {
+    "id": "707",
+    "ukrainian": "підборіддя",
+    "english": "chin",
+    "phrases": [
+      "You've got sauce on your chin.",
+      "I fell and cut my chin.",
+      "Dad has a long beard on his chin.",
+      "The cat loves it when I scratch her chin.",
+      "He sat with his chin in his hands.",
+      "The water came up to my chin."
+    ]
+  },
+  {
+    "id": "902",
+    "ukrainian": "макіяж",
+    "english": "makeup",
+    "british": [
+      "make-up"
+    ],
+    "phrases": [
+      "She doesn't wear much makeup.",
+      "My little sister put makeup on the dog!",
+      "It took an hour to do my makeup for Halloween.",
+      "Your makeup looks great!",
+      "I'm not allowed to wear makeup to school.",
+      "She took off her makeup before going to bed."
+    ]
+  },
+  {
+    "id": "903",
+    "ukrainian": "парфуми; парфум",
+    "english": "perfume",
+    "phrases": [
+      "What's that perfume? It smells lovely.",
+      "That's too much perfume!",
+      "I bought my mom some perfume.",
+      "The whole bus smelled of her perfume.",
+      "This perfume makes me sneeze.",
+      "The perfume was in a tiny blue bottle."
+    ]
+  },
+  {
+    "id": "715",
+    "ukrainian": "часник",
+    "english": "garlic",
+    "phrases": [
+      "You smell of garlic!",
+      "Can I have some garlic bread, please?",
+      "Vampires hate garlic!",
+      "There's too much garlic in this sauce.",
+      "Fry the garlic for one minute.",
+      "I love garlic, but my friends don't!"
+    ]
+  },
+  {
+    "id": "729",
+    "ukrainian": "форма (одяг)",
+    "english": "uniform",
+    "phrases": [
+      "Do you have to wear a uniform?",
+      "I hate my school uniform!",
+      "My uniform is still wet.",
+      "He looks so different in uniform.",
+      "I got paint on my new uniform.",
+      "Our uniform is blue and gray."
+    ]
+  },
+  {
+    "id": "737",
+    "ukrainian": "кольоровий олівець",
+    "english": "crayon",
+    "alternatives": [
+      "colored pencil"
+    ],
+    "british": [
+      "coloured pencil"
+    ],
+    "phrases": [
+      "My sister drew on the wall with a crayon!",
+      "Pass me the red crayon, please.",
+      "The baby was eating a crayon.",
+      "The crayons melted in the hot car.",
+      "Who broke my green crayon?",
+      "We drew a big picture with crayons."
+    ]
+  },
+  {
+    "id": "855",
+    "ukrainian": "крейда",
+    "english": "chalk",
+    "phrases": [
+      "The teacher wrote the answer on the board with chalk.",
+      "There's no chalk left.",
+      "I've got chalk all over my hands.",
+      "The teacher broke the chalk in half.",
+      "Can I have the blue chalk?",
+      "The rain washed our chalk pictures away."
+    ]
+  },
+  {
+    "id": "740",
+    "ukrainian": "конверт",
+    "english": "envelope",
+    "phrases": [
+      "What's in the envelope?",
+      "There was some money in the envelope.",
+      "I forgot to put a stamp on the envelope.",
+      "Don't open the envelope yet!",
+      "Someone left an envelope under our door.",
+      "Write the address on the front of the envelope."
+    ]
+  },
+  {
+    "id": "742",
+    "ukrainian": "глобус",
+    "english": "globe",
+    "phrases": [
+      "Can you find Ukraine on the globe?",
+      "I've got a globe that lights up at night.",
+      "He turned the globe and closed his eyes.",
+      "The globe fell off the desk and rolled away.",
+      "It looks so small on the globe!",
+      "Let's look for the island on the globe."
+    ]
+  },
+  {
+    "id": "760",
+    "ukrainian": "зарядний пристрій",
+    "english": "charger",
+    "phrases": [
+      "Has anyone got a phone charger?",
+      "I need a new charger because this one is broken.",
+      "This charger doesn't fit my phone.",
+      "My cat bit through the charger!",
+      "Can I borrow your charger?",
+      "I always have a charger in my bag."
+    ]
+  },
+  {
+    "id": "819",
+    "ukrainian": "соломинка",
+    "english": "straw",
+    "phrases": [
+      "Can I have a straw, please?",
+      "My little brother always chews his straw.",
+      "This paper straw is falling apart.",
+      "I don't need a straw, thanks.",
+      "He was blowing bubbles through his straw.",
+      "We drank it with two straws."
+    ]
+  },
+  {
+    "id": "960",
+    "ukrainian": "залізниця; залізнична колія",
+    "english": "railroad",
+    "british": [
+      "railway"
+    ],
+    "phrases": [
+      "Don't play near the railroad.",
+      "We live right next to the railroad.",
+      "The railroad goes through the mountains.",
+      "They built this railroad over 100 years ago.",
+      "A cow was standing on the railroad!",
+      "There's an old railroad bridge over the river."
+    ]
+  },
+  {
+    "id": "951",
+    "ukrainian": "вхід; вхідні двері",
+    "english": "entrance",
+    "phrases": [
+      "The main entrance is on the left.",
+      "I'll meet you at the entrance.",
+      "The entrance is on the other side.",
+      "We couldn't find the entrance to the zoo.",
+      "There was a long line at the entrance.",
+      "A rock was blocking the entrance to the cave."
+    ]
+  },
+  {
+    "id": "982",
+    "ukrainian": "дослідник; мандрівник",
+    "english": "explorer",
+    "phrases": [
+      "The explorer traveled to places that few people had seen before.",
+      "The explorer got lost in the jungle.",
+      "He was the first explorer to reach the South Pole.",
+      "We read a book about an explorer who crossed the desert.",
+      "The explorers lived in tents on the ice.",
+      "Our cat is a real explorer!"
+    ]
+  },
+  {
+    "id": "932",
+    "ukrainian": "музичний інструмент; інструмент",
+    "english": "instrument",
+    "phrases": [
+      "Do you play an instrument?",
+      "The drums are the loudest instrument.",
+      "What's the easiest instrument to learn?",
+      "He can play five different instruments!",
+      "That's a strange instrument. What is it?",
+      "We made our own instruments out of bottles."
+    ]
+  },
+  {
+    "id": "937",
+    "ukrainian": "кут (у геометрії); кутова частина",
+    "english": "angle",
+    "phrases": [
+      "This angle is very small.",
+      "The tower stands at a funny angle.",
+      "A triangle has three angles.",
+      "I took the photo from a better angle.",
+      "From this angle, it looks like a face.",
+      "What's the angle here?"
+    ]
+  },
+  {
+    "id": "940",
+    "ukrainian": "прямокутник; прямокутний",
+    "english": "rectangle",
+    "phrases": [
+      "Our garden is a long rectangle.",
+      "Is a square a rectangle?",
+      "A door is usually a rectangle.",
+      "Cut out a rectangle about this big.",
+      "The flag has two rectangles, blue and yellow.",
+      "Draw a rectangle, and then add a roof."
+    ]
+  },
+  {
+    "id": "673",
+    "ukrainian": "місцевий",
+    "english": "local",
+    "phrases": [
+      "We get our bread from the local bakery.",
+      "I play for the local team.",
+      "All the local kids swim here.",
+      "Our local cinema is very small.",
+      "It was in the local newspaper.",
+      "A local man showed us the way."
+    ]
+  },
+  {
+    "id": "674",
+    "ukrainian": "іноземний",
+    "english": "foreign",
+    "phrases": [
+      "It's not easy to learn a foreign language.",
+      "I love trying foreign food.",
+      "He speaks with a foreign accent.",
+      "I collect foreign coins.",
+      "Have you ever been to a foreign country?",
+      "There are lots of foreign students here."
+    ]
+  },
+  {
+    "id": "1011",
+    "ukrainian": "звичайний (нічим не особливий)",
+    "english": "ordinary",
+    "phrases": [
+      "It was just an ordinary day.",
+      "It looks like an ordinary pen, but it's a camera!",
+      "They're just ordinary people like us.",
+      "This is no ordinary cat!",
+      "I'd rather have an ordinary pizza.",
+      "He was an ordinary boy until he found the ring."
+    ]
+  },
+  {
+    "id": "999",
+    "ukrainian": "писати по буквах; вимовляти по буквах",
+    "english": "spell",
+    "phrases": [
+      "How do you spell that?",
+      "You've spelled my name wrong.",
+      "I can't spell this word!",
+      "It's spelled with two Ts.",
+      "Please spell your last name.",
+      "My name is hard to spell."
+    ]
+  },
+  {
+    "id": "926",
+    "ukrainian": "складати іспит; проходити; передавати",
+    "english": "pass",
+    "phrases": [
+      "Can you pass me the salt?",
+      "I passed my swimming test!",
+      "Pass the ball!",
+      "We pass the park on the way to school.",
+      "We passed a beautiful village on the way home.",
+      "Time passes so quickly in the holidays."
+    ]
+  },
+  {
+    "id": "904",
+    "ukrainian": "крастися; пробиратися непомітно",
+    "english": "sneak",
+    "phrases": [
+      "We sneaked into the kitchen to get some cake.",
+      "Don't sneak up on me like that!",
+      "The cat sneaked out when I opened the door.",
+      "I tried to sneak past my parents.",
+      "He sneaked a look at his presents.",
+      "They sneaked out of the party early."
+    ]
+  },
+  {
+    "id": "853",
+    "ukrainian": "народження",
+    "english": "birth",
+    "phrases": [
+      "What's your date of birth?",
+      "She weighed four kilos at birth.",
+      "We got a card for the birth of the baby.",
+      "My dad was there for my birth.",
+      "A giraffe can stand an hour after its birth.",
+      "Write your name and place of birth here."
+    ]
+  },
+  {
+    "id": "900",
+    "ukrainian": "одружений; заміжня",
+    "english": "married",
+    "phrases": [
+      "Is your sister married?",
+      "He's been married twice.",
+      "They got married on the beach.",
+      "My grandparents have been married for fifty years.",
+      "They aren't married, but they live together.",
+      "She's married to my dad's best friend."
+    ]
+  },
+  {
+    "id": "890",
+    "ukrainian": "тепло; спека; нагрівати",
+    "english": "heat",
+    "phrases": [
+      "I can't sleep in this heat.",
+      "The dog doesn't like the heat.",
+      "Drink lots of water in this heat.",
+      "Can you turn up the heat? I'm cold.",
+      "I'll heat up some soup for you.",
+      "You could feel the heat from the fire."
+    ]
+  }
+]

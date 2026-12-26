@@ -1,0 +1,272 @@
+[
+  {
+    "id": "5051",
+    "tip": "Звучать однаково! Sun — сонце, u. Son — син, o.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "sun",
+        "ukrainian": "сонце",
+        "phrases": [
+          "The sun is shining.",
+          "Don't look at the sun!",
+          "The sun goes down in the evening.",
+          "We sat in the warm sun."
+        ]
+      },
+      {
+        "english": "son",
+        "ukrainian": "син",
+        "phrases": [
+          "They have a son and a daughter.",
+          "Her son is five years old.",
+          "The king gave the castle to his son.",
+          "Mr. Brown plays football with his son."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5052",
+    "tip": "Звучать однаково! See — бачити, два e, як двоє очей. Sea — море.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "see",
+        "ukrainian": "бачити",
+        "phrases": [
+          "I can see a bird in the tree.",
+          "Do you see that star?",
+          "I can't see without my glasses.",
+          "Did you see my new bike?"
+        ]
+      },
+      {
+        "english": "sea",
+        "ukrainian": "море",
+        "phrases": [
+          "We swam in the sea.",
+          "The sea is very salty.",
+          "Whales live in the sea.",
+          "Our hotel is near the sea."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5053",
+    "tip": "Звучать однаково! Flower — квітка. Flour — борошно.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "flower",
+        "ukrainian": "квітка",
+        "phrases": [
+          "She put a flower in her hair.",
+          "A bee is sitting on the flower.",
+          "This flower smells so nice!",
+          "He drew a flower with red petals."
+        ]
+      },
+      {
+        "english": "flour",
+        "ukrainian": "борошно",
+        "phrases": [
+          "We need flour to bake bread.",
+          "Mix the flour with eggs and milk.",
+          "I have flour on my nose!",
+          "Dad put too much flour in the pancakes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5054",
+    "tip": "Звучать однаково! Pear — груша, у ній є ear. Pair — пара.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "pear",
+        "ukrainian": "груша",
+        "phrases": [
+          "I ate a sweet, green pear.",
+          "Would you like an apple or a pear?",
+          "A yellow pear fell from the tree.",
+          "This pear is very juicy."
+        ]
+      },
+      {
+        "english": "pair",
+        "ukrainian": "пара (дві речі разом)",
+        "phrases": [
+          "I need a new pair of shoes.",
+          "She bought a pair of gloves.",
+          "Where's my other pair of socks?",
+          "Dad has a pair of scissors."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5055",
+    "tip": "Звучать однаково! Blue — синій. Blew — дув, минулий час від blow.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "blue",
+        "ukrainian": "синій",
+        "phrases": [
+          "The sky is blue today.",
+          "She has blue eyes.",
+          "I painted my room blue.",
+          "My favorite color is blue."
+        ]
+      },
+      {
+        "english": "blew",
+        "ukrainian": "дув, задув (минуле від blow)",
+        "phrases": [
+          "The wind blew my hat away.",
+          "She blew out the candles on her cake.",
+          "He blew on his hot soup.",
+          "I blew up ten balloons."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5056",
+    "tip": "Звучать однаково! One — один. Won — виграв, минулий час від win.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "one",
+        "ukrainian": "один",
+        "phrases": [
+          "I have one brother and two sisters.",
+          "Can I have one more cookie?",
+          "Only one person knew the answer.",
+          "There's just one apple left."
+        ]
+      },
+      {
+        "english": "won",
+        "ukrainian": "виграв, перемогли (минуле від win)",
+        "phrases": [
+          "Our team won the game!",
+          "She won first prize.",
+          "Who won the race?",
+          "I can't believe we won!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5057",
+    "tip": "Звучать однаково! Week — тиждень, ee. Weak — слабкий, ea.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "week",
+        "ukrainian": "тиждень",
+        "phrases": [
+          "There are seven days in a week.",
+          "We have two English lessons a week.",
+          "See you next week!",
+          "I was sick all week."
+        ]
+      },
+      {
+        "english": "weak",
+        "ukrainian": "слабкий",
+        "phrases": [
+          "He was weak after his illness.",
+          "My arms are too weak to lift this.",
+          "A baby bird is small and weak.",
+          "The light is weak, I can't read here."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5058",
+    "tip": "Звучать однаково! Night — ніч. Knight — лицар, k мовчить.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "night",
+        "ukrainian": "ніч",
+        "phrases": [
+          "The stars come out at night.",
+          "I couldn't sleep last night.",
+          "Owls hunt at night.",
+          "It was a dark, cold night."
+        ]
+      },
+      {
+        "english": "knight",
+        "ukrainian": "лицар",
+        "phrases": [
+          "The knight fought a dragon.",
+          "A brave knight saved the princess.",
+          "The knight has a sword and a shield.",
+          "The king thanked the knight."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5059",
+    "tip": "Звучать однаково! Meat — м'ясо, у ньому є eat. Meet — зустрічати.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "meat",
+        "ukrainian": "м'ясо",
+        "phrases": [
+          "Lions eat meat.",
+          "My sister doesn't eat meat.",
+          "We cooked the meat on the fire.",
+          "The dog stole the meat from the table!"
+        ]
+      },
+      {
+        "english": "meet",
+        "ukrainian": "зустрічати(ся), знайомитися",
+        "phrases": [
+          "Let's meet at the park.",
+          "Nice to meet you!",
+          "I want you to meet my friend.",
+          "We always meet after school."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5060",
+    "tip": "Звучать однаково! Eight — вісім. Ate — їв, минулий час від eat.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "eight",
+        "ukrainian": "вісім",
+        "phrases": [
+          "A spider has eight legs.",
+          "Four plus four is eight.",
+          "I go to bed at eight o'clock.",
+          "My little brother is eight years old."
+        ]
+      },
+      {
+        "english": "ate",
+        "ukrainian": "їв, з'їла (минуле від eat)",
+        "phrases": [
+          "I ate two bananas this morning.",
+          "The dog ate my sandwich!",
+          "Who ate the last cookie?",
+          "We ate dinner outside."
+        ]
+      }
+    ]
+  }
+]

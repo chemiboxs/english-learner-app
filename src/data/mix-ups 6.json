@@ -1,0 +1,218 @@
+[
+  {
+    "id": "5043",
+    "tip": "Літера e на кінці мовчить, але змінює u: у слові cute вона читається як «ю».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "cut",
+        "ukrainian": "різати",
+        "phrases": [
+          "I cut the paper with scissors.",
+          "Can you cut the pizza into eight pieces?",
+          "The hairdresser will cut my hair.",
+          "Use this knife to cut the bread."
+        ]
+      },
+      {
+        "english": "cute",
+        "ukrainian": "милий, гарненький",
+        "phrases": [
+          "What a cute puppy!",
+          "Your baby sister is so cute.",
+          "That kitten is really cute.",
+          "She sent me a cute picture of a panda."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5044",
+    "tip": "Літера e на кінці мовчить, але змінює i: у слові bite вона читається як «ай».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "bit",
+        "ukrainian": "трішки, шматочок",
+        "phrases": [
+          "I'm a bit tired.",
+          "Move a bit to the left, please.",
+          "Wait a bit, I'm almost ready.",
+          "It's a bit cold in here."
+        ]
+      },
+      {
+        "english": "bite",
+        "ukrainian": "кусати",
+        "phrases": [
+          "Does your dog bite?",
+          "Don't bite your nails!",
+          "Sharks can bite very hard.",
+          "Mosquitoes bite me every summer."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5045",
+    "tip": "Літера e на кінці мовчить, але змінює o: у слові hope вона читається як «оу».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "hop",
+        "ukrainian": "стрибати (на одній нозі, як кролик)",
+        "phrases": [
+          "Rabbits hop across the grass.",
+          "Can you hop on one leg?",
+          "Frogs hop into the pond.",
+          "We had to hop from stone to stone."
+        ]
+      },
+      {
+        "english": "hope",
+        "ukrainian": "сподіватися",
+        "phrases": [
+          "I hope you feel better soon.",
+          "We hope it won't rain.",
+          "I hope you like your present!",
+          "They hope to win the game."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5046",
+    "tip": "Літера e на кінці мовчить, але змінює a: у слові plane вона читається як «ей».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "plan",
+        "ukrainian": "план",
+        "phrases": [
+          "What's the plan for today?",
+          "We need a good plan.",
+          "I have a plan to win this game.",
+          "Our plan didn't work."
+        ]
+      },
+      {
+        "english": "plane",
+        "ukrainian": "літак",
+        "phrases": [
+          "The plane landed at the airport.",
+          "We flew to Spain by plane.",
+          "I like to look at clouds from a plane.",
+          "The plane has two big wings."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5047",
+    "tip": "Літера e на кінці мовчить, але змінює a: у слові tape вона читається як «ей».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "tap",
+        "ukrainian": "кран (з водою)",
+        "phrases": [
+          "Turn off the tap, you're wasting water!",
+          "Water came out of the tap.",
+          "Is it safe to drink water from the tap?",
+          "The kitchen tap is dripping."
+        ]
+      },
+      {
+        "english": "tape",
+        "ukrainian": "клейка стрічка, скотч",
+        "phrases": [
+          "Fix the torn page with tape.",
+          "I need some tape to wrap this gift.",
+          "Put tape on the box.",
+          "The tape is too sticky!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5048",
+    "tip": "Літера e на кінці мовчить, але змінює o: у слові note вона читається як «оу».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "not",
+        "ukrainian": "не",
+        "phrases": [
+          "I'm not hungry.",
+          "It's not my fault!",
+          "He is not at home today.",
+          "This is not a toy."
+        ]
+      },
+      {
+        "english": "note",
+        "ukrainian": "записка, нотатка",
+        "phrases": [
+          "She left a note on the fridge.",
+          "I found a note under my door.",
+          "The teacher wrote a note to my parents.",
+          "Who wrote this secret note?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5049",
+    "tip": "Літера e на кінці мовчить, але змінює i: у слові kite вона читається як «ай».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "kit",
+        "ukrainian": "набір (інструментів, речей)",
+        "phrases": [
+          "We keep a first-aid kit in the car.",
+          "Dad has a tool kit in the garage.",
+          "I got a science kit for my birthday.",
+          "My art kit has paints and brushes."
+        ]
+      },
+      {
+        "english": "kite",
+        "ukrainian": "повітряний змій",
+        "phrases": [
+          "It's windy, let's fly a kite!",
+          "My kite is stuck in a tree.",
+          "The kite flew high in the sky.",
+          "He made a kite with a long tail."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5050",
+    "tip": "Літера e на кінці мовчить, але змінює u: у слові huge вона читається як «ю».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "hug",
+        "ukrainian": "обіймати; обійми",
+        "phrases": [
+          "Give your grandma a hug.",
+          "I want to hug this teddy bear.",
+          "She gave me a warm hug.",
+          "They always hug when they meet."
+        ]
+      },
+      {
+        "english": "huge",
+        "ukrainian": "величезний",
+        "phrases": [
+          "An elephant is a huge animal.",
+          "They live in a huge castle.",
+          "I made a huge mistake.",
+          "Look at that huge pumpkin!"
+        ]
+      }
+    ]
+  }
+]

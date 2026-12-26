@@ -1,0 +1,681 @@
+[
+  {
+    "id": "4",
+    "ukrainian": "будинок",
+    "english": "house",
+    "phrases": [
+      "There's a big white house at the end of our street.",
+      "We're having a party at my house on Saturday.",
+      "It started to rain, so we ran back to the house.",
+      "Our house has three bedrooms and a small garden.",
+      "My grandparents live in an old house in the village.",
+      "The house was so quiet that I could hear the clock."
+    ]
+  },
+  {
+    "id": "19",
+    "ukrainian": "кімната",
+    "english": "room",
+    "phrases": [
+      "There were so many people in the room that I couldn't breathe.",
+      "My room is small, but I like it very much.",
+      "I have to tidy my room before I can go out.",
+      "My sister and I share a room, so we argue a lot.",
+      "Our hotel room has a big window and two beds.",
+      "Please turn off the light when you leave the room."
+    ]
+  },
+  {
+    "id": "20",
+    "ukrainian": "двері",
+    "english": "door",
+    "phrases": [
+      "Please close the door because it's cold.",
+      "Someone is knocking on the door.",
+      "He opened the door and came into the room.",
+      "There's someone at the door. Can you see who it is?",
+      "I forgot my key, and the door was locked.",
+      "Can you hold the door for me? My hands are full."
+    ]
+  },
+  {
+    "id": "179",
+    "ukrainian": "вікно",
+    "english": "window",
+    "phrases": [
+      "Someone kicked a ball through our window.",
+      "The cat sits at the window and waits for us.",
+      "Can you open the window? It's really hot in here.",
+      "I like sitting by the window on the train.",
+      "Close the window before it starts raining.",
+      "I looked out of the window and saw snow!"
+    ]
+  },
+  {
+    "id": "122",
+    "ukrainian": "стіл",
+    "english": "table",
+    "phrases": [
+      "Can you help me set the table? Dinner's almost ready.",
+      "We booked a table for six at the pizza place.",
+      "I hit my knee on the table, and it really hurts.",
+      "Take your elbows off the table, please!",
+      "We moved the table outside and had lunch in the garden.",
+      "I left my keys on the table, but they aren't there now."
+    ]
+  },
+  {
+    "id": "123",
+    "ukrainian": "стілець",
+    "english": "chair",
+    "phrases": [
+      "Is anyone sitting on this chair?",
+      "You'll need a chair to reach the top shelf.",
+      "Don't lean back on your chair like that. You'll fall!",
+      "There weren't enough chairs, so some of us stood.",
+      "This chair isn't very comfortable. Can we swap?",
+      "He left his coat on the back of the chair."
+    ]
+  },
+  {
+    "id": "125",
+    "ukrainian": "ліжко",
+    "english": "bed",
+    "phrases": [
+      "I was so tired that I went straight to bed.",
+      "There's a monster under my bed! Dad, come quickly!",
+      "It's Sunday, and he's still in bed.",
+      "I make my bed every morning before school.",
+      "It's time for bed. Turn off the computer, please.",
+      "My sister sleeps in the top bed, and I sleep below her."
+    ]
+  },
+  {
+    "id": "21",
+    "ukrainian": "підлога",
+    "english": "floor",
+    "phrases": [
+      "Don't walk on the floor yet. It's still wet!",
+      "There were clothes and toys all over the floor.",
+      "The baby is sitting on the floor and playing with toys.",
+      "We slept on the floor because there weren't enough beds.",
+      "I dropped my toast on the floor, and the dog ate it.",
+      "We live on the third floor, but there's no lift."
+    ]
+  },
+  {
+    "id": "90",
+    "ukrainian": "школа",
+    "english": "school",
+    "phrases": [
+      "My school is near the park.",
+      "I go to school by bus every day.",
+      "Our school has a big library and a new gym.",
+      "What did you learn at school today?",
+      "There's no school on Saturday and Sunday.",
+      "I left my lunch at school, and now I'm really hungry."
+    ]
+  },
+  {
+    "id": "1",
+    "ukrainian": "вчитель",
+    "english": "teacher",
+    "phrases": [
+      "I want to be a teacher when I grow up.",
+      "Our new teacher is strict, but her lessons are never boring.",
+      "The teacher asked us to work in small groups today.",
+      "I asked my teacher for help because I didn't understand the homework.",
+      "My favorite teacher always makes us laugh in math.",
+      "Our teacher was ill, so we had a different one today."
+    ]
+  },
+  {
+    "id": "91",
+    "ukrainian": "книга",
+    "english": "book",
+    "phrases": [
+      "This is the funniest book I've ever read.",
+      "I'm on the last page of my book, and I don't want it to end.",
+      "Can I borrow this book when you've finished it?",
+      "The book was so exciting that I read it in two days.",
+      "I'm reading a very interesting book about animals.",
+      "I forgot my book, so I had to share with my friend."
+    ]
+  },
+  {
+    "id": "118",
+    "ukrainian": "ручка (для письма)",
+    "english": "pen",
+    "phrases": [
+      "Has anyone got a pen I can borrow?",
+      "My pen has run out of ink again.",
+      "Please use a blue or black pen in the exam.",
+      "I've lost my favorite pen. Have you seen it anywhere?",
+      "He was chewing his pen while he was thinking.",
+      "Whose pen is this? I found it under the table."
+    ]
+  },
+  {
+    "id": "15",
+    "ukrainian": "олівець",
+    "english": "pencil",
+    "phrases": [
+      "Can I borrow a pencil? I've left mine at home.",
+      "My pencil broke in the middle of the test.",
+      "Write your answers in pencil so you can change them later.",
+      "He always has a pencil behind his ear.",
+      "This pencil is too short to write with.",
+      "I need a sharp pencil to draw the small details."
+    ]
+  },
+  {
+    "id": "17",
+    "ukrainian": "папір",
+    "english": "paper",
+    "phrases": [
+      "I need a clean sheet of paper for my drawing.",
+      "She wrote her number on a piece of paper.",
+      "Please write your name at the top of the paper.",
+      "We made a little boat out of paper.",
+      "There's no more paper in the printer.",
+      "Paper is made from wood."
+    ]
+  },
+  {
+    "id": "182",
+    "ukrainian": "рюкзак",
+    "english": "backpack",
+    "british": [
+      "rucksack"
+    ],
+    "phrases": [
+      "My backpack is so heavy! What did you put in it?",
+      "I left my backpack on the bus, but the driver found it.",
+      "You don't need to pack much. Just bring a backpack.",
+      "My water bottle opened, and now everything in my backpack is wet.",
+      "He threw his backpack on the floor and lay down.",
+      "Have you got room in your backpack for my sweater?"
+    ]
+  },
+  {
+    "id": "183",
+    "ukrainian": "учень; студент",
+    "english": "student",
+    "british": [
+      "pupil"
+    ],
+    "phrases": [
+      "There are 25 students in my class.",
+      "Every student has to bring a photo tomorrow.",
+      "A new student is joining our class on Monday.",
+      "The students were talking so loudly that nobody heard the teacher.",
+      "My brother is a student at a university in Kyiv.",
+      "Is there a cheaper ticket for students?"
+    ]
+  },
+  {
+    "id": "226",
+    "ukrainian": "мати (володіти)",
+    "english": "have",
+    "phrases": [
+      "Do you have any brothers or sisters?",
+      "They have a big garden with a pool.",
+      "I don't have any money with me.",
+      "She has a beautiful voice and likes singing.",
+      "We have English three times a week.",
+      "I have an idea! Let's make a cake."
+    ]
+  },
+  {
+    "id": "224",
+    "ukrainian": "хотіти",
+    "english": "want",
+    "phrases": [
+      "I want to stay up late and watch the match.",
+      "She wants a dog, but her parents want a cat.",
+      "Do you want to come to my house after school?",
+      "I don't want to go to bed yet!",
+      "I wanted to help, but I made it worse.",
+      "What do you want for your birthday?"
+    ]
+  },
+  {
+    "id": "223",
+    "ukrainian": "могти",
+    "english": "can",
+    "phrases": [
+      "I can swim, but I can't dive.",
+      "She can speak three languages, and she's only ten!",
+      "Can I go to the bathroom, please?",
+      "I can hear music. Where's it coming from?",
+      "We can go by bus or we can walk.",
+      "Can you teach me that trick?"
+    ]
+  },
+  {
+    "id": "36",
+    "ukrainian": "читати",
+    "english": "read",
+    "phrases": [
+      "Have you read this book? It's really funny.",
+      "Can you read this for me? The writing is too small.",
+      "I read the whole book in one weekend.",
+      "My dad used to read to me every night.",
+      "She could already read when she was four.",
+      "I like to read in bed before I go to sleep."
+    ]
+  },
+  {
+    "id": "37",
+    "ukrainian": "писати",
+    "english": "write",
+    "phrases": [
+      "We had to write a story about our summer holidays.",
+      "Write it down, or you'll forget it.",
+      "Please write your name on the first page.",
+      "I still write to my friend who moved to Canada.",
+      "Can you write this word on the board?",
+      "My little brother is learning to write."
+    ]
+  },
+  {
+    "id": "42",
+    "ukrainian": "малювати",
+    "english": "draw",
+    "alternatives": [
+      "paint"
+    ],
+    "phrases": [
+      "Can you draw a horse? Mine looks like a dog.",
+      "I drew a funny picture of my brother.",
+      "She loves to draw, and she's really good at it.",
+      "First, draw a big circle in the middle of the page.",
+      "He drew a map to show us the way.",
+      "I can't draw people, but I'm good at animals."
+    ]
+  },
+  {
+    "id": "279",
+    "ukrainian": "відкрити",
+    "english": "open",
+    "phrases": [
+      "Can you open this jar for me?",
+      "Is the pool open today?",
+      "Open the window, please. It smells in here.",
+      "I couldn't wait, so I opened my present early.",
+      "Someone left the fridge open all night.",
+      "What time does the shop open?"
+    ]
+  },
+  {
+    "id": "280",
+    "ukrainian": "закрити",
+    "english": "close",
+    "alternatives": [
+      "shut"
+    ],
+    "phrases": [
+      "Close your eyes. I've got a surprise for you!",
+      "The shop closes in ten minutes.",
+      "My suitcase won't close. It's too full.",
+      "Please close your book after reading.",
+      "Who forgot to close the gate?",
+      "Close the door! The cat will get out."
+    ]
+  },
+  {
+    "id": "281",
+    "ukrainian": "сидіти",
+    "english": "sit",
+    "phrases": [
+      "Can I sit next to you?",
+      "Come and sit with us!",
+      "My cat always sits on my homework.",
+      "Sit down. You're making me nervous.",
+      "We were sitting in the dark, telling stories.",
+      "There was nowhere to sit, so we stood."
+    ]
+  },
+  {
+    "id": "282",
+    "ukrainian": "стояти",
+    "english": "stand",
+    "phrases": [
+      "I've been standing here for an hour!",
+      "Stand still while I take the photo.",
+      "I can't stand up. My legs are too tired!",
+      "Everyone stood up and started clapping.",
+      "He was standing in the rain without a coat.",
+      "Don't stand so close to the edge."
+    ]
+  },
+  {
+    "id": "39",
+    "ukrainian": "слухати",
+    "english": "listen",
+    "phrases": [
+      "I listen to music on my way to school.",
+      "Please listen to the teacher.",
+      "My grandparents like to listen to the radio.",
+      "Listen! Can you hear the birds?",
+      "You should listen to your parents.",
+      "We listen to English songs in class."
+    ]
+  },
+  {
+    "id": "47",
+    "ukrainian": "новий",
+    "english": "new",
+    "phrases": [
+      "I have a new backpack for school.",
+      "There's a new girl in our class. She's from Spain.",
+      "We have a new teacher this year.",
+      "My parents bought a new car last week.",
+      "I learn five new words every day.",
+      "Is that a new dress? It looks lovely."
+    ]
+  },
+  {
+    "id": "22",
+    "ukrainian": "старий",
+    "english": "old",
+    "phrases": [
+      "My grandfather is old, but he's still very active.",
+      "We live in an old house near the river.",
+      "How old are you?",
+      "This old book belonged to my grandmother.",
+      "I gave my old toys to my little cousin.",
+      "These shoes are too old, so I need new ones."
+    ]
+  },
+  {
+    "id": "105",
+    "ukrainian": "чистий",
+    "english": "clean",
+    "phrases": [
+      "My room is clean because I tidied it yesterday.",
+      "Put on a clean shirt before we go out.",
+      "Are your hands clean?",
+      "Try to keep your new shoes clean, at least for one day!",
+      "The water in this lake is very clean.",
+      "Mom put clean plates on the table."
+    ]
+  },
+  {
+    "id": "104",
+    "ukrainian": "брудний",
+    "english": "dirty",
+    "phrases": [
+      "Your hands are dirty, so please wash them.",
+      "My shoes got dirty in the rain.",
+      "Put your dirty clothes in the washing machine.",
+      "The dog was dirty after it played in the mud.",
+      "There are a lot of dirty plates in the sink.",
+      "Don't sit on that bench because it's dirty."
+    ]
+  },
+  {
+    "id": "231",
+    "ukrainian": "в; у (де?)",
+    "english": "in",
+    "phrases": [
+      "I've got a stone in my shoe.",
+      "There's nothing in the fridge except butter.",
+      "Put your toys back in the box, please.",
+      "There's only one cinema in our town.",
+      "The answer is in the book on page ten.",
+      "Who's that in the photo with you?"
+    ]
+  },
+  {
+    "id": "232",
+    "ukrainian": "на",
+    "english": "on",
+    "phrases": [
+      "There's a spider on your back!",
+      "You've got chocolate on your nose.",
+      "The cat is sleeping on my clean clothes.",
+      "Don't put your feet on the table.",
+      "There's a big map on the wall in our classroom.",
+      "I left my lunch on the bus."
+    ]
+  },
+  {
+    "id": "400",
+    "ukrainian": "тут (у цьому місці)",
+    "english": "here",
+    "phrases": [
+      "Come here, quick!",
+      "I've lived here all my life.",
+      "Is anyone sitting here?",
+      "Here you are!",
+      "It's so nice here. I don't want to leave.",
+      "Are we there yet? Yes, we're here!"
+    ]
+  },
+  {
+    "id": "382",
+    "ukrainian": "там (у тому місці)",
+    "english": "there",
+    "phrases": [
+      "Look over there! It's a deer!",
+      "Is there any milk left?",
+      "I've never been there. Is it nice?",
+      "Just put it down there, please.",
+      "We'll be there in five minutes.",
+      "Who's there?"
+    ]
+  },
+  {
+    "id": "802",
+    "ukrainian": "що",
+    "english": "what",
+    "phrases": [
+      "What do you want to do today?",
+      "What are you doing?",
+      "What happened to your knee?",
+      "What time does the museum close?",
+      "I don't know what to say.",
+      "What's that smell?"
+    ]
+  },
+  {
+    "id": "805",
+    "ukrainian": "хто",
+    "english": "who",
+    "phrases": [
+      "Who's that man over there?",
+      "Who told you that?",
+      "Who wants ice cream?",
+      "I know who did it!",
+      "Who are you talking to?",
+      "Who left the lights on?"
+    ]
+  },
+  {
+    "id": "803",
+    "ukrainian": "де",
+    "english": "where",
+    "phrases": [
+      "Where are you going?",
+      "Where did I put my phone?",
+      "Where did you buy that jacket?",
+      "I don't know where he is.",
+      "Where does it hurt?",
+      "Where shall we sit?"
+    ]
+  },
+  {
+    "id": "93",
+    "ukrainian": "іграшка",
+    "english": "toy",
+    "phrases": [
+      "He won't go to sleep without his favorite toy.",
+      "The two boys were fighting over the same toy.",
+      "My old toys are in a box under the bed.",
+      "The baby is holding a soft toy in her hand.",
+      "The dog has broken its new toy already.",
+      "I bought this toy with my own money."
+    ]
+  },
+  {
+    "id": "262",
+    "ukrainian": "м'яч",
+    "english": "ball",
+    "phrases": [
+      "Throw me the ball!",
+      "The ball rolled into the road, and I ran after it.",
+      "Our ball went over the fence into the neighbor's garden.",
+      "The dog won't give the ball back.",
+      "He kicked the ball so hard that it broke a window.",
+      "The ball hit the post. We were so close!"
+    ]
+  },
+  {
+    "id": "353",
+    "ukrainian": "гра",
+    "english": "game",
+    "phrases": [
+      "What game do you want to play?",
+      "I'm on the last level of this game.",
+      "It's only a game, so don't get upset.",
+      "My little brother always cheats at games.",
+      "Let's play a different game. This one's boring.",
+      "Did you see the game last night?"
+    ]
+  },
+  {
+    "id": "89",
+    "ukrainian": "друг; подруга",
+    "english": "friend",
+    "alternatives": [
+      "buddy"
+    ],
+    "british": [
+      "mate"
+    ],
+    "phrases": [
+      "I'm staying at a friend's house tonight.",
+      "A good friend always tells you the truth.",
+      "My friend lives next door, so we see each other every day.",
+      "My friend and I walk to school together.",
+      "She invited her best friend to the party.",
+      "It's hard to find a good friend, so be nice to yours."
+    ]
+  },
+  {
+    "id": "8",
+    "ukrainian": "коричневий",
+    "english": "brown",
+    "phrases": [
+      "The leaves turn brown and fall from the trees in autumn.",
+      "I painted the tree brown and the leaves green.",
+      "My shoes are brown, but my brother's are black.",
+      "Do you want the brown bread or the white bread?",
+      "A big brown dog ran up to us in the park.",
+      "She has brown eyes, just like her dad."
+    ]
+  },
+  {
+    "id": "288",
+    "ukrainian": "рожевий",
+    "english": "pink",
+    "phrases": [
+      "Your cheeks are pink from the cold.",
+      "My little sister wants everything to be pink.",
+      "The sky turned pink just before sunset.",
+      "I washed my socks, and now they're pink!",
+      "There are pink flamingos in that lake.",
+      "I don't really like pink."
+    ]
+  },
+  {
+    "id": "290",
+    "ukrainian": "сірий",
+    "english": "gray",
+    "british": [
+      "grey"
+    ],
+    "phrases": [
+      "It was a gray, rainy day.",
+      "My dad is getting a few gray hairs.",
+      "Do you like the gray jacket or the blue one?",
+      "A gray cat was sitting on our car.",
+      "The sea looked cold and gray.",
+      "Everything looks gray in November."
+    ]
+  },
+  {
+    "id": "289",
+    "ukrainian": "фіолетовий",
+    "english": "purple",
+    "phrases": [
+      "My tongue is purple from eating blueberries!",
+      "He had a big purple bruise on his leg.",
+      "If you mix red and blue, you get purple.",
+      "She painted her nails purple.",
+      "I'll take the purple one, please.",
+      "The purple grapes taste sweeter than the green ones."
+    ]
+  },
+  {
+    "id": "16",
+    "ukrainian": "телефон",
+    "english": "phone",
+    "alternatives": [
+      "telephone",
+      "cell phone"
+    ],
+    "british": [
+      "mobile",
+      "mobile phone"
+    ],
+    "phrases": [
+      "I can't find my phone. Can you call it for me?",
+      "My phone died, so I couldn't text you.",
+      "Put your phone away. We're having dinner!",
+      "She was on the phone with her friend for an hour.",
+      "I dropped my phone, and now the screen is broken.",
+      "We aren't allowed to use our phones in class."
+    ]
+  },
+  {
+    "id": "110",
+    "ukrainian": "або",
+    "english": "or",
+    "phrases": [
+      "Would you like tea or coffee?",
+      "Is your sister older or younger than you?",
+      "You can pay by card or in cash.",
+      "Are you coming with us or staying at home?",
+      "Hurry up, or we'll miss the bus.",
+      "We can go to the park or watch a film."
+    ]
+  },
+  {
+    "id": "109",
+    "ukrainian": "але",
+    "english": "but",
+    "phrases": [
+      "I like tea, but I don't like coffee.",
+      "The test was hard, but I passed it.",
+      "He's small but very strong.",
+      "I want to go out, but it's raining.",
+      "She looked for her keys but couldn't find them.",
+      "The bag is old, but I still like it."
+    ]
+  },
+  {
+    "id": "387",
+    "ukrainian": "з (кимось)",
+    "english": "with",
+    "phrases": [
+      "Do you want to come with us?",
+      "I'd like a burger with fries, please.",
+      "I had a fight with my brother.",
+      "Who's the girl with the long hair?",
+      "Can I play with you?",
+      "What's wrong with your phone?"
+    ]
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "5104",
+    "tip": "Lose — губити, програвати: одна o, на кінці «з». Loose — вільний: дві o, на кінці «с».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "lose",
+        "ukrainian": "загубити; програти",
+        "phrases": [
+          "Don't lose your keys!",
+          "I don't like to lose at chess.",
+          "Did your team lose the game?",
+          "Put the ticket in your pocket so you don't lose it."
+        ]
+      },
+      {
+        "english": "loose",
+        "ukrainian": "вільний, не тугий; хиткий",
+        "phrases": [
+          "These pants are too loose, I need a belt.",
+          "I have a loose tooth.",
+          "A button on my coat is loose.",
+          "She likes to wear loose T-shirts."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5105",
+    "tip": "Angel — ангел: el на кінці, «ейнджел». Angle — кут: le на кінці, «енгл».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "angel",
+        "ukrainian": "ангел",
+        "phrases": [
+          "There is an angel on top of the Christmas tree.",
+          "The angel in the picture has white wings.",
+          "You look like an angel in that white dress.",
+          "The baby sleeps like an angel."
+        ]
+      },
+      {
+        "english": "angle",
+        "ukrainian": "кут (у геометрії)",
+        "phrases": [
+          "A square has four corners, and each angle is the same.",
+          "Draw an angle and measure it.",
+          "This angle is ninety degrees.",
+          "Which angle of the triangle is the biggest?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5106",
+    "tip": "Sweet — солодкий: ee, «світ». Sweat — піт: ea, «свет».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "sweet",
+        "ukrainian": "солодкий; милий",
+        "phrases": [
+          "This cake is too sweet for me.",
+          "Honey is sweet.",
+          "What a sweet puppy!",
+          "I don't like sweet tea."
+        ]
+      },
+      {
+        "english": "sweat",
+        "ukrainian": "піт; пітніти",
+        "phrases": [
+          "I was covered in sweat after the race.",
+          "He wiped the sweat off his face.",
+          "People sweat when it's hot.",
+          "I always sweat when I run."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5107",
+    "tip": "Tired — втомлений: ire. Tried — від try: ie, y змінилася на i.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "tired",
+        "ukrainian": "втомлений",
+        "phrases": [
+          "I'm tired, I want to go to bed.",
+          "She was too tired to play.",
+          "Are you tired after the long walk?",
+          "The tired dog fell asleep on the floor."
+        ]
+      },
+      {
+        "english": "tried",
+        "ukrainian": "пробував, намагався",
+        "phrases": [
+          "I tried to open the door, but it was locked.",
+          "Have you ever tried sushi?",
+          "He tried to catch the bus.",
+          "She tried on a new dress in the store."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5108",
+    "tip": "Though — хоча: закінчується на gh, «зоу». Thought — думав: у кінці є t, «сот».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "though",
+        "ukrainian": "хоча",
+        "phrases": [
+          "He went out, though it was raining.",
+          "I like her, though we often argue.",
+          "It was fun, even though we lost.",
+          "She went to school even though she was sick."
+        ]
+      },
+      {
+        "english": "thought",
+        "ukrainian": "думав; думка",
+        "phrases": [
+          "I thought you were at home.",
+          "She thought about it all day.",
+          "He thought it was a joke.",
+          "What a funny thought!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5109",
+    "tip": "Except — крім: починається з ex. Accept — приймати: починається з acc.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "except",
+        "ukrainian": "крім",
+        "phrases": [
+          "Everyone came except Tom.",
+          "I like all vegetables except onions.",
+          "The shop is open every day except Sunday.",
+          "We ate everything except the soup."
+        ]
+      },
+      {
+        "english": "accept",
+        "ukrainian": "приймати (подарунок, пропозицію)",
+        "phrases": [
+          "Please accept this gift.",
+          "I can't accept so much money.",
+          "Did she accept your invitation?",
+          "The shop doesn't accept cards."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5110",
+    "tip": "Experience — досвід: на кінці ence. Experiment — дослід: на кінці ment.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "experience",
+        "ukrainian": "досвід; пригода",
+        "phrases": [
+          "He is a teacher with twenty years of experience.",
+          "Flying in a plane was a great experience.",
+          "She got the job because she has a lot of experience.",
+          "You need more experience to drive a bus."
+        ]
+      },
+      {
+        "english": "experiment",
+        "ukrainian": "дослід, експеримент",
+        "phrases": [
+          "We did an experiment in our science class.",
+          "The experiment with water and oil was fun.",
+          "The scientist repeated his experiment ten times.",
+          "Be careful, this experiment can be dangerous."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5111",
+    "tip": "Invent — винаходити: на кінці ent. Invite — запрошувати: на кінці ite, «інвайт».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "invent",
+        "ukrainian": "винаходити",
+        "phrases": [
+          "Who will invent a flying car?",
+          "I want to invent a robot that cleans my room.",
+          "Scientists invent new things every year.",
+          "Let's invent a new game!"
+        ]
+      },
+      {
+        "english": "invite",
+        "ukrainian": "запрошувати",
+        "phrases": [
+          "I want to invite you to my party.",
+          "Did you invite your cousins?",
+          "We always invite our neighbors for dinner.",
+          "You can invite three friends."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5112",
+    "tip": "Costume — костюм для свята: на кінці ume. Customer — покупець: на кінці er, як teacher.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "costume",
+        "ukrainian": "костюм (для свята, вистави)",
+        "phrases": [
+          "He wore a pirate costume to the party.",
+          "I need a costume for Halloween.",
+          "Her costume has wings and a tail.",
+          "Who made your bear costume?"
+        ]
+      },
+      {
+        "english": "customer",
+        "ukrainian": "покупець, клієнт",
+        "phrases": [
+          "The customer paid for the shoes.",
+          "A customer asked for a smaller size.",
+          "The shop gave a gift to its first customer.",
+          "Every customer has to wait in line."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5113",
+    "tip": "Choose — вибирати зараз: дві o, «чуз». Chose — вибрав раніше: одна o, «чоуз».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "choose",
+        "ukrainian": "вибирати",
+        "phrases": [
+          "You can choose any cake you like.",
+          "I can't choose between the red one and the blue one.",
+          "Which movie should we choose?",
+          "Help me choose a present for Mom."
+        ]
+      },
+      {
+        "english": "chose",
+        "ukrainian": "вибрав, вибрала",
+        "phrases": [
+          "Yesterday I chose a book about sharks.",
+          "She chose the smallest kitten and took it home.",
+          "We chose pizza last time.",
+          "He chose the blue bike two days ago."
+        ]
+      }
+    ]
+  }
+]

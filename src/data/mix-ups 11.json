@@ -1,0 +1,218 @@
+[
+  {
+    "id": "5086",
+    "tip": "У слові chip звук короткий, а в cheap довгий: «і-і-і».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "chip",
+        "ukrainian": "чипс (один)",
+        "phrases": [
+          "There's one chip left in the bag.",
+          "She gave the last chip to her brother.",
+          "A chip fell on the floor, and the dog ate it.",
+          "This chip is too salty."
+        ]
+      },
+      {
+        "english": "cheap",
+        "ukrainian": "дешевий",
+        "phrases": [
+          "This T-shirt is cheap, it costs only two dollars.",
+          "We found a cheap hotel near the beach.",
+          "The tickets were cheap, so we bought four.",
+          "I need a cheap phone, I don't have much money."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5087",
+    "tip": "У слові hit звук короткий, а в heat довгий: «і-і-і».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "hit",
+        "ukrainian": "вдарити",
+        "phrases": [
+          "He hit the ball with a bat.",
+          "Don't hit your sister!",
+          "The car hit a tree.",
+          "I hit my head on the shelf."
+        ]
+      },
+      {
+        "english": "heat",
+        "ukrainian": "спека; нагрівати",
+        "phrases": [
+          "I can't sleep in this heat.",
+          "Please heat the soup, it's cold.",
+          "The heat of the fire woke him up.",
+          "Dogs don't like the summer heat."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5088",
+    "tip": "У слові fit звук короткий, а в feet довгий: «і-і-і». Feet — це два foot.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "fit",
+        "ukrainian": "підходити за розміром",
+        "phrases": [
+          "These jeans don't fit me anymore.",
+          "Do the shoes fit you?",
+          "All my toys don't fit in this box.",
+          "This key doesn't fit the lock."
+        ]
+      },
+      {
+        "english": "feet",
+        "ukrainian": "ступні, ноги",
+        "phrases": [
+          "My feet are cold in these boots.",
+          "Wash your feet before bed.",
+          "Birds have two feet.",
+          "She has small feet, so her shoes are small too."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5089",
+    "tip": "У слові slip звук короткий, а в sleep довгий: «і-і-і».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "slip",
+        "ukrainian": "послизнутися",
+        "phrases": [
+          "Be careful, don't slip on the ice!",
+          "The floor is wet, and you can slip.",
+          "I saw him slip on a banana.",
+          "People often slip on wet stairs."
+        ]
+      },
+      {
+        "english": "sleep",
+        "ukrainian": "спати",
+        "phrases": [
+          "I sleep in my own room.",
+          "Cats sleep a lot.",
+          "The baby can't sleep without her toy.",
+          "Did you sleep well last night?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5090",
+    "tip": "У слові rich звук короткий, а в reach довгий: «і-і-і».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "rich",
+        "ukrainian": "багатий",
+        "phrases": [
+          "The rich man has three houses.",
+          "If I were rich, I would buy an island.",
+          "She is rich, but she isn't happy.",
+          "They became rich and moved to a castle."
+        ]
+      },
+      {
+        "english": "reach",
+        "ukrainian": "дотягнутися; дістатися",
+        "phrases": [
+          "I can't reach the top shelf.",
+          "We will reach the city before dark.",
+          "Can you reach that apple on the tree?",
+          "The water didn't reach my knees."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5091",
+    "tip": "Fourteen: наголос на кінці, «тін» довге. Forty: наголос на початку, а пишеться без u.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "fourteen",
+        "ukrainian": "чотирнадцять",
+        "phrases": [
+          "Ten plus four is fourteen.",
+          "There are fourteen days in two weeks.",
+          "After thirteen comes fourteen.",
+          "Seven and seven make fourteen."
+        ]
+      },
+      {
+        "english": "forty",
+        "ukrainian": "сорок",
+        "phrases": [
+          "Four times ten is forty.",
+          "Twenty and twenty make forty.",
+          "After thirty-nine comes forty.",
+          "Ten more than thirty is forty."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5092",
+    "tip": "Fifteen: наголос на кінці, «тін» довге. Fifty: наголос на початку.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "fifteen",
+        "ukrainian": "п'ятнадцять",
+        "phrases": [
+          "Ten plus five is fifteen.",
+          "After fourteen comes fifteen.",
+          "Five times three is fifteen.",
+          "A quarter of an hour is fifteen minutes."
+        ]
+      },
+      {
+        "english": "fifty",
+        "ukrainian": "п'ятдесят",
+        "phrases": [
+          "Five times ten is fifty.",
+          "Half of a hundred is fifty.",
+          "There are fifty states in the USA.",
+          "After forty-nine comes fifty."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5093",
+    "tip": "Sixteen: наголос на кінці, «тін» довге. Sixty: наголос на початку.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "sixteen",
+        "ukrainian": "шістнадцять",
+        "phrases": [
+          "Ten plus six is sixteen.",
+          "Eight and eight make sixteen.",
+          "After fifteen comes sixteen.",
+          "Four times four is sixteen."
+        ]
+      },
+      {
+        "english": "sixty",
+        "ukrainian": "шістдесят",
+        "phrases": [
+          "There are sixty minutes in an hour.",
+          "Six times ten is sixty.",
+          "After fifty-nine comes sixty.",
+          "Thirty and thirty make sixty."
+        ]
+      }
+    ]
+  }
+]

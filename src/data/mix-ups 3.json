@@ -1,0 +1,201 @@
+[
+  {
+    "id": "5018",
+    "tip": "Three починається з th: язик між зубами. Tree: звичайне «т». Free: «ф», губа до зубів.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "three",
+        "ukrainian": "три",
+        "phrases": [
+          "I have three brothers.",
+          "Two plus one is three.",
+          "A triangle has three sides.",
+          "Count with me: one, two, three!"
+        ]
+      },
+      {
+        "english": "tree",
+        "ukrainian": "дерево",
+        "phrases": [
+          "There's a bird in the tree.",
+          "An apple fell from the tree.",
+          "Monkeys can climb a tree.",
+          "We sat under a big tree."
+        ]
+      },
+      {
+        "english": "free",
+        "ukrainian": "безкоштовний; вільний",
+        "phrases": [
+          "The tickets are free, you don't have to pay.",
+          "Are you free on Saturday?",
+          "Let the bird go, it wants to be free!",
+          "Kids get free ice cream today."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5019",
+    "tip": "Thing закінчується на ng (в ніс), think — на k. Think — це дія.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "thing",
+        "ukrainian": "річ, предмет",
+        "phrases": [
+          "What's that thing on your head?",
+          "I forgot one thing at home.",
+          "The first thing I do is brush my teeth.",
+          "A strange thing happened today."
+        ]
+      },
+      {
+        "english": "think",
+        "ukrainian": "думати",
+        "phrases": [
+          "I think you're right.",
+          "Do you think it will rain?",
+          "Let me think for a minute.",
+          "What do you think about my drawing?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5020",
+    "tip": "Fan — «ф» без голосу. Van — «в» з голосом.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "fan",
+        "ukrainian": "вентилятор; фанат",
+        "phrases": [
+          "It's hot, turn on the fan.",
+          "I'm a big fan of this team.",
+          "The fan makes a cool wind.",
+          "Every fan sang the team's song."
+        ]
+      },
+      {
+        "english": "van",
+        "ukrainian": "фургон",
+        "phrases": [
+          "The van is full of boxes.",
+          "They drove to the beach in an old van.",
+          "He parked his van by the house.",
+          "A white van brought our new fridge."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5021",
+    "tip": "Price — ціна, на кінці «с». Prize — приз, на кінці «з».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "price",
+        "ukrainian": "ціна",
+        "phrases": [
+          "What's the price of this jacket?",
+          "The price is too high for me.",
+          "Look at the price, it's only two dollars!",
+          "They sell toys at half price."
+        ]
+      },
+      {
+        "english": "prize",
+        "ukrainian": "приз",
+        "phrases": [
+          "She won first prize in the race.",
+          "The winner gets a prize.",
+          "My prize was a teddy bear.",
+          "Our team got a prize for the best costume."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5022",
+    "tip": "Mouth закінчується на th: кінчик язика між зубами. Mouse — на «с».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "mouth",
+        "ukrainian": "рот",
+        "phrases": [
+          "Open your mouth and say \"ah.\"",
+          "Don't talk with your mouth full!",
+          "The dog has a ball in its mouth.",
+          "He put the whole cookie in his mouth."
+        ]
+      },
+      {
+        "english": "mouse",
+        "ukrainian": "миша",
+        "phrases": [
+          "The cat caught a mouse.",
+          "A little mouse ate the cheese.",
+          "There's a mouse in the kitchen!",
+          "Elephants aren't really scared of a mouse."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5023",
+    "tip": "Wet: губи кружечком, як для «у». Vet: верхні зуби торкаються губи, «в».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "wet",
+        "ukrainian": "мокрий",
+        "phrases": [
+          "My shoes are wet after the rain.",
+          "Don't sit there, the paint is wet!",
+          "The dog shook its wet fur.",
+          "Your hair is still wet, use a towel."
+        ]
+      },
+      {
+        "english": "vet",
+        "ukrainian": "ветеринар",
+        "phrases": [
+          "We took our sick cat to the vet.",
+          "The vet looked at the dog's paw.",
+          "My aunt is a vet, she helps animals.",
+          "Our hamster is scared of the vet."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5024",
+    "tip": "Can звучить коротко й слабко: «кен». Can't — сильно й чітко, а t майже не чути.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "can",
+        "ukrainian": "могти, уміти",
+        "phrases": [
+          "I'm strong, I can carry this box.",
+          "Yes, you can go, but come back soon.",
+          "Fish can swim.",
+          "She's so smart, she can speak four languages."
+        ]
+      },
+      {
+        "english": "can't",
+        "ukrainian": "не могти, не вміти",
+        "phrases": [
+          "Help! I can't swim!",
+          "Sorry, I can't come, I'm sick.",
+          "Penguins have wings, but they can't fly.",
+          "It's too dark, I can't see anything."
+        ]
+      }
+    ]
+  }
+]

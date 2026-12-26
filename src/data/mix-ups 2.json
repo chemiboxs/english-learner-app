@@ -1,0 +1,245 @@
+[
+  {
+    "id": "5009",
+    "tip": "Bad: рот відкритий широко, як довге «е-а». Bed: коротке «е».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "bad",
+        "ukrainian": "поганий",
+        "phrases": [
+          "We can't play outside in this bad weather.",
+          "The milk smells bad.",
+          "I had a bad dream about a monster.",
+          "That's a bad idea!"
+        ]
+      },
+      {
+        "english": "bed",
+        "ukrainian": "ліжко",
+        "phrases": [
+          "I'm tired, I want to go to bed.",
+          "The cat sleeps on my bed.",
+          "There's a sock under the bed.",
+          "He jumped on the bed and broke it."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5010",
+    "tip": "Один man, багато men. У слові man рот відкритий ширше.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "man",
+        "ukrainian": "чоловік (один)",
+        "phrases": [
+          "That man is my teacher.",
+          "A tall man opened the door.",
+          "There was an old man on the bench.",
+          "Who's the man in the black hat?"
+        ]
+      },
+      {
+        "english": "men",
+        "ukrainian": "чоловіки (кілька)",
+        "phrases": [
+          "Three men got out of the car.",
+          "The men are fixing the road.",
+          "Two men carried the piano.",
+          "Those men are firefighters."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5011",
+    "tip": "Pan — сковорідка: рот відкритий широко. Pen — ручка: коротке «е».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "pan",
+        "ukrainian": "сковорідка",
+        "phrases": [
+          "Fry the eggs in a pan.",
+          "The pan is hot, don't touch it!",
+          "Put some oil in the pan.",
+          "Dad burned the fish in the pan."
+        ]
+      },
+      {
+        "english": "pen",
+        "ukrainian": "ручка (для письма)",
+        "phrases": [
+          "Can I write with your pen?",
+          "My pen is out of ink.",
+          "Sign here with a blue pen.",
+          "I drew a mustache on the photo with a pen."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5012",
+    "tip": "Cat: широке «е-а». Cut: коротке «а».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "cat",
+        "ukrainian": "кіт, кішка",
+        "phrases": [
+          "The cat is chasing a mouse.",
+          "My cat loves milk.",
+          "A black cat sat on the roof.",
+          "Our cat has long whiskers."
+        ]
+      },
+      {
+        "english": "cut",
+        "ukrainian": "різати",
+        "phrases": [
+          "Can you cut the bread?",
+          "Use scissors to cut the paper.",
+          "Mom will cut the cake now.",
+          "Be careful, don't cut your finger!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5013",
+    "tip": "Cap — кепка: широке «е-а». Cup — чашка: коротке «а».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "cap",
+        "ukrainian": "кепка",
+        "phrases": [
+          "He wears a baseball cap.",
+          "Take off your cap in class.",
+          "The wind blew my cap off my head.",
+          "I got a red cap for sunny days."
+        ]
+      },
+      {
+        "english": "cup",
+        "ukrainian": "чашка",
+        "phrases": [
+          "I'd like a cup of tea.",
+          "Don't drink from my cup!",
+          "The cup fell and broke.",
+          "She poured milk into the cup."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5014",
+    "tip": "Bag — сумка: широке «е-а». Bug — жучок: коротке «а».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "bag",
+        "ukrainian": "сумка",
+        "phrases": [
+          "My school bag is heavy.",
+          "Put the apples in the bag.",
+          "She carries a big bag on her shoulder.",
+          "I packed my bag for the trip."
+        ]
+      },
+      {
+        "english": "bug",
+        "ukrainian": "жук, комаха",
+        "phrases": [
+          "A green bug is walking on my arm.",
+          "Help! There's a bug in my soup!",
+          "This little bug has six legs.",
+          "The bird ate a bug."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5015",
+    "tip": "Hat — капелюх, шапка: широке «е-а». Hot — гарячий, спекотний: «а-а».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "hat",
+        "ukrainian": "капелюх, шапка",
+        "phrases": [
+          "Put on your hat, it's cold.",
+          "The magician pulled a rabbit out of his hat.",
+          "She has a funny hat on her head.",
+          "The snowman needs a hat."
+        ]
+      },
+      {
+        "english": "hot",
+        "ukrainian": "гарячий, спекотний",
+        "phrases": [
+          "The soup is too hot.",
+          "It's so hot today, let's go swimming!",
+          "Be careful, the oven is hot.",
+          "I like hot chocolate in winter."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5016",
+    "tip": "Ship — корабель, i. Shop — магазин, o.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "ship",
+        "ukrainian": "корабель",
+        "phrases": [
+          "The pirates jumped off the ship.",
+          "A ship is bigger than a boat.",
+          "The ship is out at sea.",
+          "The old ship sank in a storm."
+        ]
+      },
+      {
+        "english": "shop",
+        "ukrainian": "магазин",
+        "phrases": [
+          "I bought this toy in a small shop.",
+          "The shop closes at six.",
+          "There's a new pet shop on our street.",
+          "Can you get some bread from the shop?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5017",
+    "tip": "Walk — «вок», літера l мовчить. Work — «ворк», губи вперед.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "walk",
+        "ukrainian": "йти пішки, гуляти",
+        "phrases": [
+          "Let's walk to school, it's not far.",
+          "Can the baby walk yet?",
+          "I walk my dog in the park.",
+          "It's too far to walk, let's take a bus."
+        ]
+      },
+      {
+        "english": "work",
+        "ukrainian": "працювати; робота",
+        "phrases": [
+          "My dad goes to work by car.",
+          "Nurses work in hospitals.",
+          "We have to work hard before the test.",
+          "Mom comes home from work at six."
+        ]
+      }
+    ]
+  }
+]

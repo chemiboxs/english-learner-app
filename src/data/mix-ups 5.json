@@ -1,0 +1,229 @@
+[
+  {
+    "id": "5035",
+    "tip": "Quiet — тихий: два склади, «квай-ет». Quite — доволі: один склад, «квайт».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "quiet",
+        "ukrainian": "тихий",
+        "phrases": [
+          "Be quiet, the baby is sleeping.",
+          "The library is a quiet place.",
+          "It was so quiet that I heard a clock.",
+          "You're very quiet today. What's wrong?"
+        ]
+      },
+      {
+        "english": "quite",
+        "ukrainian": "доволі, досить",
+        "phrases": [
+          "The movie was quite good.",
+          "It's quite cold outside.",
+          "I'm quite sure he's right.",
+          "This bag is quite heavy."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5036",
+    "tip": "From — з, від: ro. Form — форма, бланк: or.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "from",
+        "ukrainian": "з, від, із",
+        "phrases": [
+          "I'm from Ukraine.",
+          "This letter is from my grandma.",
+          "We walked home from school.",
+          "Take a book from the shelf."
+        ]
+      },
+      {
+        "english": "form",
+        "ukrainian": "бланк, анкета; форма",
+        "phrases": [
+          "Please fill in this form.",
+          "Write your name on the form.",
+          "Clouds can form funny shapes.",
+          "Mom signed the form for the school trip."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5037",
+    "tip": "Then — потім (час). Than — ніж (порівняння): bigger than.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "then",
+        "ukrainian": "потім, тоді",
+        "phrases": [
+          "First we eat, then we play.",
+          "Do your homework, and then you can go out.",
+          "He sat down and then fell asleep.",
+          "Turn left, then turn right."
+        ]
+      },
+      {
+        "english": "than",
+        "ukrainian": "ніж (коли порівнюємо)",
+        "phrases": [
+          "I'm taller than my brother.",
+          "Cats are smaller than tigers.",
+          "This game is better than that one.",
+          "She has more books than me."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5038",
+    "tip": "Through — крізь: є r, «сру». Though — хоча: без r, «зоу».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "through",
+        "ukrainian": "крізь, через",
+        "phrases": [
+          "We walked through the forest.",
+          "The ball went through the window.",
+          "Look through this hole.",
+          "The train goes through a long tunnel."
+        ]
+      },
+      {
+        "english": "though",
+        "ukrainian": "хоча",
+        "phrases": [
+          "I like him, though he's a bit strange.",
+          "We went swimming, though it was cold.",
+          "Though she was tired, she finished the race.",
+          "It's a small house, though it has a big garden."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5039",
+    "tip": "Want — хотіти. Won't = will not: не буде, не стане.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "want",
+        "ukrainian": "хотіти",
+        "phrases": [
+          "I want a puppy for my birthday.",
+          "Do you want some cake?",
+          "They want to go home.",
+          "What do you want to be when you grow up?"
+        ]
+      },
+      {
+        "english": "won't",
+        "ukrainian": "не буду, не буде (will not)",
+        "phrases": [
+          "Don't worry, the dog won't bite you.",
+          "I promise I won't tell anyone.",
+          "It's broken, so it won't work.",
+          "Hurry up, the bus won't wait!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5040",
+    "tip": "Where — де. Were — були. We're = we are: ми є.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "where",
+        "ukrainian": "де, куди",
+        "phrases": [
+          "I can't find my shoes. Do you know where they are?",
+          "Tell me where you live.",
+          "Do you remember where we parked?",
+          "I don't know where he went."
+        ]
+      },
+      {
+        "english": "were",
+        "ukrainian": "були (минуле від are)",
+        "phrases": [
+          "We were at the zoo yesterday.",
+          "The kids were very happy.",
+          "You were right!",
+          "There were ten people in the room."
+        ]
+      },
+      {
+        "english": "we're",
+        "ukrainian": "ми (we are)",
+        "phrases": [
+          "Hurry up, we're late!",
+          "Mom, we're home!",
+          "I think we're lost.",
+          "Tomorrow we're going to the beach."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5041",
+    "tip": "Close — зачиняти. Clothes — одяг, усередині th. Звучать майже однаково!",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "close",
+        "ukrainian": "зачиняти, закривати",
+        "speech": "to close",
+        "phrases": [
+          "Please close the door.",
+          "Close your eyes and count to ten.",
+          "What time does the store close?",
+          "Don't forget to close the window."
+        ]
+      },
+      {
+        "english": "clothes",
+        "ukrainian": "одяг",
+        "phrases": [
+          "Put on some warm clothes.",
+          "I bought new clothes for school.",
+          "My clothes are dirty.",
+          "She has too many clothes in her closet."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5042",
+    "tip": "Of — «ов», належність або частина. Off — «оф», геть, вимкнено.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "of",
+        "ukrainian": "з, із (частина чогось)",
+        "phrases": [
+          "I'd like a glass of water.",
+          "He's the best player of all.",
+          "She ate a piece of cake.",
+          "What's the name of your dog?"
+        ]
+      },
+      {
+        "english": "off",
+        "ukrainian": "геть, з; вимкнено",
+        "phrases": [
+          "Turn off the light, please.",
+          "Take off your wet shoes.",
+          "The cat jumped off the table.",
+          "The TV is off."
+        ]
+      }
+    ]
+  }
+]

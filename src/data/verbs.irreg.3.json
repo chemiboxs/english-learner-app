@@ -1,0 +1,548 @@
+[
+  {
+    "id": "4043",
+    "ukrainian": "будувати",
+    "base": "build",
+    "past": "built",
+    "participle": "built",
+    "examples": {
+      "base": [
+        "Let's build a tree house!",
+        "Birds build nests."
+      ],
+      "past": [
+        "We built a sandcastle.",
+        "My grandpa built this house."
+      ],
+      "participle": [
+        "They have built a new school.",
+        "I have built a robot!"
+      ]
+    }
+  },
+  {
+    "id": "4039",
+    "ukrainian": "рости; вирощувати",
+    "base": "grow",
+    "past": "grew",
+    "participle": "grown",
+    "examples": {
+      "base": [
+        "Plants grow in the sun.",
+        "We grow tomatoes in the garden."
+      ],
+      "past": [
+        "She grew five centimeters last year.",
+        "My uncle grew the biggest pumpkin."
+      ],
+      "participle": [
+        "You have grown so much!",
+        "His hair has grown too long."
+      ]
+    }
+  },
+  {
+    "id": "4049",
+    "ukrainian": "навчати",
+    "base": "teach",
+    "past": "taught",
+    "participle": "taught",
+    "examples": {
+      "base": [
+        "Can you teach me to swim?",
+        "I want to teach my dog a trick."
+      ],
+      "past": [
+        "She taught us a new song.",
+        "Dad taught me to ride a bike."
+      ],
+      "participle": [
+        "He has taught here for ten years.",
+        "Who has taught you to dance like that?"
+      ]
+    }
+  },
+  {
+    "id": "4051",
+    "ukrainian": "ловити",
+    "base": "catch",
+    "past": "caught",
+    "participle": "caught",
+    "examples": {
+      "base": [
+        "Catch the ball!",
+        "Cats catch mice."
+      ],
+      "past": [
+        "I caught a big fish.",
+        "He caught the ball with one hand."
+      ],
+      "participle": [
+        "Have you caught anything yet?",
+        "The police have caught the thief."
+      ]
+    }
+  },
+  {
+    "id": "4052",
+    "ukrainian": "битися, боротися",
+    "base": "fight",
+    "past": "fought",
+    "participle": "fought",
+    "examples": {
+      "base": [
+        "Don't fight with your brother!",
+        "Knights fight dragons."
+      ],
+      "past": [
+        "The two dogs fought in the yard.",
+        "He fought like a lion."
+      ],
+      "participle": [
+        "They have fought about it all day.",
+        "She has always fought for her friends."
+      ]
+    }
+  },
+  {
+    "id": "4053",
+    "ukrainian": "продавати",
+    "base": "sell",
+    "past": "sold",
+    "participle": "sold",
+    "examples": {
+      "base": [
+        "They sell ice cream here.",
+        "I want to sell my old bike."
+      ],
+      "past": [
+        "We sold lemonade on the street.",
+        "He sold his car."
+      ],
+      "participle": [
+        "They have sold all the tickets.",
+        "Have you sold your old phone?"
+      ]
+    }
+  },
+  {
+    "id": "4056",
+    "ukrainian": "ламати, розбивати",
+    "base": "break",
+    "past": "broke",
+    "participle": "broken",
+    "examples": {
+      "base": [
+        "Be careful, don't break it!",
+        "Glass can break easily."
+      ],
+      "past": [
+        "I broke my arm.",
+        "Who broke the window?"
+      ],
+      "participle": [
+        "Somebody has broken my toy.",
+        "I have never broken a promise."
+      ]
+    }
+  },
+  {
+    "id": "4057",
+    "ukrainian": "їхати, вести (машину)",
+    "base": "drive",
+    "past": "drove",
+    "participle": "driven",
+    "examples": {
+      "base": [
+        "I'm too young to drive.",
+        "Can you drive me to school?"
+      ],
+      "past": [
+        "Dad drove all night.",
+        "She drove us to the airport."
+      ],
+      "participle": [
+        "Have you ever driven a tractor?",
+        "He has driven this bus for years."
+      ]
+    }
+  },
+  {
+    "id": "4062",
+    "ukrainian": "будити; прокидатися",
+    "base": "wake",
+    "past": "woke",
+    "participle": "woken",
+    "examples": {
+      "base": [
+        "Don't wake the baby.",
+        "I wake up early."
+      ],
+      "past": [
+        "A loud noise woke me.",
+        "She woke up at six."
+      ],
+      "participle": [
+        "You have woken the whole house!",
+        "Has he woken up yet?"
+      ]
+    }
+  },
+  {
+    "id": "4064",
+    "ukrainian": "співати",
+    "base": "sing",
+    "past": "sang",
+    "participle": "sung",
+    "examples": {
+      "base": [
+        "Let's sing a song.",
+        "Birds sing in the morning."
+      ],
+      "past": [
+        "She sang to the baby.",
+        "We sang all the way home."
+      ],
+      "participle": [
+        "I have never sung on a stage.",
+        "He has sung this song a hundred times."
+      ]
+    }
+  },
+  {
+    "id": "4065",
+    "ukrainian": "дзвонити (про дзвінок, телефон)",
+    "base": "ring",
+    "past": "rang",
+    "participle": "rung",
+    "examples": {
+      "base": [
+        "Did the phone ring?",
+        "Ring the bell and wait."
+      ],
+      "past": [
+        "The phone rang at midnight.",
+        "Somebody rang the doorbell."
+      ],
+      "participle": [
+        "The school bell has rung.",
+        "I have rung the bell three times!"
+      ]
+    }
+  },
+  {
+    "id": "4066",
+    "ukrainian": "літати",
+    "base": "fly",
+    "past": "flew",
+    "participle": "flown",
+    "examples": {
+      "base": [
+        "I wish I could fly.",
+        "Penguins can't fly."
+      ],
+      "past": [
+        "A bee flew into my ear!",
+        "We flew to Spain."
+      ],
+      "participle": [
+        "Have you ever flown in a plane?",
+        "The bird has flown away."
+      ]
+    }
+  },
+  {
+    "id": "4067",
+    "ukrainian": "трясти",
+    "base": "shake",
+    "past": "shook",
+    "participle": "shaken",
+    "examples": {
+      "base": [
+        "Shake the bottle first.",
+        "Don't shake the table!"
+      ],
+      "past": [
+        "The dog shook the water off.",
+        "He shook his head and said no."
+      ],
+      "participle": [
+        "I have shaken the box, but it's empty.",
+        "Have you shaken the juice?"
+      ]
+    }
+  },
+  {
+    "id": "4068",
+    "ukrainian": "кидати",
+    "base": "throw",
+    "past": "threw",
+    "participle": "thrown",
+    "examples": {
+      "base": [
+        "Throw me that pillow!",
+        "Don't throw stones."
+      ],
+      "past": [
+        "He threw a snowball at me.",
+        "She threw the paper in the trash."
+      ],
+      "participle": [
+        "Who has thrown my hat in the water?",
+        "I have thrown the ball over the fence."
+      ]
+    }
+  },
+  {
+    "id": "4069",
+    "ukrainian": "ховати(ся)",
+    "base": "hide",
+    "past": "hid",
+    "participle": "hidden",
+    "examples": {
+      "base": [
+        "Let's hide behind the tree.",
+        "Where did you hide my present?"
+      ],
+      "past": [
+        "The cat hid under the bed.",
+        "She hid the candy in a drawer."
+      ],
+      "participle": [
+        "I have hidden the treasure.",
+        "Where have you hidden the key?"
+      ]
+    }
+  },
+  {
+    "id": "4070",
+    "ukrainian": "кусати",
+    "base": "bite",
+    "past": "bit",
+    "participle": "bitten",
+    "examples": {
+      "base": [
+        "Does your dog bite?",
+        "Don't bite your nails."
+      ],
+      "past": [
+        "A mosquito bit me.",
+        "He bit into the apple."
+      ],
+      "participle": [
+        "Something has bitten my leg!",
+        "Has a snake ever bitten you?"
+      ]
+    }
+  },
+  {
+    "id": "4071",
+    "ukrainian": "дути",
+    "base": "blow",
+    "past": "blew",
+    "participle": "blown",
+    "examples": {
+      "base": [
+        "Blow on your soup, it's hot.",
+        "Blow out the candles!"
+      ],
+      "past": [
+        "The wind blew all night.",
+        "She blew a big bubble."
+      ],
+      "participle": [
+        "The wind has blown my hat away.",
+        "Have you blown out the candles?"
+      ]
+    }
+  },
+  {
+    "id": "4072",
+    "ukrainian": "вдаряти, влучати",
+    "base": "hit",
+    "past": "hit",
+    "participle": "hit",
+    "examples": {
+      "base": [
+        "Don't hit your sister!",
+        "Try to hit the ball."
+      ],
+      "past": [
+        "The ball hit me on the head.",
+        "He hit his knee on the table yesterday."
+      ],
+      "participle": [
+        "A car has hit the fence.",
+        "She has never hit anyone."
+      ]
+    }
+  },
+  {
+    "id": "4073",
+    "ukrainian": "боліти; завдавати болю",
+    "base": "hurt",
+    "past": "hurt",
+    "participle": "hurt",
+    "examples": {
+      "base": [
+        "My eyes hurt.",
+        "I don't want to hurt you."
+      ],
+      "past": [
+        "I hurt my knee yesterday.",
+        "His words hurt me."
+      ],
+      "participle": [
+        "Have you hurt yourself?",
+        "He has hurt his back."
+      ]
+    }
+  },
+  {
+    "id": "4074",
+    "ukrainian": "коштувати",
+    "base": "cost",
+    "past": "cost",
+    "participle": "cost",
+    "examples": {
+      "base": [
+        "How much does this toy cost?",
+        "These sneakers cost too much."
+      ],
+      "past": [
+        "It cost five dollars last week.",
+        "The tickets cost a lot yesterday."
+      ],
+      "participle": [
+        "This trip has cost a lot of money.",
+        "The new roof has cost us a fortune."
+      ]
+    }
+  },
+  {
+    "id": "4097",
+    "ukrainian": "їздити (верхи, на велосипеді)",
+    "base": "ride",
+    "past": "rode",
+    "participle": "ridden",
+    "examples": {
+      "base": [
+        "Can you ride a horse?",
+        "I ride my bike to school."
+      ],
+      "past": [
+        "She rode a camel in Egypt.",
+        "We rode our bikes to the lake."
+      ],
+      "participle": [
+        "Have you ever ridden an elephant?",
+        "I have ridden this pony before."
+      ]
+    }
+  },
+  {
+    "id": "4096",
+    "ukrainian": "красти",
+    "base": "steal",
+    "past": "stole",
+    "participle": "stolen",
+    "examples": {
+      "base": [
+        "It's wrong to steal.",
+        "Don't steal my fries!"
+      ],
+      "past": [
+        "A monkey stole my banana!",
+        "Someone stole his bike."
+      ],
+      "participle": [
+        "Somebody has stolen the painting.",
+        "The dog has stolen my sandwich."
+      ]
+    }
+  },
+  {
+    "id": "4029",
+    "ukrainian": "означати, мати на увазі",
+    "base": "mean",
+    "past": "meant",
+    "participle": "meant",
+    "examples": {
+      "base": [
+        "What does this word mean?",
+        "I don't know what you mean."
+      ],
+      "past": [
+        "I meant the other one.",
+        "She meant to call you."
+      ],
+      "participle": [
+        "I have always meant to tell you.",
+        "This gift has meant a lot to me."
+      ]
+    }
+  },
+  {
+    "id": "4085",
+    "ukrainian": "вчити(ся), вивчати",
+    "base": "learn",
+    "past": "learned / learnt",
+    "participle": "learned / learnt",
+    "examples": {
+      "base": [
+        "I want to learn magic tricks.",
+        "We learn English at school."
+      ],
+      "past": [
+        "I learned to swim last year.",
+        "She learned a new word today."
+      ],
+      "participle": [
+        "What have you learned today?",
+        "He has learned the poem by heart."
+      ]
+    }
+  },
+  {
+    "id": "4076",
+    "ukrainian": "годувати",
+    "base": "feed",
+    "past": "fed",
+    "participle": "fed",
+    "examples": {
+      "base": [
+        "Can I feed the ducks?",
+        "Don't forget to feed the cat."
+      ],
+      "past": [
+        "We fed the goats at the farm.",
+        "I fed the baby with a spoon."
+      ],
+      "participle": [
+        "Have you fed the fish?",
+        "Somebody has already fed the dog."
+      ]
+    }
+  },
+  {
+    "id": "4084",
+    "ukrainian": "нюхати; пахнути",
+    "base": "smell",
+    "past": "smelled / smelt",
+    "participle": "smelled / smelt",
+    "examples": {
+      "base": [
+        "Come and smell this flower!",
+        "I can smell pizza!"
+      ],
+      "past": [
+        "The dog smelled my shoes.",
+        "The kitchen smelled of cookies."
+      ],
+      "participle": [
+        "I have never smelled anything so bad!",
+        "Have you smelled this soap?"
+      ]
+    }
+  }
+]

@@ -1,0 +1,368 @@
+[
+  {
+    "id": "2458",
+    "ukrainian": "подзвонити, зробити дзвінок",
+    "english": "make a phone call",
+    "alternatives": [
+      "make a call"
+    ],
+    "phrases": [
+      "I need to make a phone call.",
+      "Can I make a phone call, please?",
+      "She went outside to make a phone call.",
+      "He made a phone call and left.",
+      "You can't make a phone call during the lesson.",
+      "Be quiet, Mom is making a phone call."
+    ]
+  },
+  {
+    "id": "2459",
+    "ukrainian": "відповісти на дзвінок",
+    "english": "answer the phone",
+    "alternatives": [
+      "pick up the phone"
+    ],
+    "phrases": [
+      "Can you answer the phone?",
+      "Nobody answered the phone.",
+      "Answer the phone, it might be Grandma!",
+      "I couldn't answer the phone, I was in the shower.",
+      "Why didn't you answer the phone?",
+      "He never answers the phone."
+    ]
+  },
+  {
+    "id": "2460",
+    "ukrainian": "надіслати повідомлення",
+    "english": "send a message",
+    "alternatives": [
+      "send a text"
+    ],
+    "phrases": [
+      "I'll send you a message.",
+      "Send me a message when you get there.",
+      "She sent a message to the whole class.",
+      "Did you send a message to Anna?",
+      "Oops! I sent the message to the wrong person.",
+      "Can I send a message from your phone?"
+    ]
+  },
+  {
+    "id": "2461",
+    "ukrainian": "зарядити телефон",
+    "english": "charge your phone",
+    "alternatives": [
+      "charge the phone"
+    ],
+    "phrases": [
+      "Don't forget to charge your phone.",
+      "I need to charge my phone.",
+      "Did you charge your phone last night?",
+      "Where can I charge my phone?",
+      "She forgot to charge her phone.",
+      "Charge your phone before the trip."
+    ]
+  },
+  {
+    "id": "2173",
+    "ukrainian": "заробляти гроші",
+    "english": "make money",
+    "alternatives": [
+      "earn money"
+    ],
+    "phrases": [
+      "How can kids make money?",
+      "She makes money by selling her pictures.",
+      "I washed cars to make money.",
+      "He wants to make a lot of money.",
+      "You can make money doing what you love.",
+      "We made some money selling lemonade."
+    ]
+  },
+  {
+    "id": "2462",
+    "ukrainian": "заощаджувати гроші",
+    "english": "save money",
+    "phrases": [
+      "I'm saving money for a new bike.",
+      "You should save money, not spend it all.",
+      "We walk to save money.",
+      "It's hard to save money when there's so much candy!",
+      "She saved money for a whole year.",
+      "I want to save some money for the trip."
+    ]
+  },
+  {
+    "id": "2463",
+    "ukrainian": "витрачати гроші",
+    "english": "spend money",
+    "phrases": [
+      "Don't spend all your money!",
+      "I spent my money on comics.",
+      "How do you spend money so fast?",
+      "My brother spends his money on games.",
+      "We didn't spend any money today.",
+      "I don't like to spend money on clothes."
+    ]
+  },
+  {
+    "id": "2464",
+    "ukrainian": "марнувати гроші",
+    "english": "waste money",
+    "phrases": [
+      "Don't waste your money on that.",
+      "It's silly to waste money.",
+      "I wasted my money on a toy that broke.",
+      "Why waste money on a taxi? We can walk.",
+      "She never wastes money.",
+      "That game is terrible, don't waste your money!"
+    ]
+  },
+  {
+    "id": "2465",
+    "ukrainian": "позичити гроші (у когось)",
+    "english": "borrow money",
+    "phrases": [
+      "Can I borrow some money?",
+      "I don't like to borrow money.",
+      "He borrowed money from his sister.",
+      "If you borrow money, you have to give it back.",
+      "She never borrows money from friends.",
+      "I had to borrow money for lunch."
+    ]
+  },
+  {
+    "id": "2208",
+    "ukrainian": "оплатити рахунок",
+    "english": "pay the bill",
+    "alternatives": [
+      "pay a bill"
+    ],
+    "phrases": [
+      "Dad paid the bill, and we left.",
+      "Who's going to pay the bill?",
+      "Did you pay the bill?",
+      "We can't leave until we pay the bill.",
+      "Let me pay the bill this time.",
+      "They forgot to pay the bill!"
+    ]
+  },
+  {
+    "id": "2466",
+    "ukrainian": "платити готівкою",
+    "english": "pay in cash",
+    "alternatives": [
+      "pay cash"
+    ],
+    "phrases": [
+      "Can I pay in cash?",
+      "You can only pay in cash here.",
+      "We paid in cash.",
+      "Do you want to pay in cash or by card?",
+      "Grandpa always pays in cash.",
+      "I have to pay in cash because I don't have a card."
+    ]
+  },
+  {
+    "id": "2467",
+    "ukrainian": "замовити їжу",
+    "english": "order food",
+    "phrases": [
+      "Let's order some food.",
+      "Are you ready to order food?",
+      "We ordered food and watched a movie.",
+      "There's nothing in the fridge, so let's order food.",
+      "They ordered too much food.",
+      "Can we order food tonight, please?"
+    ]
+  },
+  {
+    "id": "2468",
+    "ukrainian": "стояти в черзі",
+    "english": "stand in line",
+    "alternatives": [
+      "wait in line"
+    ],
+    "british": [
+      "stand in a queue",
+      "queue"
+    ],
+    "phrases": [
+      "We had to stand in line for an hour.",
+      "Please stand in line and wait.",
+      "I hate to stand in line.",
+      "They're standing in line for ice cream.",
+      "Do we have to stand in line for tickets?",
+      "Everybody has to stand in line, even you!"
+    ]
+  },
+  {
+    "id": "2469",
+    "ukrainian": "шуміти",
+    "english": "make noise",
+    "alternatives": [
+      "make a noise"
+    ],
+    "phrases": [
+      "Don't make noise, the baby is sleeping.",
+      "Who's making all that noise?",
+      "You can make noise outside.",
+      "The dog made a strange noise.",
+      "The kids next door make a lot of noise.",
+      "Try not to make noise when you come in."
+    ]
+  },
+  {
+    "id": "2470",
+    "ukrainian": "зробити безлад",
+    "english": "make a mess",
+    "phrases": [
+      "Don't make a mess!",
+      "Who made this mess?",
+      "You always make a mess in the kitchen.",
+      "The puppy made a mess on the carpet.",
+      "You can paint, but don't make a mess.",
+      "We made a big mess when we baked the cake."
+    ]
+  },
+  {
+    "id": "2471",
+    "ukrainian": "мати неприємності, вскочити в халепу",
+    "english": "get in trouble",
+    "alternatives": [
+      "get into trouble"
+    ],
+    "phrases": [
+      "You'll get in trouble if you do that.",
+      "I don't want to get in trouble.",
+      "He got in trouble at school.",
+      "Did you get in trouble?",
+      "She never gets in trouble.",
+      "If Dad sees this, we'll get in trouble!"
+    ]
+  },
+  {
+    "id": "2472",
+    "ukrainian": "застрягти",
+    "english": "get stuck",
+    "phrases": [
+      "The cat got stuck in the tree.",
+      "Don't put your head there, you'll get stuck!",
+      "The bus got stuck in the mud.",
+      "I got stuck on question five.",
+      "Help! I think I'm going to get stuck!",
+      "If you get stuck, ask the teacher."
+    ]
+  },
+  {
+    "id": "2473",
+    "ukrainian": "зробити комусь послугу",
+    "english": "do someone a favor",
+    "british": [
+      "do someone a favour"
+    ],
+    "phrases": [
+      "Can you do me a favor?",
+      "I did him a favor, and he forgot to say thanks.",
+      "Do me a favor and close the door.",
+      "She asked me to do her a favor.",
+      "I'll do you a favor if you do one for me.",
+      "Will you do us a favor and be quiet?"
+    ]
+  },
+  {
+    "id": "2474",
+    "ukrainian": "заснути",
+    "english": "fall asleep",
+    "alternatives": [
+      "go to sleep",
+      "get to sleep"
+    ],
+    "phrases": [
+      "I can't fall asleep.",
+      "Don't fall asleep during the movie!",
+      "He fell asleep on the bus.",
+      "The baby finally fell asleep.",
+      "I always fall asleep with a book in my hand.",
+      "Dad falls asleep in front of the TV."
+    ]
+  },
+  {
+    "id": "2475",
+    "ukrainian": "закохатися",
+    "english": "fall in love",
+    "phrases": [
+      "They fell in love at school.",
+      "Did you fall in love with her?",
+      "In the movie, a princess and a pirate fall in love.",
+      "I don't want to fall in love, I want to play football!",
+      "We fell in love with this puppy.",
+      "How did Grandma and Grandpa fall in love?"
+    ]
+  },
+  {
+    "id": "2476",
+    "ukrainian": "гадки не мати, зовсім не знати",
+    "english": "have no idea",
+    "phrases": [
+      "I have no idea.",
+      "I have no idea where my shoes are.",
+      "We had no idea it was your birthday!",
+      "Sorry, I have no idea what you mean.",
+      "She has no idea about the surprise.",
+      "They have no idea how to fix it."
+    ]
+  },
+  {
+    "id": "2238",
+    "ukrainian": "зникнути, загубитися",
+    "english": "go missing",
+    "phrases": [
+      "My socks always go missing.",
+      "Our cat went missing last week.",
+      "When did the money go missing?",
+      "Things often go missing in this house.",
+      "A famous picture went missing from the museum.",
+      "If anything goes missing, tell me."
+    ]
+  },
+  {
+    "id": "2252",
+    "ukrainian": "порушити закон",
+    "english": "break the law",
+    "phrases": [
+      "You can't break the law.",
+      "He broke the law and went to prison.",
+      "If you break the law, the police will come.",
+      "Even a king can't break the law.",
+      "They didn't know they were breaking the law.",
+      "Is it okay to break the law to help someone?"
+    ]
+  },
+  {
+    "id": "2322",
+    "ukrainian": "розгадати таємницю",
+    "english": "solve a mystery",
+    "phrases": [
+      "The kids solved the mystery of the old house.",
+      "I want to solve a mystery like a detective.",
+      "Nobody could solve the mystery.",
+      "We solved the mystery! The dog ate it.",
+      "Can you help me solve a mystery?",
+      "In this book, three friends solve a mystery."
+    ]
+  },
+  {
+    "id": "2477",
+    "ukrainian": "отримати дозвіл",
+    "english": "get permission",
+    "phrases": [
+      "You have to get permission from your parents.",
+      "I got permission to stay up late!",
+      "Did you get permission to use this?",
+      "We need to get permission from the teacher.",
+      "Nobody got permission to leave.",
+      "First get permission, then open the door."
+    ]
+  }
+]

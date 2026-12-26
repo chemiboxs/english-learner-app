@@ -1,0 +1,681 @@
+[
+  {
+    "id": "251",
+    "ukrainian": "сукня",
+    "english": "dress",
+    "phrases": [
+      "That dress really suits you!",
+      "My sister bought a new dress for her birthday.",
+      "This dress is too tight. Do you have a bigger one?",
+      "My cousin wore a long white dress at her wedding.",
+      "I spilled juice on my new dress.",
+      "She never wears a dress. She prefers jeans."
+    ]
+  },
+  {
+    "id": "252",
+    "ukrainian": "куртка",
+    "english": "jacket",
+    "phrases": [
+      "Take a jacket. It'll be cold later.",
+      "Is this your jacket or mine?",
+      "I can't close my jacket. The zipper is broken.",
+      "I gave her my jacket because she was cold.",
+      "There's something in my jacket pocket.",
+      "He forgot his jacket at school yesterday."
+    ]
+  },
+  {
+    "id": "253",
+    "ukrainian": "шапка; капелюх",
+    "english": "hat",
+    "phrases": [
+      "The wind blew my hat into the river.",
+      "Put your hat on. It's freezing!",
+      "That's a funny hat! Where did you get it?",
+      "The magician pulled a rabbit out of his hat.",
+      "Grandpa always wears a hat, even in the house.",
+      "I've lost my hat again."
+    ]
+  },
+  {
+    "id": "254",
+    "ukrainian": "взуття",
+    "english": "shoes",
+    "alternatives": [
+      "footwear"
+    ],
+    "phrases": [
+      "I can't find my other shoe!",
+      "Take off your shoes before you come in.",
+      "These shoes hurt my feet.",
+      "My shoes are full of water.",
+      "Can you help me tie my shoes?",
+      "I need new shoes for the wedding."
+    ]
+  },
+  {
+    "id": "255",
+    "ukrainian": "шкарпетка",
+    "english": "sock",
+    "phrases": [
+      "Why is there always one sock missing?",
+      "I've got a hole in my sock.",
+      "I put on some warm socks and went back to bed.",
+      "The dog ran off with my sock.",
+      "He's wearing one blue sock and one green one.",
+      "My socks have colorful pictures on them."
+    ]
+  },
+  {
+    "id": "256",
+    "ukrainian": "джинси",
+    "english": "jeans",
+    "phrases": [
+      "I wear jeans almost every day.",
+      "These jeans don't fit me anymore.",
+      "Can I wear jeans to the party?",
+      "I found some money in my old jeans.",
+      "My jeans are still wet, so I'll wear shorts.",
+      "She bought a pair of jeans at the shop."
+    ]
+  },
+  {
+    "id": "257",
+    "ukrainian": "светр",
+    "english": "sweater",
+    "alternatives": [
+      "pullover"
+    ],
+    "british": [
+      "jumper"
+    ],
+    "phrases": [
+      "It's cold in here. Do you want my sweater?",
+      "My grandmother knitted a warm sweater for me.",
+      "This sweater is so itchy that I can't wear it.",
+      "I left my sweater at your house yesterday.",
+      "She was wearing her dad's old sweater.",
+      "I pulled my sweater over my head and got stuck!"
+    ]
+  },
+  {
+    "id": "249",
+    "ukrainian": "футболка",
+    "english": "T-shirt",
+    "alternatives": [
+      "tee"
+    ],
+    "phrases": [
+      "It's too cold for a T-shirt today.",
+      "I got this T-shirt at a concert.",
+      "Your T-shirt is on inside out!",
+      "There's a hole in my favorite T-shirt.",
+      "He wears a T-shirt even in winter.",
+      "This T-shirt is too small for me now, so you can have it."
+    ]
+  },
+  {
+    "id": "250",
+    "ukrainian": "штани",
+    "english": "pants",
+    "british": [
+      "trousers"
+    ],
+    "phrases": [
+      "These pants are too long. Can you make them shorter?",
+      "I tore my pants when I climbed over the fence.",
+      "You can't wear those pants. They're dirty!",
+      "He put on his pants before leaving home.",
+      "There was a ten in the pocket of my old pants!",
+      "He fell in the mud and got his pants dirty."
+    ]
+  },
+  {
+    "id": "538",
+    "ukrainian": "сорочка",
+    "english": "shirt",
+    "phrases": [
+      "This shirt doesn't go with those pants.",
+      "I spilled soup on my white shirt.",
+      "Do you have this shirt in a smaller size?",
+      "He was wearing a shirt with pineapples on it.",
+      "I need a clean shirt for the concert.",
+      "One of my shirt buttons came off."
+    ]
+  },
+  {
+    "id": "539",
+    "ukrainian": "спідниця",
+    "english": "skirt",
+    "phrases": [
+      "My skirt got caught in the door!",
+      "Does this skirt go with my top?",
+      "You can't climb trees in that skirt!",
+      "My sister made this skirt herself.",
+      "I like the skirt, but it's too long.",
+      "She was wearing a green skirt and red boots."
+    ]
+  },
+  {
+    "id": "537",
+    "ukrainian": "пальто",
+    "english": "coat",
+    "phrases": [
+      "Put your coat on. It's freezing!",
+      "I can't find my coat anywhere.",
+      "You can hang your coat over there.",
+      "Whose coat is this?",
+      "This coat is too small for me now.",
+      "I took off my coat because I was too hot."
+    ]
+  },
+  {
+    "id": "540",
+    "ukrainian": "шарф",
+    "english": "scarf",
+    "phrases": [
+      "Take a scarf. It's windy outside.",
+      "My grandma is making me a scarf.",
+      "I left my scarf on the bus.",
+      "We used Dad's scarf for the snowman.",
+      "He had a scarf around his face, so I didn't recognize him.",
+      "This scarf is so soft!"
+    ]
+  },
+  {
+    "id": "336",
+    "ukrainian": "рукавички",
+    "english": "gloves",
+    "phrases": [
+      "It's freezing! Where are your gloves?",
+      "I've lost one of my gloves again.",
+      "My hands are cold because I forgot my gloves.",
+      "You can't use your phone with gloves on.",
+      "These gloves are wet from the snow.",
+      "My grandma made me these gloves."
+    ]
+  },
+  {
+    "id": "542",
+    "ukrainian": "чобіт",
+    "english": "boot",
+    "phrases": [
+      "There's something in my left boot!",
+      "My boots are full of snow.",
+      "Put your boots on. It's really wet outside.",
+      "One boot was by the door, but where was the other?",
+      "I need some new boots for the winter.",
+      "The dog has eaten one of my boots!"
+    ]
+  },
+  {
+    "id": "1094",
+    "ukrainian": "одяг",
+    "english": "clothes",
+    "phrases": [
+      "Put your clothes in the closet.",
+      "My clothes are soaking wet!",
+      "I need some new clothes for school.",
+      "She's wearing her sister's old clothes.",
+      "Take some warm clothes with you.",
+      "There are clothes all over your bed."
+    ]
+  },
+  {
+    "id": "414",
+    "ukrainian": "носити (одяг)",
+    "english": "wear",
+    "phrases": [
+      "What are you going to wear to the party?",
+      "I don't want to wear that hat!",
+      "Is he wearing his pajamas?",
+      "She wore different socks by mistake.",
+      "We have to wear a uniform at school.",
+      "Do you wear glasses?"
+    ]
+  },
+  {
+    "id": "370",
+    "ukrainian": "пробувати",
+    "english": "try",
+    "phrases": [
+      "Try this soup. It's delicious!",
+      "I tried to call you, but your phone was off.",
+      "Can I try on these shoes?",
+      "Just try it! You might like it.",
+      "Try again. You were really close!",
+      "I'm trying to sleep. Please be quiet."
+    ]
+  },
+  {
+    "id": "1045",
+    "ukrainian": "класти",
+    "english": "put",
+    "phrases": [
+      "Put your phone away, please.",
+      "Who put salt in the sugar bowl?",
+      "She put too much sugar in my tea.",
+      "Put it on the table.",
+      "I can't remember where I put it.",
+      "He put his arm around his little brother."
+    ]
+  },
+  {
+    "id": "1056",
+    "ukrainian": "красивий",
+    "english": "beautiful",
+    "alternatives": [
+      "pretty",
+      "lovely"
+    ],
+    "phrases": [
+      "What a beautiful day!",
+      "The sky was beautiful last night.",
+      "She has a beautiful voice.",
+      "That's the most beautiful horse I've ever seen.",
+      "It's a small town, but it's really beautiful.",
+      "Your drawing is beautiful. Can I keep it?"
+    ]
+  },
+  {
+    "id": "836",
+    "ukrainian": "приємний; милий",
+    "english": "nice",
+    "phrases": [
+      "Have a nice day!",
+      "The weather was nice, so we ate outside.",
+      "She was really nice to us.",
+      "That's nice of you!",
+      "It's nice and warm in here.",
+      "What a nice surprise!"
+    ]
+  },
+  {
+    "id": "1057",
+    "ukrainian": "теплий",
+    "english": "warm",
+    "phrases": [
+      "Come inside. It's nice and warm.",
+      "Is it warm enough to swim?",
+      "Put on something warm.",
+      "The sand was warm under our feet.",
+      "The cat found a warm place by the window.",
+      "It gets warmer in April."
+    ]
+  },
+  {
+    "id": "676",
+    "ukrainian": "мокрий",
+    "english": "wet",
+    "phrases": [
+      "Your hair is still wet!",
+      "My socks are wet.",
+      "We got wet on the way home.",
+      "Careful! The floor's wet.",
+      "It was a cold, wet day.",
+      "The wet dog jumped onto my bed."
+    ]
+  },
+  {
+    "id": "677",
+    "ukrainian": "сухий",
+    "english": "dry",
+    "phrases": [
+      "Are your shoes dry yet?",
+      "My mouth is really dry.",
+      "This cake is a bit dry.",
+      "It's been a very dry summer.",
+      "Come in and get dry.",
+      "Put on some dry clothes, or you'll get cold."
+    ]
+  },
+  {
+    "id": "1167",
+    "ukrainian": "розмір",
+    "english": "size",
+    "phrases": [
+      "What size shoes do you wear?",
+      "Do you have this in a bigger size?",
+      "These jeans are the wrong size.",
+      "The two boxes are the same size.",
+      "I saw a spider the size of my hand!",
+      "Try a smaller size."
+    ]
+  },
+  {
+    "id": "660",
+    "ukrainian": "кишеня",
+    "english": "pocket",
+    "phrases": [
+      "There's a hole in my pocket.",
+      "What have you got in your pocket?",
+      "My keys fell out of my pocket.",
+      "Take your hands out of your pockets.",
+      "These pants don't have any pockets!",
+      "I found an old sweet in my coat pocket."
+    ]
+  },
+  {
+    "id": "127",
+    "ukrainian": "парасолька",
+    "english": "umbrella",
+    "phrases": [
+      "The wind was so strong that it broke my umbrella.",
+      "Take your umbrella because it's going to rain.",
+      "I left my umbrella on the bus yesterday.",
+      "I forgot my umbrella and got completely wet.",
+      "We shared one small umbrella, and we both got wet.",
+      "Whose umbrella is this? Somebody left it by the door."
+    ]
+  },
+  {
+    "id": "1038",
+    "ukrainian": "погода",
+    "english": "weather",
+    "phrases": [
+      "What's the weather like today?",
+      "We had great weather on our trip.",
+      "The weather changed, and it started to snow.",
+      "I don't like going out in this weather.",
+      "If the weather's good, we'll have a picnic.",
+      "We can't fly in such bad weather."
+    ]
+  },
+  {
+    "id": "128",
+    "ukrainian": "хмарно",
+    "english": "cloudy",
+    "phrases": [
+      "The sky is cloudy, so it may rain soon.",
+      "It was too cloudy to see any stars last night.",
+      "It's cloudy this morning, but it isn't cold.",
+      "You can still get sunburnt on a cloudy day.",
+      "If it's cloudy tomorrow, we won't go to the beach.",
+      "It was cloudy in the morning but sunny in the afternoon."
+    ]
+  },
+  {
+    "id": "129",
+    "ukrainian": "сніжно",
+    "english": "snowy",
+    "phrases": [
+      "The road was snowy, so Dad drove very slowly.",
+      "It was a cold, snowy day, and nobody wanted to go out.",
+      "I love snowy mornings when there's no school!",
+      "Look at this photo of our street on a snowy night.",
+      "My boots were wet after our walk through the snowy forest.",
+      "We're hoping for a snowy winter this year."
+    ]
+  },
+  {
+    "id": "1150",
+    "ukrainian": "вітряно; вітряний",
+    "english": "windy",
+    "phrases": [
+      "It's too windy for an umbrella.",
+      "It was cold and windy yesterday.",
+      "Hold on to your hat! It's windy.",
+      "Is it windy outside?",
+      "Windy days are great for flying kites.",
+      "It's always windy on this hill."
+    ]
+  },
+  {
+    "id": "412",
+    "ukrainian": "приносити",
+    "english": "bring",
+    "phrases": [
+      "Bring your swimsuit if you want to swim.",
+      "Can I bring a friend?",
+      "I brought you some soup.",
+      "Can you bring me my glasses?",
+      "The dog brought me a dead mouse!",
+      "Everyone should bring something to eat."
+    ]
+  },
+  {
+    "id": "724",
+    "ukrainian": "шорти",
+    "english": "shorts",
+    "phrases": [
+      "It's too cold for shorts!",
+      "My dad wears shorts all year round.",
+      "Can I wear shorts to school?",
+      "I forgot to pack my shorts.",
+      "These shorts have no pockets.",
+      "He was wearing shorts in the snow!"
+    ]
+  },
+  {
+    "id": "221",
+    "ukrainian": "завжди",
+    "english": "always",
+    "phrases": [
+      "I always brush my teeth before I go to bed.",
+      "You always say that, but you never do it!",
+      "My phone always dies when I need it.",
+      "My father always drinks coffee in the morning.",
+      "It always rains when we go camping.",
+      "He always wins when we play cards."
+    ]
+  },
+  {
+    "id": "222",
+    "ukrainian": "ніколи",
+    "english": "never",
+    "phrases": [
+      "I've never been to London, but I'd love to go.",
+      "He never forgets a birthday.",
+      "Never open the door to strangers.",
+      "My cat never comes when I call her.",
+      "I'll never eat that again! It was horrible.",
+      "My brother never wakes up on time."
+    ]
+  },
+  {
+    "id": "317",
+    "ukrainian": "іноді",
+    "english": "sometimes",
+    "phrases": [
+      "I sometimes forget to charge my phone.",
+      "Sometimes I just want to stay in bed all day.",
+      "My dad sometimes picks me up from school.",
+      "We sometimes have breakfast for dinner!",
+      "It sometimes snows here in April.",
+      "Sometimes my brother is really annoying."
+    ]
+  },
+  {
+    "id": "572",
+    "ukrainian": "часто",
+    "english": "often",
+    "phrases": [
+      "How often do you wash your hair?",
+      "I don't see my cousins very often.",
+      "We often go there for ice cream.",
+      "It doesn't often snow here.",
+      "I often forget where I put things.",
+      "She's often late for school."
+    ]
+  },
+  {
+    "id": "1029",
+    "ukrainian": "зазвичай",
+    "english": "usually",
+    "alternatives": [
+      "normally"
+    ],
+    "phrases": [
+      "What do you usually have for breakfast?",
+      "I'm not usually this late!",
+      "I usually walk, but today I took the bus.",
+      "He's usually very quiet.",
+      "We usually go to my grandma's on Sundays.",
+      "It doesn't usually take this long."
+    ]
+  },
+  {
+    "id": "225",
+    "ukrainian": "потребувати; потрібно",
+    "english": "need",
+    "phrases": [
+      "I need to go to the bathroom. Can we stop?",
+      "Do we need tickets, or is it free?",
+      "I need a new pair of shoes. These are too small.",
+      "You need good shoes for this walk.",
+      "You don't need to shout. I can hear you!",
+      "We need to leave now, or we'll miss the train."
+    ]
+  },
+  {
+    "id": "374",
+    "ukrainian": "чекати",
+    "english": "wait",
+    "phrases": [
+      "Wait for me!",
+      "We waited almost twenty minutes for the bus.",
+      "I can't wait for the holidays!",
+      "Please wait until I finish.",
+      "Wait here. I'll be right back.",
+      "What are we waiting for? Let's go!"
+    ]
+  },
+  {
+    "id": "419",
+    "ukrainian": "чути",
+    "english": "hear",
+    "phrases": [
+      "Did you hear that noise?",
+      "I can't hear you. It's too loud in here.",
+      "I'm sorry to hear that.",
+      "Have you heard the news?",
+      "I heard you talking in your sleep.",
+      "Can you hear the sea?"
+    ]
+  },
+  {
+    "id": "340",
+    "ukrainian": "запитувати",
+    "english": "ask",
+    "phrases": [
+      "Can I ask you something?",
+      "Just ask the teacher if you don't understand.",
+      "He asked me for my phone number.",
+      "I asked my parents for a dog, but they said no.",
+      "She asked if she could join us.",
+      "Why do you ask?"
+    ]
+  },
+  {
+    "id": "219",
+    "ukrainian": "відповідь; відповідати",
+    "english": "answer",
+    "alternatives": [
+      "reply"
+    ],
+    "phrases": [
+      "I know the answer! Can I say it?",
+      "I rang the doorbell, but nobody answered.",
+      "The answer is on the back of the card.",
+      "Why didn't you answer my message?",
+      "Don't tell me the answer. I want to guess!",
+      "She got every answer right except one."
+    ]
+  },
+  {
+    "id": "493",
+    "ukrainian": "теж (так само)",
+    "english": "too",
+    "alternatives": [
+      "also",
+      "as well"
+    ],
+    "phrases": [
+      "I love you too!",
+      "Can I come too?",
+      "I'm hungry too. Let's eat.",
+      "My brother wants one too!",
+      "Me too!",
+      "It was cold, and it was raining too."
+    ]
+  },
+  {
+    "id": "1131",
+    "ukrainian": "усі; весь (перед іменником)",
+    "english": "all",
+    "phrases": [
+      "All my friends can swim.",
+      "Did you eat it all?",
+      "We stayed in our pajamas all morning.",
+      "We all laughed.",
+      "Is that all?",
+      "All the lights were off."
+    ]
+  },
+  {
+    "id": "304",
+    "ukrainian": "правий (не лівий)",
+    "english": "right",
+    "phrases": [
+      "Turn right at the corner to find the shop.",
+      "Raise your right hand if you agree.",
+      "I hurt my right arm, so I can't write.",
+      "The bathroom is the second door on the right.",
+      "You've got your right shoe on the wrong foot!",
+      "Our house is on the right, just after the bridge."
+    ]
+  },
+  {
+    "id": "305",
+    "ukrainian": "лівий (не правий)",
+    "english": "left",
+    "phrases": [
+      "Go left at the traffic lights.",
+      "I write with my left hand.",
+      "You've got something in your left eye.",
+      "In Britain, people drive on the left.",
+      "There's a small shop on your left.",
+      "My left ear hurts."
+    ]
+  },
+  {
+    "id": "1108",
+    "ukrainian": "в; у (куди?)",
+    "english": "into",
+    "phrases": [
+      "She got into the car.",
+      "The frog jumped into the pond.",
+      "He walked into the wrong classroom.",
+      "Pour the milk into a bowl.",
+      "Come into the kitchen. It's warmer.",
+      "The bird flew into our window."
+    ]
+  },
+  {
+    "id": "315",
+    "ukrainian": "рано",
+    "english": "early",
+    "phrases": [
+      "I had to get up early to catch the train.",
+      "We're too early. The doors aren't open yet.",
+      "Can we leave a bit early today?",
+      "It's too early to go to bed!",
+      "My grandma always wakes up early.",
+      "You're early! I'm not ready yet."
+    ]
+  },
+  {
+    "id": "40",
+    "ukrainian": "дивитися (фільм, телевізор)",
+    "english": "watch",
+    "phrases": [
+      "We watch a film together every Friday night.",
+      "I like to watch cartoons on Sunday morning.",
+      "Do you want to watch football with me?",
+      "My cat likes to watch the birds through the window.",
+      "My parents watch the news after dinner.",
+      "Watch me, I can ride a bike!"
+    ]
+  }
+]

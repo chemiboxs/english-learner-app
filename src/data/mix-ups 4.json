@@ -1,0 +1,282 @@
+[
+  {
+    "id": "5025",
+    "tip": "Bottle — пляшка (tt, le). Bottom — дно (на кінці m). Button — ґудзик, кнопка (на кінці n).",
+    "listen": "word",
+    "words": [
+      {
+        "english": "bottle",
+        "ukrainian": "пляшка",
+        "phrases": [
+          "I need a bottle of water.",
+          "The baby drinks milk from a bottle.",
+          "Who left an empty bottle on the table?",
+          "He opened the bottle and drank all the juice."
+        ]
+      },
+      {
+        "english": "bottom",
+        "ukrainian": "дно, низ",
+        "phrases": [
+          "The ship is at the bottom of the sea.",
+          "Write your name at the bottom of the page.",
+          "We ran to the bottom of the hill.",
+          "My key was at the bottom of my bag."
+        ]
+      },
+      {
+        "english": "button",
+        "ukrainian": "ґудзик; кнопка",
+        "phrases": [
+          "Press the red button to start.",
+          "I lost a button from my shirt.",
+          "Don't touch that button!",
+          "My coat has one big button."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5026",
+    "tip": "House — будинок: u. Horse — кінь: r.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "house",
+        "ukrainian": "будинок",
+        "phrases": [
+          "Our house has a red roof.",
+          "They live in a big house.",
+          "Who lives in that old house?",
+          "There are five rooms in the house."
+        ]
+      },
+      {
+        "english": "horse",
+        "ukrainian": "кінь",
+        "phrases": [
+          "She can ride a horse.",
+          "The horse ran across the field.",
+          "A horse has four legs and a long tail.",
+          "The knight jumped on his horse."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5027",
+    "tip": "Bread — хліб, у середині ea. Break — ламати, на кінці k. Звучать по-різному: «бред» і «брейк».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "bread",
+        "ukrainian": "хліб",
+        "phrases": [
+          "I'd like some bread and butter.",
+          "Dad baked fresh bread.",
+          "We need bread to make sandwiches.",
+          "The ducks ate all our bread."
+        ]
+      },
+      {
+        "english": "break",
+        "ukrainian": "ламати, розбивати",
+        "phrases": [
+          "Be careful, don't break the window!",
+          "If you drop it, it will break.",
+          "How did you break your arm?",
+          "Eggs break easily."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5028",
+    "tip": "Beach — пляж, ea: довгий звук. Bench — лавка, en: короткий.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "beach",
+        "ukrainian": "пляж",
+        "phrases": [
+          "We built a sandcastle on the beach.",
+          "I found shells on the beach.",
+          "Let's go to the beach and swim.",
+          "The beach was full of people in swimsuits."
+        ]
+      },
+      {
+        "english": "bench",
+        "ukrainian": "лавка",
+        "phrases": [
+          "We sat on a bench in the park.",
+          "An old man is sleeping on the bench.",
+          "This bench is wet, don't sit on it!",
+          "There's a wooden bench under the tree."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5029",
+    "tip": "Soap — мило, «соуп». Soup — суп, «суп».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "soap",
+        "ukrainian": "мило",
+        "phrases": [
+          "Wash your hands with soap.",
+          "The soap smells like flowers.",
+          "I got soap in my eyes!",
+          "There's no soap in the bathroom."
+        ]
+      },
+      {
+        "english": "soup",
+        "ukrainian": "суп",
+        "phrases": [
+          "This tomato soup is delicious.",
+          "Eat your soup with a spoon.",
+          "Grandma made chicken soup.",
+          "Can I have another bowl of soup?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5030",
+    "tip": "Kitchen починається з k, chicken — з ch. Склади ніби помінялися місцями!",
+    "listen": "word",
+    "words": [
+      {
+        "english": "kitchen",
+        "ukrainian": "кухня",
+        "phrases": [
+          "Mom is cooking in the kitchen.",
+          "The fridge is in the kitchen.",
+          "Something in the kitchen smells good.",
+          "Our kitchen has a big table."
+        ]
+      },
+      {
+        "english": "chicken",
+        "ukrainian": "курка, курча",
+        "phrases": [
+          "The chicken laid an egg.",
+          "We had fried chicken for dinner.",
+          "A little yellow chicken ran after its mother.",
+          "Why did the chicken cross the road?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5031",
+    "tip": "Hungry — голодний, від hunger. Angry — злий, починається з a.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "hungry",
+        "ukrainian": "голодний",
+        "phrases": [
+          "I'm hungry, let's eat something.",
+          "Feed the cat, she's hungry.",
+          "I didn't have lunch, so I'm very hungry.",
+          "The hungry bear was looking for food."
+        ]
+      },
+      {
+        "english": "angry",
+        "ukrainian": "злий, сердитий",
+        "phrases": [
+          "Dad was angry because I broke his phone.",
+          "Please don't be angry with me.",
+          "The angry dog barked at us.",
+          "Mom gets angry when I tell lies."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5032",
+    "tip": "Tuesday починається з tu. Thursday — з thu: кінчик язика між зубами.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "Tuesday",
+        "ukrainian": "вівторок",
+        "phrases": [
+          "The day after Monday is Tuesday.",
+          "Tuesday comes before Wednesday.",
+          "If today is Monday, tomorrow is Tuesday.",
+          "Tuesday is the second day of the school week."
+        ]
+      },
+      {
+        "english": "Thursday",
+        "ukrainian": "четвер",
+        "phrases": [
+          "The day after Wednesday is Thursday.",
+          "Thursday comes before Friday.",
+          "If today is Wednesday, tomorrow is Thursday.",
+          "Thursday is the fourth day of the school week."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5033",
+    "tip": "Word — слово. World — світ: перед d є ще l.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "word",
+        "ukrainian": "слово",
+        "phrases": [
+          "How do you spell this word?",
+          "I don't know that word in English.",
+          "He didn't say a word.",
+          "What does the word \"huge\" mean?"
+        ]
+      },
+      {
+        "english": "world",
+        "ukrainian": "світ",
+        "phrases": [
+          "I want to travel around the world.",
+          "This is the tallest building in the world.",
+          "There are many countries in the world.",
+          "She has friends all over the world."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5034",
+    "tip": "Desert — пустеля, одна s. Dessert — десерт, дві s: хочеться подвійну порцію!",
+    "listen": "word",
+    "words": [
+      {
+        "english": "desert",
+        "ukrainian": "пустеля",
+        "phrases": [
+          "Camels live in the desert.",
+          "It almost never rains in the desert.",
+          "There's only sand in this desert.",
+          "They crossed the hot desert at night."
+        ]
+      },
+      {
+        "english": "dessert",
+        "ukrainian": "десерт",
+        "phrases": [
+          "We had ice cream for dessert.",
+          "Finish your soup, then you get dessert.",
+          "My favorite dessert is apple pie.",
+          "There's always room for dessert!"
+        ]
+      }
+    ]
+  }
+]

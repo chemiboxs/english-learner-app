@@ -1,0 +1,219 @@
+[
+  {
+    "id": "5001",
+    "tip": "У слові ship звук короткий, а в sheep довгий: «і-і-і».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "ship",
+        "ukrainian": "корабель",
+        "phrases": [
+          "The ship sailed across the ocean.",
+          "A big ship is in the port.",
+          "The captain stood on his ship.",
+          "We went to the island on a ship."
+        ]
+      },
+      {
+        "english": "sheep",
+        "ukrainian": "вівця",
+        "phrases": [
+          "The sheep is eating grass.",
+          "We get wool from a sheep.",
+          "The farmer lost one sheep.",
+          "A baby sheep is called a lamb."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5002",
+    "tip": "У слові live звук короткий, а в leave довгий: «і-і-і».",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "live",
+        "ukrainian": "жити",
+        "speech": "to live",
+        "phrases": [
+          "I live in a small house.",
+          "Fish live in water.",
+          "Where do you live?",
+          "My grandparents live in a village."
+        ]
+      },
+      {
+        "english": "leave",
+        "ukrainian": "іти геть; залишати",
+        "phrases": [
+          "We have to leave now, or we'll be late.",
+          "Don't leave your bag on the bus!",
+          "The train will leave in five minutes.",
+          "Please leave your shoes at the door."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5003",
+    "tip": "Sit — це дія, звук короткий. Seat — це місце, звук довгий.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "sit",
+        "ukrainian": "сидіти, сідати",
+        "phrases": [
+          "Come and sit next to me.",
+          "The dog can sit and give a paw.",
+          "Don't sit on my hat!",
+          "We always sit together at lunch."
+        ]
+      },
+      {
+        "english": "seat",
+        "ukrainian": "місце (для сидіння)",
+        "phrases": [
+          "Is this seat free?",
+          "I want the seat by the window.",
+          "There's gum on my seat!",
+          "He gave his seat to an old lady."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5004",
+    "tip": "У слові it звук короткий, а в eat довгий: «і-і-і».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "it",
+        "ukrainian": "воно; це (про річ або тварину)",
+        "phrases": [
+          "I found a coin, and it was gold!",
+          "Where's my phone? I can't find it.",
+          "Look at that dog, it can dance!",
+          "This is my cake. Don't touch it!"
+        ]
+      },
+      {
+        "english": "eat",
+        "ukrainian": "їсти",
+        "phrases": [
+          "Rabbits eat carrots.",
+          "I want to eat pizza tonight.",
+          "What do you eat for breakfast?",
+          "Don't eat all the cookies!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5005",
+    "tip": "This — про щось одне, звук короткий. These — про кілька, звук довгий.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "this",
+        "ukrainian": "цей, ця, це (одне, близько)",
+        "phrases": [
+          "Is this your pen?",
+          "I love this song!",
+          "What does this word mean?",
+          "I want this toy, not that one."
+        ]
+      },
+      {
+        "english": "these",
+        "ukrainian": "ці (кілька, близько)",
+        "phrases": [
+          "Are these your shoes?",
+          "Look at these flowers!",
+          "I can't carry all these bags.",
+          "Who made these cookies?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5006",
+    "tip": "Fill — наповнювати, звук короткий. Feel — відчувати, звук довгий.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "fill",
+        "ukrainian": "наповнювати",
+        "phrases": [
+          "Can you fill my glass with water?",
+          "Let's fill the box with toys.",
+          "Please fill the bucket.",
+          "They fill the pool every summer."
+        ]
+      },
+      {
+        "english": "feel",
+        "ukrainian": "почуватися, відчувати",
+        "phrases": [
+          "I feel tired today.",
+          "Do you feel better now?",
+          "Can you feel the wind?",
+          "I always feel happy at the beach."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5007",
+    "tip": "У слові pull звук короткий, а в pool довгий: «у-у-у».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "pull",
+        "ukrainian": "тягнути",
+        "phrases": [
+          "Don't pull my hair!",
+          "You have to pull the door, not push it.",
+          "Two dogs pull the sled.",
+          "Can you pull me up the hill?"
+        ]
+      },
+      {
+        "english": "pool",
+        "ukrainian": "басейн",
+        "phrases": [
+          "We swim in the pool.",
+          "The water in the pool is cold.",
+          "Our hotel has a big pool.",
+          "Don't run near the pool!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5008",
+    "tip": "Thirteen: наголос на кінці, «тін» довге. Thirty: наголос на початку.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "thirteen",
+        "ukrainian": "тринадцять",
+        "phrases": [
+          "Twelve plus one is thirteen.",
+          "My sister is thirteen, so she's a teenager now.",
+          "Ten plus three is thirteen.",
+          "After twelve comes thirteen."
+        ]
+      },
+      {
+        "english": "thirty",
+        "ukrainian": "тридцять",
+        "phrases": [
+          "Three times ten is thirty.",
+          "April has thirty days.",
+          "Ten and twenty make thirty.",
+          "After twenty-nine comes thirty."
+        ]
+      }
+    ]
+  }
+]

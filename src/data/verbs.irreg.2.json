@@ -1,0 +1,527 @@
+[
+  {
+    "id": "4016",
+    "ukrainian": "ставати (кимось, якимось)",
+    "base": "become",
+    "past": "became",
+    "participle": "become",
+    "examples": {
+      "base": [
+        "I want to become a doctor.",
+        "Caterpillars become butterflies."
+      ],
+      "past": [
+        "They became best friends.",
+        "The frog became a prince."
+      ],
+      "participle": [
+        "He has become famous.",
+        "It has become very cold."
+      ]
+    }
+  },
+  {
+    "id": "4017",
+    "ukrainian": "показувати",
+    "base": "show",
+    "past": "showed",
+    "participle": "shown",
+    "examples": {
+      "base": [
+        "Show me your drawing!",
+        "Can you show me the way?"
+      ],
+      "past": [
+        "He showed us his room.",
+        "She showed me a magic trick."
+      ],
+      "participle": [
+        "I have shown you how to do it.",
+        "Has he shown you his new bike?"
+      ]
+    }
+  },
+  {
+    "id": "4018",
+    "ukrainian": "залишати; йти геть",
+    "base": "leave",
+    "past": "left",
+    "participle": "left",
+    "examples": {
+      "base": [
+        "I leave home at eight.",
+        "Don't leave me alone!"
+      ],
+      "past": [
+        "She left her bag on the bus.",
+        "The train left without us."
+      ],
+      "participle": [
+        "He has already left.",
+        "I have left my phone at home!"
+      ]
+    }
+  },
+  {
+    "id": "4019",
+    "ukrainian": "відчувати, почуватися",
+    "base": "feel",
+    "past": "felt",
+    "participle": "felt",
+    "examples": {
+      "base": [
+        "How do you feel today?",
+        "Feel how soft this is!"
+      ],
+      "past": [
+        "I felt cold and hungry.",
+        "She felt something on her foot."
+      ],
+      "participle": [
+        "I have never felt so happy.",
+        "Have you felt better since yesterday?"
+      ]
+    }
+  },
+  {
+    "id": "4021",
+    "ukrainian": "приносити",
+    "base": "bring",
+    "past": "brought",
+    "participle": "brought",
+    "examples": {
+      "base": [
+        "Bring your swimsuit.",
+        "Can you bring me a glass of water?"
+      ],
+      "past": [
+        "He brought his dog to school.",
+        "Grandma brought us a cake."
+      ],
+      "participle": [
+        "I have brought you a present.",
+        "Have you brought your lunch?"
+      ]
+    }
+  },
+  {
+    "id": "4022",
+    "ukrainian": "починати(ся)",
+    "base": "begin",
+    "past": "began",
+    "participle": "begun",
+    "examples": {
+      "base": [
+        "Let's begin!",
+        "Lessons begin at nine."
+      ],
+      "past": [
+        "It began to rain.",
+        "The movie began ten minutes ago."
+      ],
+      "participle": [
+        "The show has begun.",
+        "They have already begun without us."
+      ]
+    }
+  },
+  {
+    "id": "4023",
+    "ukrainian": "зберігати, залишати собі",
+    "base": "keep",
+    "past": "kept",
+    "participle": "kept",
+    "examples": {
+      "base": [
+        "Can I keep this?",
+        "I keep my money in a box."
+      ],
+      "past": [
+        "She kept all his letters.",
+        "He kept the puppy."
+      ],
+      "participle": [
+        "I have kept your secret.",
+        "We have kept a seat for you."
+      ]
+    }
+  },
+  {
+    "id": "4024",
+    "ukrainian": "тримати (в руках)",
+    "base": "hold",
+    "past": "held",
+    "participle": "held",
+    "examples": {
+      "base": [
+        "Hold my bag, please.",
+        "Can I hold the baby?"
+      ],
+      "past": [
+        "He held my hand.",
+        "She held the cat in her arms."
+      ],
+      "participle": [
+        "I have never held a snake.",
+        "He has held the door for everyone."
+      ]
+    }
+  },
+  {
+    "id": "4026",
+    "ukrainian": "стояти",
+    "base": "stand",
+    "past": "stood",
+    "participle": "stood",
+    "examples": {
+      "base": [
+        "Stand here and don't move.",
+        "I can stand on one leg."
+      ],
+      "past": [
+        "We stood in the rain.",
+        "A man stood at the door."
+      ],
+      "participle": [
+        "I have stood here for an hour!",
+        "That tree has stood there for a hundred years."
+      ]
+    }
+  },
+  {
+    "id": "4027",
+    "ukrainian": "чути",
+    "base": "hear",
+    "past": "heard",
+    "participle": "heard",
+    "examples": {
+      "base": [
+        "I can't hear you!",
+        "Do you hear that noise?"
+      ],
+      "past": [
+        "I heard a funny story.",
+        "We heard music next door."
+      ],
+      "participle": [
+        "Have you heard this joke?",
+        "I have never heard this song."
+      ]
+    }
+  },
+  {
+    "id": "4028",
+    "ukrainian": "дозволяти",
+    "base": "let",
+    "past": "let",
+    "participle": "let",
+    "examples": {
+      "base": [
+        "Let me see!",
+        "My parents don't let me eat in bed."
+      ],
+      "past": [
+        "Dad let me sit in the front.",
+        "She let the bird go."
+      ],
+      "participle": [
+        "Mom has let us stay up late.",
+        "He has never let me use his computer."
+      ]
+    }
+  },
+  {
+    "id": "4031",
+    "ukrainian": "зустрічати(ся), знайомитися",
+    "base": "meet",
+    "past": "met",
+    "participle": "met",
+    "examples": {
+      "base": [
+        "Let's meet at the park.",
+        "I want to meet your family."
+      ],
+      "past": [
+        "We met at summer camp.",
+        "I met a real pilot yesterday!"
+      ],
+      "participle": [
+        "Have you two met before?",
+        "I have met her once."
+      ]
+    }
+  },
+  {
+    "id": "4033",
+    "ukrainian": "платити",
+    "base": "pay",
+    "past": "paid",
+    "participle": "paid",
+    "examples": {
+      "base": [
+        "Who's going to pay?",
+        "You have to pay for that."
+      ],
+      "past": [
+        "Mom paid for the tickets.",
+        "I paid ten dollars for this."
+      ],
+      "participle": [
+        "Have you paid for your lunch?",
+        "He has already paid."
+      ]
+    }
+  },
+  {
+    "id": "4040",
+    "ukrainian": "губити; програвати",
+    "base": "lose",
+    "past": "lost",
+    "participle": "lost",
+    "examples": {
+      "base": [
+        "Don't lose your ticket!",
+        "I hate to lose."
+      ],
+      "past": [
+        "I lost my hat.",
+        "Our team lost again."
+      ],
+      "participle": [
+        "Have you lost something?",
+        "She has lost her tooth!"
+      ]
+    }
+  },
+  {
+    "id": "4041",
+    "ukrainian": "падати",
+    "base": "fall",
+    "past": "fell",
+    "participle": "fallen",
+    "examples": {
+      "base": [
+        "Be careful, don't fall!",
+        "Leaves fall in autumn."
+      ],
+      "past": [
+        "I fell down the stairs.",
+        "The cup fell on the floor."
+      ],
+      "participle": [
+        "A tree has fallen on the road.",
+        "Snow has fallen all night."
+      ]
+    }
+  },
+  {
+    "id": "4042",
+    "ukrainian": "надсилати",
+    "base": "send",
+    "past": "sent",
+    "participle": "sent",
+    "examples": {
+      "base": [
+        "Send me a photo!",
+        "I want to send a card to Grandma."
+      ],
+      "past": [
+        "He sent me a message.",
+        "She sent the letter yesterday."
+      ],
+      "participle": [
+        "I have sent you an email.",
+        "Have you sent the invitations?"
+      ]
+    }
+  },
+  {
+    "id": "4044",
+    "ukrainian": "розуміти",
+    "base": "understand",
+    "past": "understood",
+    "participle": "understood",
+    "examples": {
+      "base": [
+        "I don't understand.",
+        "Do you understand the question?"
+      ],
+      "past": [
+        "She understood everything.",
+        "I understood only one word."
+      ],
+      "participle": [
+        "I have never understood this rule.",
+        "Have you understood the plan?"
+      ]
+    }
+  },
+  {
+    "id": "4045",
+    "ukrainian": "малювати (олівцем)",
+    "base": "draw",
+    "past": "drew",
+    "participle": "drawn",
+    "examples": {
+      "base": [
+        "I like to draw animals.",
+        "Can you draw a horse?"
+      ],
+      "past": [
+        "She drew a map for us.",
+        "He drew a face on the balloon."
+      ],
+      "participle": [
+        "I have drawn a picture of you.",
+        "Who has drawn on the wall?"
+      ]
+    }
+  },
+  {
+    "id": "4046",
+    "ukrainian": "витрачати; проводити (час)",
+    "base": "spend",
+    "past": "spent",
+    "participle": "spent",
+    "examples": {
+      "base": [
+        "Don't spend all your money.",
+        "I spend a lot of time outside."
+      ],
+      "past": [
+        "We spent a week at the beach.",
+        "He spent ten dollars on candy."
+      ],
+      "participle": [
+        "I have spent all my money.",
+        "She has spent the whole day in bed."
+      ]
+    }
+  },
+  {
+    "id": "4047",
+    "ukrainian": "різати",
+    "base": "cut",
+    "past": "cut",
+    "participle": "cut",
+    "examples": {
+      "base": [
+        "Can you cut the bread?",
+        "Don't cut your own hair!"
+      ],
+      "past": [
+        "I cut my finger yesterday.",
+        "She cut the cake and gave me a piece."
+      ],
+      "participle": [
+        "Who has cut my paper?",
+        "Dad has cut the grass."
+      ]
+    }
+  },
+  {
+    "id": "4048",
+    "ukrainian": "вигравати",
+    "base": "win",
+    "past": "won",
+    "participle": "won",
+    "examples": {
+      "base": [
+        "I want to win!",
+        "Who will win the race?"
+      ],
+      "past": [
+        "We won five to three!",
+        "She won first prize."
+      ],
+      "participle": [
+        "Our team has won again.",
+        "Have you ever won anything?"
+      ]
+    }
+  },
+  {
+    "id": "4054",
+    "ukrainian": "обирати",
+    "base": "choose",
+    "past": "chose",
+    "participle": "chosen",
+    "examples": {
+      "base": [
+        "Choose a card.",
+        "I can't choose, I like them all."
+      ],
+      "past": [
+        "He chose the red one.",
+        "We chose a name for the puppy."
+      ],
+      "participle": [
+        "Have you chosen a book?",
+        "They have chosen me for the team!"
+      ]
+    }
+  },
+  {
+    "id": "4055",
+    "ukrainian": "носити (одяг)",
+    "base": "wear",
+    "past": "wore",
+    "participle": "worn",
+    "examples": {
+      "base": [
+        "I wear a uniform to school.",
+        "What are you going to wear?"
+      ],
+      "past": [
+        "She wore a pink dress.",
+        "He wore two different socks."
+      ],
+      "participle": [
+        "I have never worn a tie.",
+        "He has worn that hat all summer."
+      ]
+    }
+  },
+  {
+    "id": "4061",
+    "ukrainian": "забувати",
+    "base": "forget",
+    "past": "forgot",
+    "participle": "forgotten",
+    "examples": {
+      "base": [
+        "Don't forget your keys!",
+        "I never forget a face."
+      ],
+      "past": [
+        "I forgot his name.",
+        "She forgot to close the door."
+      ],
+      "participle": [
+        "I have forgotten the password.",
+        "Have you forgotten my birthday?"
+      ]
+    }
+  },
+  {
+    "id": "4063",
+    "ukrainian": "плавати",
+    "base": "swim",
+    "past": "swam",
+    "participle": "swum",
+    "examples": {
+      "base": [
+        "Can you swim?",
+        "Let's swim to the island."
+      ],
+      "past": [
+        "We swam in the lake.",
+        "A big fish swam past me."
+      ],
+      "participle": [
+        "Have you ever swum in the sea?",
+        "She has swum with dolphins!"
+      ]
+    }
+  }
+]

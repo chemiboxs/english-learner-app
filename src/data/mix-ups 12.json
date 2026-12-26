@@ -1,0 +1,272 @@
+[
+  {
+    "id": "5094",
+    "tip": "Sad: рот відкритий широко. Said: коротке «е», хоч пишеться ai.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "sad",
+        "ukrainian": "сумний",
+        "phrases": [
+          "Why are you so sad today?",
+          "It was a sad movie, and I cried.",
+          "He looks sad because he lost his dog.",
+          "Don't be sad, we'll play again tomorrow."
+        ]
+      },
+      {
+        "english": "said",
+        "ukrainian": "сказав, сказала",
+        "phrases": [
+          "“I'm hungry,” said Tom.",
+          "She said that she was busy.",
+          "What did you say? I said nothing.",
+          "My mom said no."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5095",
+    "tip": "У слові left звук «е», а в lift — короткий «і».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "left",
+        "ukrainian": "лівий; ліворуч",
+        "phrases": [
+          "Turn left at the corner.",
+          "He writes with his left hand.",
+          "My left shoe is wet.",
+          "Look left before you cross the street."
+        ]
+      },
+      {
+        "english": "lift",
+        "ukrainian": "піднімати",
+        "phrases": [
+          "This box is too heavy, I can't lift it.",
+          "Can you lift me up, Dad?",
+          "Two men had to lift the sofa.",
+          "Strong people can lift heavy things."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5096",
+    "tip": "Luck: короткий звук, як «а». Lock: звук, як «о».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "luck",
+        "ukrainian": "удача",
+        "phrases": [
+          "Good luck on your test!",
+          "Some people think that a black cat brings bad luck.",
+          "I never have any luck in this game.",
+          "Wish me luck!"
+        ]
+      },
+      {
+        "english": "lock",
+        "ukrainian": "замок; замикати",
+        "phrases": [
+          "Don't forget to lock the door.",
+          "There is a big lock on the gate.",
+          "I lock my bike when I go to school.",
+          "The key is stuck in the lock."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5097",
+    "tip": "Cold — холодний, «коулд». Called — від слова call, «колд» із довгим «о».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "cold",
+        "ukrainian": "холодний",
+        "phrases": [
+          "The water in the lake is cold.",
+          "It's cold outside, take your coat.",
+          "I'd like a cold drink.",
+          "My hands are cold."
+        ]
+      },
+      {
+        "english": "called",
+        "ukrainian": "дзвонив; назвав; на ім'я",
+        "phrases": [
+          "My aunt called me last night.",
+          "She has a dog called Max.",
+          "Mom called the doctor.",
+          "He called my name, but I didn't hear him."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5098",
+    "tip": "Back — спина, назад: на кінці твердий k. Bag — сумка: на кінці дзвінкий g.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "back",
+        "ukrainian": "спина; назад",
+        "phrases": [
+          "My back hurts.",
+          "Lie on your back and look at the stars.",
+          "When will you come back?",
+          "Give me back my pencil!"
+        ]
+      },
+      {
+        "english": "bag",
+        "ukrainian": "сумка",
+        "phrases": [
+          "My bag is full of books.",
+          "She has a pink bag with a zipper.",
+          "There's an apple in my bag.",
+          "Who took my school bag?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5099",
+    "tip": "Ice — лід: на кінці «с». Eyes — очі: на кінці «з».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "ice",
+        "ukrainian": "лід",
+        "phrases": [
+          "Would you like some ice in your juice?",
+          "The lake is covered with ice.",
+          "We skate on the ice in winter.",
+          "The ice melted in the sun."
+        ]
+      },
+      {
+        "english": "eyes",
+        "ukrainian": "очі",
+        "phrases": [
+          "She has blue eyes.",
+          "Close your eyes and count to ten.",
+          "My eyes hurt when I look at the sun.",
+          "Cats' eyes shine in the dark."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5100",
+    "tip": "Think: кінчик язика між зубами. Sink: звичайне «с».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "think",
+        "ukrainian": "думати",
+        "phrases": [
+          "I think you are right.",
+          "What do you think about this song?",
+          "Think before you answer.",
+          "I think it's going to rain."
+        ]
+      },
+      {
+        "english": "sink",
+        "ukrainian": "раковина; тонути",
+        "phrases": [
+          "Put the dirty plates in the sink.",
+          "A stone will sink in water.",
+          "The ship began to sink.",
+          "He washed his hands in the sink."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5101",
+    "tip": "Sea — «сі», she — «ші».",
+    "listen": "word",
+    "words": [
+      {
+        "english": "sea",
+        "ukrainian": "море",
+        "phrases": [
+          "We swim in the sea every summer.",
+          "Whales live in the sea.",
+          "The sea is calm today.",
+          "Pirates sailed across the sea."
+        ]
+      },
+      {
+        "english": "she",
+        "ukrainian": "вона",
+        "phrases": [
+          "My sister is six, and she likes dolls.",
+          "Is she your teacher?",
+          "Anna said she was tired.",
+          "Where does she live?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5102",
+    "tip": "Light починається з l: язик торкається піднебіння. Right — з r: язик нічого не торкається.",
+    "listen": "word",
+    "words": [
+      {
+        "english": "light",
+        "ukrainian": "світло; легкий",
+        "phrases": [
+          "Turn on the light, it's dark.",
+          "My bag is light, there is nothing in it.",
+          "The light from the window woke me up.",
+          "The box is as light as a feather."
+        ]
+      },
+      {
+        "english": "right",
+        "ukrainian": "правильний; правий",
+        "phrases": [
+          "That's the right answer!",
+          "I hold my pen in my right hand.",
+          "You were right, and I was wrong.",
+          "Is this the right way to the station?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5103",
+    "tip": "Glass починається з gl, grass — з gr. Glass прозоре, grass зелена!",
+    "listen": "word",
+    "words": [
+      {
+        "english": "glass",
+        "ukrainian": "склянка; скло",
+        "phrases": [
+          "Can I have a glass of water?",
+          "The window is made of glass.",
+          "I dropped a glass, and it broke.",
+          "He drank a glass of milk."
+        ]
+      },
+      {
+        "english": "grass",
+        "ukrainian": "трава",
+        "phrases": [
+          "The cow is eating grass.",
+          "Don't walk on the grass.",
+          "The grass is wet after the rain.",
+          "Dad cuts the grass every Saturday."
+        ]
+      }
+    ]
+  }
+]

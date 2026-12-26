@@ -1,0 +1,272 @@
+[
+  {
+    "id": "5124",
+    "tip": "Звучать майже однаково! For — для, на. Four — чотири: у ньому є our.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "for",
+        "ukrainian": "для; на; за",
+        "phrases": [
+          "This present is for you.",
+          "Thank you for your help.",
+          "What's for dinner?",
+          "I'm looking for my keys."
+        ]
+      },
+      {
+        "english": "four",
+        "ukrainian": "чотири",
+        "phrases": [
+          "A cat has four legs.",
+          "Two plus two is four.",
+          "My little brother is four.",
+          "There are four people in my family."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5125",
+    "tip": "Звучать однаково! Our — наш. Hour — година: h мовчить.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "our",
+        "ukrainian": "наш",
+        "phrases": [
+          "This is our new car.",
+          "Our teacher is very kind.",
+          "Come to our house after school.",
+          "We love our dog."
+        ]
+      },
+      {
+        "english": "hour",
+        "ukrainian": "година",
+        "phrases": [
+          "The movie starts in an hour.",
+          "One hour is sixty minutes.",
+          "I waited for half an hour.",
+          "The trip takes one hour."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5126",
+    "tip": "Звучать однаково! New — новий. Knew — знав, від know: k мовчить.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "new",
+        "ukrainian": "новий",
+        "phrases": [
+          "I got a new phone for my birthday.",
+          "There is a new girl in our class.",
+          "My shoes are old, I need new ones.",
+          "They moved to a new city."
+        ]
+      },
+      {
+        "english": "knew",
+        "ukrainian": "знав, знала",
+        "phrases": [
+          "I knew the answer, but I didn't say it.",
+          "She knew all the words of the song.",
+          "Nobody knew where he was.",
+          "I knew you would come!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5127",
+    "tip": "Red — червоний. Read — прочитав: пишеться, як «читати», а в минулому звучить, як red!",
+    "words": [
+      {
+        "english": "red",
+        "ukrainian": "червоний",
+        "phrases": [
+          "She has a red dress.",
+          "The apple is red and sweet.",
+          "Stop, the light is red!",
+          "His face went red."
+        ]
+      },
+      {
+        "english": "read",
+        "ukrainian": "прочитав, читав (раніше)",
+        "speech": "red",
+        "phrases": [
+          "I read that book last week.",
+          "Yesterday Dad read me a story.",
+          "She read the letter and started to cry.",
+          "We read three pages in class yesterday."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5128",
+    "tip": "Звучать однаково! Nose — ніс. Knows — знає: k мовчить.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "nose",
+        "ukrainian": "ніс",
+        "phrases": [
+          "My nose is cold.",
+          "The clown has a big red nose.",
+          "An elephant has a very long nose.",
+          "Don't touch your nose with dirty hands."
+        ]
+      },
+      {
+        "english": "knows",
+        "ukrainian": "знає",
+        "phrases": [
+          "He knows a lot about dinosaurs.",
+          "Nobody knows the answer.",
+          "My sister knows how to swim.",
+          "She knows all my friends."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5129",
+    "tip": "Звучать однаково! Wood — дерево (матеріал). Would — би, б: l мовчить.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "wood",
+        "ukrainian": "дерево (матеріал), дрова",
+        "phrases": [
+          "This table is made of wood.",
+          "We need more wood for the fire.",
+          "Dad cut the wood with a saw.",
+          "The old bridge is made of wood."
+        ]
+      },
+      {
+        "english": "would",
+        "ukrainian": "би, б",
+        "phrases": [
+          "I would like some tea, please.",
+          "Would you like to dance?",
+          "I would buy a castle if I were rich.",
+          "What would you do in my place?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5130",
+    "tip": "Звучать однаково! Which — який, котрий. Witch — відьма: у ній є t.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "which",
+        "ukrainian": "який, котрий",
+        "phrases": [
+          "Which color do you like best?",
+          "Which bus goes to the zoo?",
+          "I don't know which one to buy.",
+          "Which of these bags is yours?"
+        ]
+      },
+      {
+        "english": "witch",
+        "ukrainian": "відьма",
+        "phrases": [
+          "The witch flew on a broom.",
+          "Emma was a witch for Halloween.",
+          "The witch has a black hat.",
+          "An old witch lived in the forest."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5131",
+    "tip": "Звучать однаково! Threw — кинув, від throw. Through — крізь, через.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "threw",
+        "ukrainian": "кинув, кинула",
+        "phrases": [
+          "He threw the ball to me.",
+          "She threw a stone into the lake.",
+          "Who threw this paper on the floor?",
+          "I threw the old shoes away."
+        ]
+      },
+      {
+        "english": "through",
+        "ukrainian": "крізь, через",
+        "phrases": [
+          "The train went through a tunnel.",
+          "I can see you through the window.",
+          "We walked through the forest.",
+          "The cat got in through a hole in the fence."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5132",
+    "tip": "Звучать однаково! Past — минуле; повз; після (про час). Passed — від pass: склав, минув.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "past",
+        "ukrainian": "повз; минуле; після (про час)",
+        "phrases": [
+          "It's half past seven.",
+          "He walked past me and didn't say hello.",
+          "In the past, people had no phones.",
+          "We drove past the school."
+        ]
+      },
+      {
+        "english": "passed",
+        "ukrainian": "склав (іспит); минув; передав",
+        "phrases": [
+          "I passed the test!",
+          "She passed me the salt.",
+          "Two years passed, and he came back.",
+          "Everybody passed the exam."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5133",
+    "tip": "Звучать однаково! Weather — погода: у ньому є eat. Whether — чи: у ньому є he.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "weather",
+        "ukrainian": "погода",
+        "phrases": [
+          "The weather is nice today.",
+          "What's the weather like in Kyiv?",
+          "We stayed at home because of the bad weather.",
+          "I love warm weather."
+        ]
+      },
+      {
+        "english": "whether",
+        "ukrainian": "чи",
+        "phrases": [
+          "I don't know whether he is at home.",
+          "She asked whether I was hungry.",
+          "I'm not sure whether it will rain.",
+          "Tell me whether you like it or not."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,694 @@
+[
+  {
+    "id": "189",
+    "ukrainian": "місто",
+    "english": "city",
+    "alternatives": [
+      "town"
+    ],
+    "phrases": [
+      "I'd rather live in a village than in a big city.",
+      "It's easy to get lost in a new city.",
+      "We took a bus tour around the city.",
+      "The city is very noisy, but there's always something to do.",
+      "What's the best way to get into the city from here?",
+      "My cousins live in the city, and we live in the country."
+    ]
+  },
+  {
+    "id": "211",
+    "ukrainian": "вулиця",
+    "english": "street",
+    "phrases": [
+      "We live on a quiet street near the park.",
+      "The whole street came out to watch the fireworks.",
+      "I met my teacher on the street, and it felt really strange!",
+      "There's a new bakery on our street.",
+      "Which street do you live on?",
+      "Don't play on the street. It's dangerous."
+    ]
+  },
+  {
+    "id": "190",
+    "ukrainian": "парк",
+    "english": "park",
+    "phrases": [
+      "Let's meet in the park after school.",
+      "We lost our ball in the park, and a dog brought it back.",
+      "I learned to ride a bike in this park.",
+      "The park closes when it gets dark.",
+      "You can rent a boat on the lake in the park.",
+      "We had a picnic in the park until it started to rain."
+    ]
+  },
+  {
+    "id": "193",
+    "ukrainian": "магазин",
+    "english": "shop",
+    "alternatives": [
+      "store"
+    ],
+    "phrases": [
+      "I'm going to the shop. Do you need anything?",
+      "The shop on the corner sells really good ice cream.",
+      "The shop was closed, so we went home without any bread.",
+      "My mom works in a shoe shop.",
+      "There's only one shop in our village.",
+      "We went into every shop, but we couldn't find the right size."
+    ]
+  },
+  {
+    "id": "192",
+    "ukrainian": "лікарня",
+    "english": "hospital",
+    "phrases": [
+      "My uncle works in a hospital, so he's often busy at weekends.",
+      "We went to the hospital to visit my grandmother.",
+      "I had to go to the hospital when I broke my arm.",
+      "I was born in this hospital.",
+      "They took him to the hospital, but he's fine now.",
+      "She was in the hospital for a week."
+    ]
+  },
+  {
+    "id": "350",
+    "ukrainian": "бібліотека",
+    "english": "library",
+    "phrases": [
+      "I have to take these books back to the library.",
+      "It was so quiet in the library that I fell asleep.",
+      "You can use the computers at the library for free.",
+      "You can't eat in the library.",
+      "I got this book from the library.",
+      "Shh! We're in a library."
+    ]
+  },
+  {
+    "id": "480",
+    "ukrainian": "музей",
+    "english": "museum",
+    "phrases": [
+      "We saw a real dinosaur skeleton at the museum.",
+      "Don't touch anything in the museum!",
+      "I thought the museum would be boring, but I loved it.",
+      "There's a chocolate museum in this town!",
+      "How much does it cost to get into the museum?",
+      "The museum closes at five, so let's hurry."
+    ]
+  },
+  {
+    "id": "481",
+    "ukrainian": "зоопарк",
+    "english": "zoo",
+    "phrases": [
+      "What was your favorite animal at the zoo?",
+      "A monkey escaped from the zoo last week.",
+      "We watched them feed the penguins at the zoo.",
+      "I feel sorry for the animals in the zoo.",
+      "My grandpa took us to the zoo.",
+      "Look, there's a baby giraffe at the zoo!"
+    ]
+  },
+  {
+    "id": "736",
+    "ukrainian": "кінотеатр",
+    "english": "cinema",
+    "alternatives": [
+      "movie theater"
+    ],
+    "phrases": [
+      "Shall we go to the cinema tonight?",
+      "What's on at the cinema?",
+      "We were the only people in the cinema!",
+      "It was so dark in the cinema that I couldn't find my seat.",
+      "I always get popcorn at the cinema.",
+      "I left my jacket in the cinema."
+    ]
+  },
+  {
+    "id": "482",
+    "ukrainian": "готель",
+    "english": "hotel",
+    "phrases": [
+      "Our hotel had a pool on the roof.",
+      "The hotel was nothing like the photos.",
+      "We couldn't find our hotel in the dark.",
+      "Is breakfast free at this hotel?",
+      "I left my phone charger at the hotel.",
+      "We arrived at the hotel late."
+    ]
+  },
+  {
+    "id": "477",
+    "ukrainian": "станція",
+    "english": "station",
+    "phrases": [
+      "How do I get to the station?",
+      "We're getting off at the next station.",
+      "My dad picked us up from the station.",
+      "The train was just leaving the station.",
+      "The station was so big that we got lost.",
+      "There's a clock at the station."
+    ]
+  },
+  {
+    "id": "550",
+    "ukrainian": "аеропорт",
+    "english": "airport",
+    "phrases": [
+      "We have to be at the airport by six.",
+      "I nearly lost my passport at the airport.",
+      "My dad is picking up my aunt from the airport.",
+      "We spent the whole night at the airport because of the snow.",
+      "The airport is an hour away from our house.",
+      "How do we get from the airport to the hotel?"
+    ]
+  },
+  {
+    "id": "479",
+    "ukrainian": "ринок",
+    "english": "market",
+    "phrases": [
+      "I got these cherries at the market.",
+      "My mom buys all our vegetables at the market.",
+      "It was so busy at the market that I lost my dad.",
+      "There's a Christmas market in the main square.",
+      "Everything is cheaper at the market.",
+      "We sell our apples at the market."
+    ]
+  },
+  {
+    "id": "551",
+    "ukrainian": "банк",
+    "english": "bank",
+    "phrases": [
+      "My parents went to the bank to get some money.",
+      "The bank is closed on Sundays.",
+      "I put my birthday money in the bank.",
+      "There's a bank next to the post office.",
+      "Somebody robbed the bank last night!",
+      "My aunt works in a bank."
+    ]
+  },
+  {
+    "id": "194",
+    "ukrainian": "автобус",
+    "english": "bus",
+    "phrases": [
+      "The bus was so full that we had to stand.",
+      "The last bus leaves at eleven, so we can't stay late.",
+      "I waited half an hour, and then three buses came together.",
+      "We sang songs on the bus all the way home.",
+      "Which bus goes to the city center?",
+      "I got off the bus at the wrong stop."
+    ]
+  },
+  {
+    "id": "195",
+    "ukrainian": "машина",
+    "english": "car",
+    "phrases": [
+      "Our car broke down in the middle of nowhere.",
+      "It's faster by car, but I like the train.",
+      "Dad can't remember where he parked the car.",
+      "I always feel sick when I read in the car.",
+      "Put your seat belt on before the car starts.",
+      "We washed the car, and then it rained."
+    ]
+  },
+  {
+    "id": "197",
+    "ukrainian": "потяг",
+    "english": "train",
+    "phrases": [
+      "We ran as fast as we could, but we missed the train.",
+      "The train was two hours late because of the snow.",
+      "What time does the next train leave?",
+      "We played cards on the train to make the time go faster.",
+      "I left my hat on the train.",
+      "The train stopped, and all the lights went out."
+    ]
+  },
+  {
+    "id": "198",
+    "ukrainian": "літак",
+    "english": "plane",
+    "alternatives": [
+      "airplane"
+    ],
+    "british": [
+      "aeroplane"
+    ],
+    "phrases": [
+      "I've never been on a plane before, so I'm a bit nervous.",
+      "The plane was late, so we waited at the airport for hours.",
+      "The plane is taking off! Look out of the window!",
+      "My little brother slept the whole time we were on the plane.",
+      "They make us turn off our phones on the plane.",
+      "My ears always hurt when the plane goes down."
+    ]
+  },
+  {
+    "id": "196",
+    "ukrainian": "велосипед",
+    "english": "bicycle",
+    "alternatives": [
+      "bike"
+    ],
+    "phrases": [
+      "I fell off my bicycle and hurt my elbow.",
+      "My bicycle has a flat tire, so I'm walking today.",
+      "Don't forget your helmet when you ride your bicycle.",
+      "My brother taught me to ride a bicycle.",
+      "Someone stole her bicycle outside the supermarket.",
+      "I go everywhere by bicycle in the summer."
+    ]
+  },
+  {
+    "id": "728",
+    "ukrainian": "вантажівка",
+    "english": "truck",
+    "british": [
+      "lorry"
+    ],
+    "phrases": [
+      "The truck was blocking the road.",
+      "My uncle drives a big truck.",
+      "A truck full of oranges turned over!",
+      "My little brother got a toy truck for his birthday.",
+      "We rented a truck to move house.",
+      "There was a slow truck in front of us."
+    ]
+  },
+  {
+    "id": "268",
+    "ukrainian": "корабель",
+    "english": "ship",
+    "alternatives": [
+      "boat"
+    ],
+    "phrases": [
+      "The ship was as big as a building!",
+      "The Titanic was the most famous ship in the world.",
+      "They found an old ship at the bottom of the sea.",
+      "There's a cinema and a pool on the ship.",
+      "I got sick on the ship because of the waves.",
+      "We waved until the ship disappeared."
+    ]
+  },
+  {
+    "id": "299",
+    "ukrainian": "фото",
+    "english": "photo",
+    "alternatives": [
+      "photograph",
+      "picture"
+    ],
+    "phrases": [
+      "Can you take a photo of us?",
+      "Look at this funny photo of Dad as a baby!",
+      "She takes amazing photos on her phone.",
+      "My eyes are closed in every photo.",
+      "Please send me the photos from the party.",
+      "There's a photo of my family next to my bed."
+    ]
+  },
+  {
+    "id": "765",
+    "ukrainian": "метро",
+    "english": "subway",
+    "alternatives": [
+      "metro"
+    ],
+    "british": [
+      "underground",
+      "tube"
+    ],
+    "phrases": [
+      "It's quicker to take the subway.",
+      "We got lost in the subway in New York.",
+      "There's no signal in the subway.",
+      "The subway was so full that I couldn't move.",
+      "A man was playing the violin in the subway.",
+      "The subway stops running at midnight."
+    ]
+  },
+  {
+    "id": "764",
+    "ukrainian": "дорога",
+    "english": "road",
+    "phrases": [
+      "Look both ways before you cross the road.",
+      "A family of ducks was crossing the road!",
+      "They closed the road because of the snow.",
+      "Is this the road to the beach?",
+      "We were on the road all day.",
+      "Our house is just across the road."
+    ]
+  },
+  {
+    "id": "328",
+    "ukrainian": "міст",
+    "english": "bridge",
+    "phrases": [
+      "The bridge was closed, so we went another way.",
+      "We stood on the bridge and watched the boats.",
+      "My little sister is scared of walking over the bridge.",
+      "The old bridge is made of stone.",
+      "A troll lives under the bridge in that story.",
+      "You can see the whole city from the bridge."
+    ]
+  },
+  {
+    "id": "641",
+    "ukrainian": "квиток",
+    "english": "ticket",
+    "phrases": [
+      "How much is a ticket?",
+      "Two tickets to the city center, please.",
+      "I've lost my ticket!",
+      "We couldn't get tickets for the show.",
+      "Do you need a ticket for the dog?",
+      "Keep your ticket until the end of the trip."
+    ]
+  },
+  {
+    "id": "553",
+    "ukrainian": "водій",
+    "english": "driver",
+    "phrases": [
+      "The bus driver waited for me!",
+      "My dad is a good driver, but he hates parking.",
+      "The taxi driver told us funny stories all the way.",
+      "Don't talk to the driver while the bus is moving.",
+      "The driver didn't see the red light.",
+      "I want to be a racing driver."
+    ]
+  },
+  {
+    "id": "565",
+    "ukrainian": "їхати (верхи, на велосипеді, транспортом)",
+    "english": "ride",
+    "phrases": [
+      "I ride my bike to school when it's warm.",
+      "Have you ever ridden a camel?",
+      "I fell off when I was learning to ride.",
+      "We rode the big roller coaster three times!",
+      "You have to be tall enough to ride this one.",
+      "It was a long ride home."
+    ]
+  },
+  {
+    "id": "377",
+    "ukrainian": "зустрічати",
+    "english": "meet",
+    "phrases": [
+      "Let's meet at five outside the cinema.",
+      "Nice to meet you!",
+      "I met my best friend on the first day of school.",
+      "Have you met my cousin?",
+      "We met a famous actor at the airport!",
+      "Where shall we meet?"
+    ]
+  },
+  {
+    "id": "612",
+    "ukrainian": "залишати (десь); йти геть",
+    "english": "leave",
+    "phrases": [
+      "What time are you leaving?",
+      "I left my bag at school!",
+      "Don't leave me here!",
+      "She left without saying goodbye.",
+      "Leave the door open, please.",
+      "The train leaves in two minutes."
+    ]
+  },
+  {
+    "id": "611",
+    "ukrainian": "прибувати",
+    "english": "arrive",
+    "phrases": [
+      "What time do we arrive?",
+      "My package arrived this morning!",
+      "We were the first to arrive at the party.",
+      "Text me when you arrive.",
+      "The train arrived ten minutes early.",
+      "The police arrived in five minutes."
+    ]
+  },
+  {
+    "id": "822",
+    "ukrainian": "далеко",
+    "english": "far",
+    "phrases": [
+      "How far is it?",
+      "The beach isn't far, so we can walk.",
+      "Don't go too far!",
+      "I don't want to live far from my family.",
+      "The airport is quite far from the city center.",
+      "It's too far to walk."
+    ]
+  },
+  {
+    "id": "1114",
+    "ukrainian": "прямо; прямий",
+    "english": "straight",
+    "phrases": [
+      "Go straight, and then turn left.",
+      "Look straight at the camera and smile.",
+      "She has long, straight hair.",
+      "Come straight home after school.",
+      "Is this picture straight?",
+      "He walked straight past me!"
+    ]
+  },
+  {
+    "id": "1107",
+    "ukrainian": "навколо",
+    "english": "around",
+    "phrases": [
+      "We sat around the fire.",
+      "There are mountains all around the lake.",
+      "The dog ran around the tree three times.",
+      "Let's walk around the park.",
+      "There were kids running around everywhere.",
+      "The moon travels around the Earth."
+    ]
+  },
+  {
+    "id": "1110",
+    "ukrainian": "через (на інший бік)",
+    "english": "across",
+    "phrases": [
+      "We swam across the lake.",
+      "There's a bakery across the street.",
+      "Walk across the road with me.",
+      "They built a bridge across the river.",
+      "A spider ran across the floor!",
+      "My best friend lives across from me."
+    ]
+  },
+  {
+    "id": "1105",
+    "ukrainian": "над; через (поверх чогось)",
+    "english": "over",
+    "phrases": [
+      "The horse jumped over the gate.",
+      "A plane flew over our house.",
+      "There's a bridge over the river.",
+      "She put a blanket over the baby.",
+      "I can't see over the wall.",
+      "The ball went over the fence again!"
+    ]
+  },
+  {
+    "id": "383",
+    "ukrainian": "назад (у зворотний бік)",
+    "english": "back",
+    "phrases": [
+      "I'll be right back.",
+      "Can I have my book back?",
+      "Don't look back!",
+      "When are you coming back?",
+      "It started raining, so we went back.",
+      "Put it back where you found it."
+    ]
+  },
+  {
+    "id": "362",
+    "ukrainian": "зайнятий",
+    "english": "busy",
+    "phrases": [
+      "Sorry, I'm busy right now.",
+      "She has been busy all morning.",
+      "The town is always busy on market day.",
+      "Are you busy? I need your help.",
+      "Mom was busy, so I made my own dinner.",
+      "We've had a really busy week."
+    ]
+  },
+  {
+    "id": "506",
+    "ukrainian": "дорогий",
+    "english": "expensive",
+    "british": [
+      "dear"
+    ],
+    "phrases": [
+      "These shoes are too expensive for me.",
+      "Why are these sneakers so expensive?",
+      "The tickets were expensive, but it was worth it.",
+      "Do you have anything less expensive?",
+      "That was the most expensive ice cream ever!",
+      "It looks expensive, but it only cost ten euros."
+    ]
+  },
+  {
+    "id": "489",
+    "ukrainian": "дешевий (недорогий, за низькою ціною, бюджетний)",
+    "english": "cheap",
+    "phrases": [
+      "It was cheap, but it broke after a week.",
+      "Do you have anything cheaper?",
+      "The food there is good and really cheap.",
+      "These sneakers weren't cheap!",
+      "We found some cheap tickets to Rome.",
+      "Tickets are cheaper for children."
+    ]
+  },
+  {
+    "id": "148",
+    "ukrainian": "гроші",
+    "english": "money",
+    "phrases": [
+      "I've spent all my money, so I can't buy anything else.",
+      "That toy is a waste of money. It'll break in a day.",
+      "My grandma gave me some money for my birthday.",
+      "I'm saving my money for a new bike.",
+      "How much money have you got? We could buy an ice cream.",
+      "I don't have enough money for the cinema."
+    ]
+  },
+  {
+    "id": "615",
+    "ukrainian": "платити",
+    "english": "pay",
+    "phrases": [
+      "Can I pay by card?",
+      "I'll pay! It's my turn.",
+      "How much did you pay for that?",
+      "Dad paid for everyone's ice cream.",
+      "We forgot to pay!",
+      "You don't have to pay to go in."
+    ]
+  },
+  {
+    "id": "617",
+    "ukrainian": "заощаджувати",
+    "english": "save",
+    "phrases": [
+      "I'm saving up for a new phone.",
+      "I've saved fifty euros so far.",
+      "Save me a piece of cake!",
+      "Did you save the file?",
+      "We walk to school to save money.",
+      "Turn off the light to save energy."
+    ]
+  },
+  {
+    "id": "327",
+    "ukrainian": "карта (географічна)",
+    "english": "map",
+    "phrases": [
+      "Can you read a map?",
+      "According to the map, we're nearly there.",
+      "I think you're holding the map upside down.",
+      "We found an old treasure map in a book.",
+      "There's a map of the zoo at the entrance.",
+      "Can you show me Italy on the map?"
+    ]
+  },
+  {
+    "id": "766",
+    "ukrainian": "шлях (куди йти); спосіб",
+    "english": "way",
+    "phrases": [
+      "Which way is the station?",
+      "I'm on my way!",
+      "There's no way I'm eating that!",
+      "Is there another way to do it?",
+      "I dropped my keys on the way home.",
+      "You're going the wrong way!"
+    ]
+  },
+  {
+    "id": "614",
+    "ukrainian": "повертатися",
+    "english": "return",
+    "alternatives": [
+      "come back",
+      "go back"
+    ],
+    "phrases": [
+      "I have to return these library books.",
+      "He left and never returned.",
+      "Can you return my charger, please?",
+      "We returned home late on Sunday night.",
+      "The swallows return every spring.",
+      "The shoes were too small, so I returned them."
+    ]
+  },
+  {
+    "id": "807",
+    "ukrainian": "який; котрий",
+    "english": "which",
+    "phrases": [
+      "Which one do you like best?",
+      "Which of you broke the lamp?",
+      "Which way did they go?",
+      "Which of these bags is yours?",
+      "I can't remember which house it is.",
+      "Which team are you on?"
+    ]
+  },
+  {
+    "id": "806",
+    "ukrainian": "чому",
+    "english": "why",
+    "phrases": [
+      "Why are you laughing?",
+      "Why didn't you call me?",
+      "Why is the sky blue?",
+      "I don't know why she's upset.",
+      "Why don't we order a pizza?",
+      "Why not? It'll be fun!"
+    ]
+  },
+  {
+    "id": "850",
+    "ukrainian": "про; приблизно",
+    "english": "about",
+    "phrases": [
+      "What's the book about?",
+      "Don't worry about it.",
+      "There were about twenty of us.",
+      "What are you talking about?",
+      "It's about ten minutes from here.",
+      "Tell me about your trip!"
+    ]
+  },
+  {
+    "id": "1116",
+    "ukrainian": "до (якогось часу); доки не",
+    "english": "until",
+    "phrases": [
+      "Wait until I come back.",
+      "We stayed until the end.",
+      "I didn't learn to swim until I was nine.",
+      "The shop is open until eight.",
+      "Don't open it until your birthday!",
+      "She laughed until she cried."
+    ]
+  }
+]

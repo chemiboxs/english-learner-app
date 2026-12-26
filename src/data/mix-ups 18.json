@@ -1,0 +1,236 @@
+[
+  {
+    "id": "5153",
+    "tip": "Rise — підніматися самому: the sun. Raise — піднімати ЩОСЬ: raise your hand.",
+    "words": [
+      {
+        "english": "rise",
+        "ukrainian": "підніматися (саме), сходити",
+        "phrases": [
+          "The sun will rise at six.",
+          "Balloons rise into the sky.",
+          "The river can rise after heavy rain.",
+          "I saw the moon rise over the sea."
+        ]
+      },
+      {
+        "english": "raise",
+        "ukrainian": "піднімати (щось)",
+        "phrases": [
+          "Raise your hand if you know the answer.",
+          "They raise the flag every morning.",
+          "Raise your arms above your head.",
+          "Can you raise your left leg?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5154",
+    "tip": "Steal — вкрасти РІЧ. Rob — пограбувати ЛЮДИНУ або МІСЦЕ: rob a bank.",
+    "words": [
+      {
+        "english": "steal",
+        "ukrainian": "красти (річ)",
+        "phrases": [
+          "Don't steal my idea!",
+          "Someone tried to steal my bike.",
+          "It's wrong to steal money.",
+          "Foxes sometimes steal eggs."
+        ]
+      },
+      {
+        "english": "rob",
+        "ukrainian": "грабувати (людину, місце)",
+        "phrases": [
+          "Three men wanted to rob the bank.",
+          "Pirates used to rob ships.",
+          "They tried to rob a jewelry store.",
+          "Who would rob a poor old man?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5155",
+    "tip": "Hope — сподіватися: це може статися. Wish — мріяти про те, чого немає (I wish I had...); бажати комусь.",
+    "words": [
+      {
+        "english": "hope",
+        "ukrainian": "сподіватися",
+        "phrases": [
+          "I hope it doesn't rain tomorrow.",
+          "I hope you feel better soon.",
+          "We hope to see you again.",
+          "I hope that the test will be easy."
+        ]
+      },
+      {
+        "english": "wish",
+        "ukrainian": "бажати; мріяти (I wish I could)",
+        "phrases": [
+          "I wish I could fly!",
+          "We wish you a merry Christmas!",
+          "I wish I had a dog, but Mom says no.",
+          "I wish you good luck."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5156",
+    "tip": "Put on — одягати: це дія, кілька секунд. Wear — носити: одяг уже на тобі.",
+    "words": [
+      {
+        "english": "wear",
+        "ukrainian": "носити (бути в чомусь)",
+        "phrases": [
+          "We wear a uniform at school.",
+          "My grandma has to wear glasses all day.",
+          "Why do you always wear black?",
+          "I never wear skirts."
+        ]
+      },
+      {
+        "english": "put on",
+        "ukrainian": "одягати, взувати (дія)",
+        "phrases": [
+          "Hurry, put on your shoes, the bus is here!",
+          "First put on your socks, then your boots.",
+          "Take off your wet clothes and put on dry ones.",
+          "I got up, washed, and put on my uniform."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5157",
+    "tip": "Look for — шукати: ще не знайшов. Find — знайти: ось воно!",
+    "words": [
+      {
+        "english": "find",
+        "ukrainian": "знайти",
+        "phrases": [
+          "I can't find my keys anywhere.",
+          "How did you find the answer so fast?",
+          "I'm so happy that you could find my cat!",
+          "Did you finally find your phone?"
+        ]
+      },
+      {
+        "english": "look for",
+        "ukrainian": "шукати",
+        "phrases": [
+          "Where should we look for the cat?",
+          "I had to look for my socks for an hour.",
+          "Let's look for your ring until it gets dark.",
+          "I don't have time to look for your toys all day."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5158",
+    "tip": "Forget — не пам'ятати. Leave — залишити річ ДЕСЬ. «Забув удома» — I left it at home.",
+    "words": [
+      {
+        "english": "forget",
+        "ukrainian": "забути (не пам'ятати)",
+        "phrases": [
+          "Don't forget to call me.",
+          "I always forget his name.",
+          "I'll never forget that day.",
+          "Did you forget about my birthday?"
+        ]
+      },
+      {
+        "english": "leave",
+        "ukrainian": "залишити, забути (десь)",
+        "phrases": [
+          "Don't leave your umbrella on the bus.",
+          "Did you leave your book at school?",
+          "You can leave your bag here.",
+          "I always leave my keys on the table."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5159",
+    "tip": "Wake up — розплющити очі. Get up — встати на ноги, вилізти з ліжка.",
+    "words": [
+      {
+        "english": "wake up",
+        "ukrainian": "прокидатися",
+        "phrases": [
+          "Be quiet, or the baby will wake up!",
+          "Sometimes I wake up from a bad dream.",
+          "I wake up when I hear the birds.",
+          "Bears wake up in spring."
+        ]
+      },
+      {
+        "english": "get up",
+        "ukrainian": "вставати (на ноги, з ліжка)",
+        "phrases": [
+          "My bed is so warm, I don't want to get up.",
+          "He fell on the ice and couldn't get up.",
+          "Don't get up, I'll open the door.",
+          "Get up off the floor, it's cold!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5160",
+    "tip": "Cost — коштувати: про річ. Pay (for) — платити: про людину.",
+    "words": [
+      {
+        "english": "cost",
+        "ukrainian": "коштувати",
+        "phrases": [
+          "How much does this toy cost?",
+          "These shoes cost fifty dollars.",
+          "Good phones cost a lot of money.",
+          "The tickets don't cost much."
+        ]
+      },
+      {
+        "english": "pay",
+        "ukrainian": "платити",
+        "phrases": [
+          "Who will pay for the pizza?",
+          "You can pay by card.",
+          "Did you pay for the tickets?",
+          "I want to pay for my ice cream."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5161",
+    "tip": "Travel — подорожувати: дія. Trip — поїздка: a trip, go on a trip.",
+    "words": [
+      {
+        "english": "travel",
+        "ukrainian": "подорожувати",
+        "phrases": [
+          "I want to travel around the world.",
+          "We travel by train every summer.",
+          "Birds travel a long way in fall.",
+          "My uncle likes to travel alone."
+        ]
+      },
+      {
+        "english": "trip",
+        "ukrainian": "поїздка",
+        "phrases": [
+          "Our class went on a trip to the zoo.",
+          "Have a nice trip!",
+          "The trip to the sea took five hours.",
+          "How was your trip to Paris?"
+        ]
+      }
+    ]
+  }
+]

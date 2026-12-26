@@ -1,0 +1,683 @@
+[
+  {
+    "id": "176",
+    "ukrainian": "кухня",
+    "english": "kitchen",
+    "phrases": [
+      "Something smells good in the kitchen!",
+      "I heard a noise in the kitchen, but it was only the cat.",
+      "The kitchen was a mess after we made the cake.",
+      "Who left all these plates in the kitchen?",
+      "We always end up talking in the kitchen at parties.",
+      "My dad is in the kitchen making pancakes."
+    ]
+  },
+  {
+    "id": "177",
+    "ukrainian": "ванна кімната",
+    "english": "bathroom",
+    "phrases": [
+      "My sister has been in the bathroom for an hour!",
+      "Hurry up in the bathroom! We're going to be late.",
+      "There was water all over the bathroom floor.",
+      "I left my towel in the bathroom.",
+      "The bathroom light has stopped working again.",
+      "Is there anyone in the bathroom?"
+    ]
+  },
+  {
+    "id": "178",
+    "ukrainian": "спальня",
+    "english": "bedroom",
+    "phrases": [
+      "My bedroom is a mess, so don't go in there!",
+      "I share a bedroom with my brother.",
+      "I'd like to paint my bedroom blue.",
+      "I keep my toys and books in my bedroom.",
+      "You can see the sea from my bedroom window.",
+      "She ran to her bedroom and closed the door."
+    ]
+  },
+  {
+    "id": "119",
+    "ukrainian": "лампа",
+    "english": "lamp",
+    "phrases": [
+      "I turned off the lamp and tried to sleep.",
+      "The cat knocked the lamp off the table.",
+      "There's a small lamp next to my bed for reading.",
+      "This lamp isn't working. I think it needs a new bulb.",
+      "She left the lamp on all night because she's scared of the dark.",
+      "We bought a lamp that looks like the moon."
+    ]
+  },
+  {
+    "id": "324",
+    "ukrainian": "дзеркало",
+    "english": "mirror",
+    "phrases": [
+      "Look in the mirror! You've got chocolate on your face.",
+      "My brother spends hours in front of the mirror.",
+      "She practiced her speech in front of a mirror.",
+      "The bathroom mirror was covered in steam.",
+      "The dog barked at itself in the mirror.",
+      "I broke a mirror. Is that bad luck?"
+    ]
+  },
+  {
+    "id": "120",
+    "ukrainian": "годинник (настінний, настільний)",
+    "english": "clock",
+    "phrases": [
+      "I kept looking at the clock, but the lesson wouldn't end.",
+      "The kitchen clock is ten minutes fast, so we still have time.",
+      "There's an old clock in my grandma's kitchen.",
+      "The clock on the wall says it's five o'clock.",
+      "There's a big clock at the train station.",
+      "The clock stopped, so I didn't know the time."
+    ]
+  },
+  {
+    "id": "306",
+    "ukrainian": "верх",
+    "english": "top",
+    "phrases": [
+      "Put the box on the top shelf, please.",
+      "We finally got to the top of the hill.",
+      "There's a star on the top of the tree.",
+      "Write your name at the top of the page.",
+      "I live on the top floor.",
+      "She was standing at the top of the stairs."
+    ]
+  },
+  {
+    "id": "258",
+    "ukrainian": "сходи",
+    "english": "stairs",
+    "alternatives": [
+      "steps",
+      "staircase"
+    ],
+    "phrases": [
+      "The elevator is broken, so we have to take the stairs.",
+      "Be careful on the stairs. They're wet.",
+      "I fell down the stairs and hurt my back.",
+      "Don't leave your toys on the stairs!",
+      "I ran up the stairs two at a time.",
+      "His room is at the top of the stairs."
+    ]
+  },
+  {
+    "id": "452",
+    "ukrainian": "стіна",
+    "english": "wall",
+    "phrases": [
+      "There's a clock on the wall.",
+      "My little brother drew all over the wall!",
+      "I put my favorite posters on the wall.",
+      "There's a hole in the wall.",
+      "The cat jumped onto the garden wall.",
+      "I can hear my neighbors through the wall."
+    ]
+  },
+  {
+    "id": "307",
+    "ukrainian": "низ",
+    "english": "bottom",
+    "phrases": [
+      "My socks are at the bottom of the drawer.",
+      "My keys were at the bottom of my bag.",
+      "There's a hole in the bottom of the boat!",
+      "Look at the bottom of the page.",
+      "I touched the bottom of the pool.",
+      "He was waiting at the bottom of the stairs."
+    ]
+  },
+  {
+    "id": "349",
+    "ukrainian": "сад",
+    "english": "garden",
+    "alternatives": [
+      "orchard"
+    ],
+    "phrases": [
+      "We had a barbecue in the garden.",
+      "There's a cat in our garden again.",
+      "My grandma grows tomatoes in her garden.",
+      "The kids are playing in the garden.",
+      "We don't have a garden, just a balcony.",
+      "I helped my grandpa in the garden all day."
+    ]
+  },
+  {
+    "id": "326",
+    "ukrainian": "ключ",
+    "english": "key",
+    "phrases": [
+      "I lost my key, so I can't get in.",
+      "This key doesn't fit the lock.",
+      "There's a spare key under the flowerpot.",
+      "Where did you put the car keys?",
+      "I left my key in the door all night.",
+      "You need a key to open this box."
+    ]
+  },
+  {
+    "id": "455",
+    "ukrainian": "полиця",
+    "english": "shelf",
+    "phrases": [
+      "I can't reach the top shelf.",
+      "The books fell off the shelf in the middle of the night.",
+      "This shelf is only for cookbooks.",
+      "It's on the shelf behind you.",
+      "Put the book back on the shelf, please.",
+      "Dad put up a shelf, and it fell down!"
+    ]
+  },
+  {
+    "id": "828",
+    "ukrainian": "дім; оселя",
+    "english": "home",
+    "alternatives": [
+      "house"
+    ],
+    "phrases": [
+      "I'm home!",
+      "Is your brother at home?",
+      "Let's go home. I'm tired.",
+      "I left it at home.",
+      "My parents are waiting for me at home.",
+      "There's no place like home."
+    ]
+  },
+  {
+    "id": "759",
+    "ukrainian": "квартира",
+    "english": "apartment",
+    "british": [
+      "flat"
+    ],
+    "phrases": [
+      "Our apartment is on the top floor.",
+      "It's a small apartment, but it has a big balcony.",
+      "There's a dog in the apartment above us.",
+      "My aunt has just moved into a new apartment.",
+      "Which apartment do you live in?",
+      "You can't have pets in this apartment."
+    ]
+  },
+  {
+    "id": "457",
+    "ukrainian": "чашка",
+    "english": "cup",
+    "phrases": [
+      "I'd love a cup of hot chocolate.",
+      "Whose cup is this?",
+      "I broke my mom's favorite cup.",
+      "There are no clean cups left.",
+      "Our team won the cup!",
+      "Be careful, that cup is very full."
+    ]
+  },
+  {
+    "id": "456",
+    "ukrainian": "тарілка",
+    "english": "plate",
+    "phrases": [
+      "Finish what's on your plate first.",
+      "Can you pass me a plate?",
+      "I dropped a plate, and it broke.",
+      "He took so much food that his plate was full.",
+      "Put your dirty plate in the sink.",
+      "These plates belonged to my great-grandmother."
+    ]
+  },
+  {
+    "id": "458",
+    "ukrainian": "виделка",
+    "english": "fork",
+    "phrases": [
+      "You can't eat soup with a fork!",
+      "Could I have another fork, please?",
+      "I dropped my fork under the table.",
+      "He eats pizza with a knife and fork.",
+      "There aren't enough forks for everyone.",
+      "Don't point your fork at people!"
+    ]
+  },
+  {
+    "id": "459",
+    "ukrainian": "ложка",
+    "english": "spoon",
+    "phrases": [
+      "Can you get me a spoon?",
+      "I ate the ice cream with a big spoon.",
+      "Add two spoons of sugar and mix well.",
+      "There's a spoon in the cup.",
+      "She put the spoon on her nose, and it stayed there!",
+      "The baby threw his spoon on the floor."
+    ]
+  },
+  {
+    "id": "511",
+    "ukrainian": "ніж",
+    "english": "knife",
+    "phrases": [
+      "Be careful with that knife. It's really sharp!",
+      "This knife doesn't cut very well.",
+      "Can I have a clean knife, please?",
+      "He cut the rope with a knife.",
+      "Never run with a knife in your hand.",
+      "You need a big knife to cut a watermelon."
+    ]
+  },
+  {
+    "id": "637",
+    "ukrainian": "склянка",
+    "english": "glass",
+    "phrases": [
+      "Can I have a glass of water?",
+      "I knocked over my glass.",
+      "There's some broken glass on the floor!",
+      "I drank three glasses of lemonade.",
+      "Whose glass is this?",
+      "The glass fell, but it didn't break."
+    ]
+  },
+  {
+    "id": "635",
+    "ukrainian": "миска",
+    "english": "bowl",
+    "phrases": [
+      "I had a big bowl of cereal.",
+      "The dog's bowl is empty.",
+      "Put the eggs in a bowl and mix them.",
+      "Can I have another bowl of soup?",
+      "The bowl was so hot that I dropped it.",
+      "The cat was sleeping in the salad bowl!"
+    ]
+  },
+  {
+    "id": "733",
+    "ukrainian": "пляшка",
+    "english": "bottle",
+    "phrases": [
+      "I can't open this bottle.",
+      "Can I have a bottle of water, please?",
+      "Who left an empty bottle in the fridge?",
+      "The baby wants her bottle.",
+      "My water bottle is leaking.",
+      "There's a ship inside this bottle!"
+    ]
+  },
+  {
+    "id": "460",
+    "ukrainian": "рушник",
+    "english": "towel",
+    "phrases": [
+      "Can you pass me a towel? I'm all wet.",
+      "We left our towels on the beach.",
+      "Don't forget to bring a towel to the pool.",
+      "This towel is still wet from yesterday.",
+      "Someone is using my towel!",
+      "He came out with a towel around his head."
+    ]
+  },
+  {
+    "id": "463",
+    "ukrainian": "мило",
+    "english": "soap",
+    "phrases": [
+      "Wash your hands with soap!",
+      "I got soap in my eyes.",
+      "There's no soap left in the bathroom.",
+      "This soap smells like lemon.",
+      "The soap was so slippery that I dropped it.",
+      "We used soap and water to clean the bikes."
+    ]
+  },
+  {
+    "id": "461",
+    "ukrainian": "подушка",
+    "english": "pillow",
+    "phrases": [
+      "I can't sleep without my own pillow.",
+      "We had a pillow fight, and there were feathers everywhere!",
+      "There's something hard under my pillow.",
+      "This pillow is too high for me.",
+      "She hid her diary under the pillow.",
+      "My head hit the pillow, and I fell asleep."
+    ]
+  },
+  {
+    "id": "462",
+    "ukrainian": "ковдра",
+    "english": "blanket",
+    "phrases": [
+      "You're taking all the blanket!",
+      "Can I have another blanket? I'm cold.",
+      "We lay on a blanket and looked at the stars.",
+      "He won't sleep without his old blanket.",
+      "The dog stole my blanket.",
+      "We made a tent out of blankets."
+    ]
+  },
+  {
+    "id": "1174",
+    "ukrainian": "туалет; унітаз",
+    "english": "toilet",
+    "alternatives": [
+      "restroom",
+      "bathroom"
+    ],
+    "british": [
+      "loo"
+    ],
+    "phrases": [
+      "Don't forget to flush the toilet!",
+      "My little brother is learning to use the toilet.",
+      "We're out of toilet paper again!",
+      "Is there a toilet on this train?",
+      "The toilet is broken, so don't use it.",
+      "Someone left the toilet seat up."
+    ]
+  },
+  {
+    "id": "634",
+    "ukrainian": "душ",
+    "english": "shower",
+    "phrases": [
+      "I'm going to take a shower.",
+      "The phone always rings when I'm in the shower.",
+      "Be quick in the shower!",
+      "Who's in the shower?",
+      "A cold shower really wakes you up!",
+      "He sings in the shower every morning."
+    ]
+  },
+  {
+    "id": "1043",
+    "ukrainian": "повертати (праворуч, ліворуч)",
+    "english": "turn",
+    "phrases": [
+      "Turn left at the lights.",
+      "We turned right, but it was the wrong street.",
+      "Don't turn here. The road's closed.",
+      "He turned around and waved.",
+      "Where do I turn?",
+      "The bus turned the corner and disappeared."
+    ]
+  },
+  {
+    "id": "1044",
+    "ukrainian": "зупинятися",
+    "english": "stop",
+    "phrases": [
+      "Stop! There's a car coming!",
+      "Does this bus stop at the zoo?",
+      "It hasn't stopped raining all day.",
+      "Can we stop for something to eat?",
+      "My watch has stopped.",
+      "The car stopped right in front of us."
+    ]
+  },
+  {
+    "id": "416",
+    "ukrainian": "штовхати",
+    "english": "push",
+    "phrases": [
+      "Don't push me!",
+      "The car wouldn't start, so we pushed it.",
+      "It says \"push\", not \"pull\".",
+      "Can you push me on the swing?",
+      "What happens if I push this button?",
+      "He pushed past everyone to get on the bus."
+    ]
+  },
+  {
+    "id": "417",
+    "ukrainian": "тягнути",
+    "english": "pull",
+    "phrases": [
+      "Stop pulling my hair!",
+      "Pull harder! It's moving.",
+      "Don't pull the cat's tail.",
+      "Our dog pulls so hard on walks that my arm hurts.",
+      "He pulled a coin out of my ear!",
+      "I pulled the door, but it was locked."
+    ]
+  },
+  {
+    "id": "698",
+    "ukrainian": "тримати (в руках)",
+    "english": "hold",
+    "phrases": [
+      "Can you hold this for a second?",
+      "Hold my hand when we cross the road.",
+      "Do you want to hold the baby?",
+      "Hold on tight!",
+      "He was holding something behind his back.",
+      "She held the door open for me."
+    ]
+  },
+  {
+    "id": "372",
+    "ukrainian": "повний",
+    "english": "full",
+    "phrases": [
+      "My bag is so full that it won't close.",
+      "The bus was full, so we waited for the next one.",
+      "No more for me, thanks. I'm full!",
+      "The cupboard is full of old toys.",
+      "The pool was full of noisy kids.",
+      "Is your bottle full?"
+    ]
+  },
+  {
+    "id": "373",
+    "ukrainian": "порожній",
+    "english": "empty",
+    "phrases": [
+      "Who put the empty box back in the fridge?",
+      "My stomach is empty. When's lunch?",
+      "The house felt empty without the dog.",
+      "The beach was almost empty.",
+      "I looked in the cookie jar, but it was empty.",
+      "Can you empty the trash, please?"
+    ]
+  },
+  {
+    "id": "364",
+    "ukrainian": "гучний",
+    "english": "loud",
+    "phrases": [
+      "The music is too loud! Turn it down.",
+      "My dad has a very loud laugh.",
+      "There was a loud bang, and we all jumped.",
+      "You're being too loud. The baby's asleep!",
+      "Say it louder. I can't hear you!",
+      "The fireworks were so loud that the dog hid."
+    ]
+  },
+  {
+    "id": "365",
+    "ukrainian": "тихий",
+    "english": "quiet",
+    "phrases": [
+      "Be quiet! I'm trying to listen.",
+      "It's very quiet here at night.",
+      "You're very quiet today. Are you OK?",
+      "The whole class went quiet.",
+      "Let's find a quiet place to talk.",
+      "Keep quiet, or they'll hear us!"
+    ]
+  },
+  {
+    "id": "1106",
+    "ukrainian": "за; позаду",
+    "english": "behind",
+    "phrases": [
+      "He's hiding behind the door.",
+      "Look behind you!",
+      "Who's sitting behind Anna?",
+      "The sun went behind a cloud.",
+      "I left my umbrella behind.",
+      "There's a small garden behind the house."
+    ]
+  },
+  {
+    "id": "682",
+    "ukrainian": "між",
+    "english": "between",
+    "phrases": [
+      "I was sitting between two big men on the plane.",
+      "It's between the bank and the cinema.",
+      "What's the difference between these two?",
+      "Come between two and three o'clock.",
+      "There's something stuck between my teeth.",
+      "This is a secret between you and me."
+    ]
+  },
+  {
+    "id": "310",
+    "ukrainian": "поруч",
+    "english": "near",
+    "alternatives": [
+      "close",
+      "nearby",
+      "next to"
+    ],
+    "phrases": [
+      "Is there a bathroom near here?",
+      "Don't go near that dog. It bites.",
+      "We live near the station, so it's noisy.",
+      "I always sit near the window.",
+      "There's a good pizza place near my school.",
+      "Come and stand near me."
+    ]
+  },
+  {
+    "id": "308",
+    "ukrainian": "всередині",
+    "english": "inside",
+    "phrases": [
+      "Come inside! It's freezing out there.",
+      "What's inside the box?",
+      "It was raining, so we ate inside.",
+      "There's nothing inside. It's empty!",
+      "I left my keys inside the car.",
+      "Is your cat allowed inside the house?"
+    ]
+  },
+  {
+    "id": "309",
+    "ukrainian": "зовні",
+    "english": "outside",
+    "phrases": [
+      "Let's go outside and play!",
+      "It's cold outside today.",
+      "It's so nice outside today.",
+      "There's a strange man outside the house.",
+      "I left my bike outside, and it got wet.",
+      "Wait for me outside the school."
+    ]
+  },
+  {
+    "id": "316",
+    "ukrainian": "пізно",
+    "english": "late",
+    "phrases": [
+      "Sorry I'm late! The bus didn't come.",
+      "Hurry up, or we'll be late!",
+      "It's late. You should be in bed.",
+      "We stayed up late and watched films.",
+      "Is it too late to change my mind?",
+      "The train was twenty minutes late."
+    ]
+  },
+  {
+    "id": "393",
+    "ukrainian": "знову",
+    "english": "again",
+    "phrases": [
+      "Can you say that again?",
+      "Not again! I just cleaned that!",
+      "He's late again.",
+      "Let's do it again!",
+      "I lost, so I want to play again.",
+      "It's raining again."
+    ]
+  },
+  {
+    "id": "576",
+    "ukrainian": "потім (після цього)",
+    "english": "then",
+    "phrases": [
+      "We had lunch and then went swimming.",
+      "It was cheaper back then.",
+      "First you mix it, and then you bake it.",
+      "He looked at me, and then he laughed.",
+      "What did you do then?",
+      "I was only five then."
+    ]
+  },
+  {
+    "id": "741",
+    "ukrainian": "холодильник",
+    "english": "fridge",
+    "alternatives": [
+      "refrigerator"
+    ],
+    "phrases": [
+      "There's nothing to eat in the fridge!",
+      "Put the milk back in the fridge.",
+      "Who left the fridge open?",
+      "There's a photo of us on the fridge.",
+      "What's that smell in the fridge?",
+      "I found my phone in the fridge!"
+    ]
+  },
+  {
+    "id": "325",
+    "ukrainian": "коробка",
+    "english": "box",
+    "phrases": [
+      "What's in that box?",
+      "I put my shoes in a box under the bed.",
+      "We need more boxes for our books.",
+      "The box was empty when I opened it.",
+      "Our cat loves sitting in boxes.",
+      "I ate the whole box of chocolates by myself."
+    ]
+  },
+  {
+    "id": "841",
+    "ukrainian": "світло; легкий (не важкий)",
+    "english": "light",
+    "phrases": [
+      "Turn off the light, please.",
+      "This bag is really light.",
+      "The light in my room is broken.",
+      "Can you leave the light on?",
+      "It gets light at five in summer.",
+      "I had a light lunch, so I'm hungry again."
+    ]
+  },
+  {
+    "id": "1135",
+    "ukrainian": "дозволяти",
+    "english": "let",
+    "alternatives": [
+      "allow"
+    ],
+    "phrases": [
+      "Let me help you.",
+      "Mom won't let me have a snake.",
+      "Let the cat out, please.",
+      "She let me hold her hamster.",
+      "Let him try!",
+      "Dad let us eat in front of the TV."
+    ]
+  }
+]

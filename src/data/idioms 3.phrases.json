@@ -1,0 +1,384 @@
+[
+  {
+    "id": "2001",
+    "ukrainian": "дуже легко, раз плюнути",
+    "english": "piece of cake",
+    "alternatives": [
+      "a piece of cake",
+      "easy as pie"
+    ],
+    "phrases": [
+      "The test was a piece of cake.",
+      "\"Can you fix it?\" \"Sure, piece of cake!\"",
+      "Don't worry, it's a piece of cake.",
+      "For her, math is a piece of cake.",
+      "It looks hard, but it's a piece of cake.",
+      "Swimming? Piece of cake!"
+    ]
+  },
+  {
+    "id": "2002",
+    "ukrainian": "розрядити атмосферу, почати спілкування",
+    "english": "break the ice",
+    "phrases": [
+      "He told a joke to break the ice.",
+      "Games help to break the ice.",
+      "Nobody was talking, so I tried to break the ice.",
+      "Her funny hat broke the ice.",
+      "A smile is a good way to break the ice.",
+      "Let's play something to break the ice."
+    ]
+  },
+  {
+    "id": "2086",
+    "ukrainian": "ні пуху ні пера (побажання успіху)",
+    "english": "break a leg",
+    "phrases": [
+      "You're on in five minutes. Break a leg!",
+      "Break a leg tonight!",
+      "\"I have a concert today.\" \"Break a leg!\"",
+      "My friends told me to break a leg before the show.",
+      "Break a leg! You'll be great.",
+      "Actors don't say \"good luck,\" they say \"break a leg.\""
+    ]
+  },
+  {
+    "id": "2004",
+    "ukrainian": "нездужати, погано почуватися",
+    "english": "under the weather",
+    "phrases": [
+      "I'm a bit under the weather today.",
+      "She's under the weather, so she stayed home.",
+      "Are you feeling under the weather?",
+      "He looks a little under the weather.",
+      "I felt under the weather after the trip.",
+      "You sound under the weather. Go to bed!"
+    ]
+  },
+  {
+    "id": "2145",
+    "ukrainian": "спати як убитий",
+    "english": "sleep like a log",
+    "alternatives": [
+      "sleep like a baby"
+    ],
+    "phrases": [
+      "I slept like a log last night.",
+      "Dad sleeps like a log, nothing wakes him up.",
+      "After camping, I'll sleep like a log.",
+      "She always sleeps like a log.",
+      "The baby can sleep like a log anywhere.",
+      "You'll sleep like a log after all that swimming."
+    ]
+  },
+  {
+    "id": "2010",
+    "ukrainian": "допомогти комусь",
+    "english": "give someone a hand",
+    "alternatives": [
+      "help someone",
+      "lend someone a hand"
+    ],
+    "phrases": [
+      "Can you give me a hand?",
+      "Let me give you a hand with that box.",
+      "He gave her a hand with the bags.",
+      "Give Grandpa a hand in the garden.",
+      "Do you want me to give you a hand?",
+      "They always give us a hand."
+    ]
+  },
+  {
+    "id": "2113",
+    "ukrainian": "уважно слухати, бути весь увага",
+    "english": "all ears",
+    "alternatives": [
+      "be all ears",
+      "I'm all ears"
+    ],
+    "phrases": [
+      "Tell me everything, I'm all ears!",
+      "\"I have a secret.\" \"I'm all ears!\"",
+      "Go on, we're all ears.",
+      "When Grandpa tells stories, the kids are all ears.",
+      "You have an idea? I'm all ears.",
+      "She was all ears when I said \"ice cream.\""
+    ]
+  },
+  {
+    "id": "2009",
+    "ukrainian": "наглядати за, пильнувати",
+    "english": "keep an eye on",
+    "alternatives": [
+      "watch",
+      "look after"
+    ],
+    "phrases": [
+      "Can you keep an eye on my bag?",
+      "Keep an eye on your little sister.",
+      "Please keep an eye on the soup.",
+      "I'm keeping an eye on you!",
+      "She kept an eye on the clock.",
+      "Who's going to keep an eye on the dog?"
+    ]
+  },
+  {
+    "id": "2056",
+    "ukrainian": "схрестити пальці на удачу",
+    "english": "cross your fingers",
+    "alternatives": [
+      "keep your fingers crossed",
+      "fingers crossed"
+    ],
+    "phrases": [
+      "Cross your fingers for me!",
+      "Cross your fingers and hope for the best.",
+      "I crossed my fingers and opened the letter.",
+      "We're all crossing our fingers for you.",
+      "The test is tomorrow, so cross your fingers.",
+      "Cross your fingers that it doesn't rain."
+    ]
+  },
+  {
+    "id": "2093",
+    "ukrainian": "жартувати з когось, розігрувати",
+    "english": "pull someone's leg",
+    "phrases": [
+      "Relax, I'm just pulling your leg.",
+      "Are you pulling my leg?",
+      "A pink elephant? You're pulling my leg!",
+      "Grandpa loves to pull our legs.",
+      "He said he met a pirate, but he was pulling my leg.",
+      "Don't believe him, he's pulling your leg."
+    ]
+  },
+  {
+    "id": "2126",
+    "ukrainian": "притримай коней, не поспішай",
+    "english": "hold your horses",
+    "alternatives": [
+      "wait",
+      "slow down"
+    ],
+    "phrases": [
+      "Hold your horses! We're not ready yet.",
+      "Hold your horses, the food is hot!",
+      "Hey, hold your horses! Wait for me.",
+      "Hold your horses, I'm coming!",
+      "Hold your horses. Let me finish.",
+      "\"Let's go!\" \"Hold your horses, where are your shoes?\""
+    ]
+  },
+  {
+    "id": "2098",
+    "ukrainian": "коли рак на горі свисне",
+    "english": "when pigs fly",
+    "phrases": [
+      "He'll clean his room when pigs fly.",
+      "\"Will you eat broccoli?\" \"Yeah, when pigs fly!\"",
+      "She'll say sorry when pigs fly.",
+      "My brother will share his candy when pigs fly.",
+      "Dad will dance when pigs fly.",
+      "\"Do you think he'll be on time?\" \"When pigs fly!\""
+    ]
+  },
+  {
+    "id": "2015",
+    "ukrainian": "розбовкати секрет",
+    "english": "spill the beans",
+    "alternatives": [
+      "let the cat out of the bag"
+    ],
+    "phrases": [
+      "Come on, spill the beans!",
+      "Who spilled the beans about the party?",
+      "Don't spill the beans, it's a surprise.",
+      "He can't keep a secret, he'll spill the beans.",
+      "I promise I won't spill the beans.",
+      "My sister spilled the beans about my gift."
+    ]
+  },
+  {
+    "id": "2005",
+    "ukrainian": "дуже рідко, раз на сто років",
+    "english": "once in a blue moon",
+    "alternatives": [
+      "very rarely"
+    ],
+    "phrases": [
+      "We eat out once in a blue moon.",
+      "It snows here once in a blue moon.",
+      "My brother cleans his room once in a blue moon.",
+      "I see my cousins once in a blue moon.",
+      "Once in a blue moon, Dad lets us stay up.",
+      "She gets angry once in a blue moon."
+    ]
+  },
+  {
+    "id": "2007",
+    "ukrainian": "коштувати цілий статок",
+    "english": "cost an arm and a leg",
+    "alternatives": [
+      "cost a fortune"
+    ],
+    "phrases": [
+      "That phone costs an arm and a leg!",
+      "These shoes cost an arm and a leg.",
+      "The tickets cost an arm and a leg, so we stayed home.",
+      "Pizza at the airport costs an arm and a leg.",
+      "Does it cost an arm and a leg?",
+      "A good bike doesn't have to cost an arm and a leg."
+    ]
+  },
+  {
+    "id": "2024",
+    "ukrainian": "зненацька, як грім серед ясного неба",
+    "english": "out of the blue",
+    "alternatives": [
+      "out of nowhere",
+      "unexpectedly"
+    ],
+    "phrases": [
+      "He called me out of the blue.",
+      "Out of the blue, she started to cry.",
+      "A dog appeared out of the blue.",
+      "Out of the blue, he asked me to dance.",
+      "She left out of the blue.",
+      "An old friend wrote to me out of the blue."
+    ]
+  },
+  {
+    "id": "2131",
+    "ukrainian": "крутиться на язиці",
+    "english": "on the tip of my tongue",
+    "alternatives": [
+      "on the tip of your tongue"
+    ],
+    "phrases": [
+      "Wait, his name is on the tip of my tongue!",
+      "The answer was on the tip of my tongue.",
+      "Don't tell me, it's on the tip of my tongue!",
+      "I know this word, it's on the tip of my tongue.",
+      "What's that song called? It's on the tip of my tongue.",
+      "It was on the tip of my tongue, but I forgot it."
+    ]
+  },
+  {
+    "id": "2123",
+    "ukrainian": "спробувати",
+    "english": "give it a shot",
+    "alternatives": [
+      "give it a try",
+      "give it a go"
+    ],
+    "phrases": [
+      "I've never done it, but I'll give it a shot.",
+      "Come on, give it a shot!",
+      "Why don't you give it a shot?",
+      "I gave it a shot, and it worked!",
+      "Let me give it a shot.",
+      "It looks hard, but let's give it a shot."
+    ]
+  },
+  {
+    "id": "2077",
+    "ukrainian": "втратити лік часу, не помітити як минув час",
+    "english": "lose track of time",
+    "phrases": [
+      "Sorry I'm late, I lost track of time.",
+      "I always lose track of time when I draw.",
+      "We were playing and lost track of time.",
+      "It's easy to lose track of time here.",
+      "Don't lose track of time, dinner is at six.",
+      "She loses track of time when she reads."
+    ]
+  },
+  {
+    "id": "2011",
+    "ukrainian": "закінчити на сьогодні (роботу)",
+    "english": "call it a day",
+    "phrases": [
+      "I'm tired. Let's call it a day.",
+      "We've done enough, let's call it a day.",
+      "It's getting dark, time to call it a day.",
+      "They called it a day and went home.",
+      "Can we call it a day? My hands hurt.",
+      "One more page, and then we'll call it a day."
+    ]
+  },
+  {
+    "id": "2493",
+    "ukrainian": "рання пташка, жайворонок (про людину)",
+    "english": "early bird",
+    "alternatives": [
+      "an early bird",
+      "morning person"
+    ],
+    "phrases": [
+      "My mom is an early bird.",
+      "You're up at six? What an early bird!",
+      "I'm not an early bird, I love to sleep.",
+      "The early bird catches the worm.",
+      "Grandpa is an early bird and wakes everyone up.",
+      "Are you an early bird or a night owl?"
+    ]
+  },
+  {
+    "id": "2494",
+    "ukrainian": "сова (людина, яка пізно лягає)",
+    "english": "night owl",
+    "alternatives": [
+      "a night owl"
+    ],
+    "phrases": [
+      "My brother is a night owl.",
+      "I'm a night owl, I can't sleep before midnight.",
+      "Don't call a night owl at seven in the morning!",
+      "She's a night owl and reads until two.",
+      "Every night owl hates Monday mornings.",
+      "Dad was a night owl when he was young."
+    ]
+  },
+  {
+    "id": "2495",
+    "ukrainian": "ледар, який лежить перед телевізором",
+    "english": "couch potato",
+    "alternatives": [
+      "a couch potato"
+    ],
+    "phrases": [
+      "Don't be such a couch potato!",
+      "My uncle is a real couch potato.",
+      "Get up, couch potato, let's go for a run!",
+      "I was a couch potato all weekend.",
+      "Our cat is a couch potato.",
+      "You'll turn into a couch potato if you don't go outside."
+    ]
+  },
+  {
+    "id": "2496",
+    "ukrainian": "бути ласуном, любити солодке",
+    "english": "have a sweet tooth",
+    "phrases": [
+      "I have a sweet tooth.",
+      "My grandpa has a sweet tooth.",
+      "Do you have a sweet tooth?",
+      "She has a sweet tooth, so I baked her a cake.",
+      "If you have a sweet tooth, you'll love this place.",
+      "He always had a sweet tooth."
+    ]
+  },
+  {
+    "id": "2497",
+    "ukrainian": "дуже хвилюватися (метелики в животі)",
+    "english": "have butterflies in your stomach",
+    "phrases": [
+      "I have butterflies in my stomach before every show.",
+      "Do you have butterflies in your stomach?",
+      "She had butterflies in her stomach on the first day.",
+      "It's normal to have butterflies in your stomach.",
+      "He had butterflies in his stomach when he saw her.",
+      "I always have butterflies in my stomach on a plane."
+    ]
+  }
+]

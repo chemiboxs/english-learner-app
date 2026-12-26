@@ -1,0 +1,354 @@
+[
+  {
+    "id": "611",
+    "ukrainian": "прокидатися (після сну)",
+    "english": "wake up",
+    "phrases": [
+      "Wake up! It's snowing!",
+      "I wake up at seven every day.",
+      "What time did you wake up?",
+      "Don't wake up the baby.",
+      "I woke up because of the noise.",
+      "She never wakes up before ten on Sundays."
+    ]
+  },
+  {
+    "id": "612",
+    "ukrainian": "вставати (з ліжка)",
+    "english": "get up",
+    "phrases": [
+      "Get up, you're late for school!",
+      "I don't want to get up.",
+      "What time do you get up?",
+      "He got up and opened the window.",
+      "I never get up early on Sundays.",
+      "Grandma gets up before the sun."
+    ]
+  },
+  {
+    "id": "613",
+    "ukrainian": "сідати (на місце)",
+    "english": "sit down",
+    "alternatives": [
+      "take a seat",
+      "have a seat"
+    ],
+    "phrases": [
+      "Please sit down.",
+      "Sit down and eat your soup.",
+      "Can I sit down here?",
+      "He sat down on my hat!",
+      "There's nowhere to sit down.",
+      "Everybody sit down, the show is starting!"
+    ]
+  },
+  {
+    "id": "614",
+    "ukrainian": "вставати (на ноги)",
+    "english": "stand up",
+    "phrases": [
+      "Stand up, please.",
+      "Everyone stood up and clapped.",
+      "Stand up straight!",
+      "I can't stand up, my legs are asleep.",
+      "Stand up when your name is called.",
+      "The baby can stand up now!"
+    ]
+  },
+  {
+    "id": "2499",
+    "ukrainian": "лягти (відпочити)",
+    "english": "lie down",
+    "phrases": [
+      "I need to lie down.",
+      "Lie down and close your eyes.",
+      "The dog lay down by the fire.",
+      "Don't lie down on the wet grass.",
+      "If you feel sick, go and lie down.",
+      "Can I lie down for five minutes?"
+    ]
+  },
+  {
+    "id": "619",
+    "ukrainian": "вдягнути, взути",
+    "english": "put on",
+    "phrases": [
+      "Put on your coat, it's cold.",
+      "I put on my new shoes.",
+      "Don't forget to put on a hat.",
+      "Put your socks on!",
+      "She put on her glasses and read the letter.",
+      "Help your brother put on his boots."
+    ]
+  },
+  {
+    "id": "620",
+    "ukrainian": "зняти (одяг, взуття)",
+    "english": "take off",
+    "phrases": [
+      "Please take off your muddy shoes.",
+      "He took off his wet jacket.",
+      "Take your hat off inside.",
+      "I can't take off this ring!",
+      "Can I take off my sweater? I'm hot.",
+      "She took off her glasses."
+    ]
+  },
+  {
+    "id": "635",
+    "ukrainian": "приміряти",
+    "english": "try on",
+    "phrases": [
+      "Can I try on these jeans?",
+      "Try it on!",
+      "She tried on ten dresses.",
+      "Where can I try this on?",
+      "Try on the red one, it's nicer.",
+      "I tried on Dad's shoes, and they were huge."
+    ]
+  },
+  {
+    "id": "617",
+    "ukrainian": "увімкнути",
+    "english": "turn on",
+    "alternatives": [
+      "switch on"
+    ],
+    "phrases": [
+      "Turn on the light, please.",
+      "Can you turn on the TV?",
+      "I can't turn on my computer.",
+      "Turn it on!",
+      "He turned on the music and danced.",
+      "It's hot. Can we turn on the fan?"
+    ]
+  },
+  {
+    "id": "618",
+    "ukrainian": "вимкнути",
+    "english": "turn off",
+    "alternatives": [
+      "switch off"
+    ],
+    "phrases": [
+      "Turn off the light when you leave.",
+      "Did you turn off the oven?",
+      "Please turn off your phones.",
+      "Don't turn it off, I'm watching!",
+      "She forgot to turn off the water.",
+      "Turn off the TV, dinner's ready."
+    ]
+  },
+  {
+    "id": "2046",
+    "ukrainian": "зробити гучніше",
+    "english": "turn up",
+    "phrases": [
+      "Turn up the music, I love this song!",
+      "Can you turn up the TV? I can't hear it.",
+      "Turn it up!",
+      "He turned up the volume.",
+      "Don't turn up the radio, the baby is sleeping.",
+      "Turn up the sound a little."
+    ]
+  },
+  {
+    "id": "2045",
+    "ukrainian": "зробити тихіше",
+    "english": "turn down",
+    "phrases": [
+      "Turn down the music, please!",
+      "Can you turn it down?",
+      "Dad told us to turn down the TV.",
+      "She turned down the volume.",
+      "Turn down the radio, I'm on the phone.",
+      "If you don't turn it down, I'll take it away."
+    ]
+  },
+  {
+    "id": "622",
+    "ukrainian": "підняти, підібрати",
+    "english": "pick up",
+    "phrases": [
+      "Pick up your toys, please.",
+      "Can you pick up that pen?",
+      "He picked up a stone and threw it.",
+      "Pick it up!",
+      "Don't pick up the cat like that.",
+      "I picked up some shells on the beach."
+    ]
+  },
+  {
+    "id": "2500",
+    "ukrainian": "покласти, опустити (те, що тримаєш)",
+    "english": "put down",
+    "phrases": [
+      "Put down your phone and listen.",
+      "Put me down!",
+      "She put down her bag and sat.",
+      "You can put the box down here.",
+      "Put down that stick!",
+      "I can't put this book down."
+    ]
+  },
+  {
+    "id": "631",
+    "ukrainian": "покласти на місце, прибрати",
+    "english": "put away",
+    "phrases": [
+      "Put away your toys.",
+      "Did you put away your clothes?",
+      "Put your phone away and talk to us.",
+      "He never puts anything away.",
+      "Let's put away the dishes.",
+      "She put away her books and went out."
+    ]
+  },
+  {
+    "id": "633",
+    "ukrainian": "викинути (у смітник)",
+    "english": "throw away",
+    "alternatives": [
+      "throw out"
+    ],
+    "phrases": [
+      "Don't throw away that box!",
+      "I threw away my old shoes.",
+      "Can I throw this away?",
+      "We throw away too much food.",
+      "Mom threw away my drawing by mistake.",
+      "Throw it away, it smells!"
+    ]
+  },
+  {
+    "id": "632",
+    "ukrainian": "дістати; винести",
+    "english": "take out",
+    "phrases": [
+      "Take out your books, please.",
+      "It's your turn to take out the trash!",
+      "He took out his phone and called home.",
+      "Take that gum out of your mouth!",
+      "She took out a big box.",
+      "Can you take out the dog?"
+    ]
+  },
+  {
+    "id": "634",
+    "ukrainian": "прибрати, навести лад",
+    "english": "clean up",
+    "alternatives": [
+      "tidy up"
+    ],
+    "phrases": [
+      "Clean up your room!",
+      "Let's clean up before Mom gets home.",
+      "Who's going to clean up this mess?",
+      "I'll help you clean up.",
+      "We cleaned up the beach.",
+      "You made it, so you clean it up!"
+    ]
+  },
+  {
+    "id": "621",
+    "ukrainian": "виходити з дому, йти гуляти",
+    "english": "go out",
+    "phrases": [
+      "Can I go out and play?",
+      "Let's go out tonight.",
+      "Don't go out without a jacket.",
+      "We went out for ice cream.",
+      "It's too cold to go out.",
+      "She goes out with her friends on Fridays."
+    ]
+  },
+  {
+    "id": "623",
+    "ukrainian": "заходити, входити",
+    "english": "come in",
+    "phrases": [
+      "Come in! The door is open.",
+      "Can I come in?",
+      "Come in and sit down.",
+      "A bird came in through the window.",
+      "Knock before you come in.",
+      "He came in without knocking."
+    ]
+  },
+  {
+    "id": "2245",
+    "ukrainian": "повернутися",
+    "english": "come back",
+    "alternatives": [
+      "return",
+      "get back",
+      "go back"
+    ],
+    "phrases": [
+      "Come back soon!",
+      "When will you come back?",
+      "Our cat always comes back.",
+      "Come back here!",
+      "She came back with a pizza.",
+      "I'll come back in five minutes."
+    ]
+  },
+  {
+    "id": "2501",
+    "ukrainian": "не лягати спати допізна",
+    "english": "stay up",
+    "alternatives": [
+      "stay up late"
+    ],
+    "phrases": [
+      "Can I stay up tonight?",
+      "We stayed up until midnight.",
+      "Don't stay up too late.",
+      "I stayed up to watch the game.",
+      "Kids can't stay up on school nights.",
+      "Let's stay up and tell stories!"
+    ]
+  },
+  {
+    "id": "647",
+    "ukrainian": "їсти не вдома (в кафе, ресторані)",
+    "english": "eat out",
+    "phrases": [
+      "Let's eat out tonight.",
+      "We eat out once a month.",
+      "I love it when we eat out.",
+      "It's expensive to eat out every day.",
+      "We ate out on my birthday.",
+      "Do you want to eat out or cook?"
+    ]
+  },
+  {
+    "id": "642",
+    "ukrainian": "поспішай, швидше",
+    "english": "hurry up",
+    "alternatives": [
+      "come on"
+    ],
+    "phrases": [
+      "Hurry up, we're late!",
+      "Hurry up and get dressed.",
+      "If you don't hurry up, we'll miss the bus.",
+      "Can you hurry up, please?",
+      "Hurry up! The ice cream is melting!",
+      "Tell him to hurry up."
+    ]
+  },
+  {
+    "id": "643",
+    "ukrainian": "сповільнитися, їхати повільніше",
+    "english": "slow down",
+    "phrases": [
+      "Slow down! You're too fast.",
+      "Slow down, I can't understand you.",
+      "The car slowed down near the school.",
+      "Can we slow down a little?",
+      "Slow down and chew your food!",
+      "He never slows down."
+    ]
+  }
+]

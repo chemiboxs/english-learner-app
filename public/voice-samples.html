@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Voice samples</title>
+    <link rel="icon" type="image/png" href="icon-192x192.png" />
+    <script>
+      // The same color theme as the app
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('english-learner-app:theme') || 'sage';
+      } catch {}
+    </script>
+    <style>
+      /* Colors are copied from src/index.css */
+      :root { color-scheme: light; --page: #e3e9e6; --surface: #f2f5f3; --field: #f9faf9; --ink: #2b3532; --muted: #536059; --accent: #2c625d; --on-accent: #f5f9f8; --edge: #74827d; }
+      :root[data-theme='lavender'] { --page: #e6e4ed; --surface: #f4f3f8; --field: #faf9fc; --ink: #312e3c; --muted: #5a566c; --accent: #594a91; --on-accent: #f8f7fc; --edge: #7f7991; }
+      :root[data-theme='dark'] { color-scheme: dark; --page: #1b2120; --surface: #242c2a; --field: #1f2625; --ink: #d2dad6; --muted: #9faba6; --accent: #8fc4bc; --on-accent: #15201e; --edge: #74827d; }
+      * { box-sizing: border-box; }
+      body { max-width: 760px; margin: 0 auto; padding: 16px 16px 60px; background: var(--page); color: var(--ink); font: 17px/1.45 system-ui, sans-serif; }
+      a { display: inline-block; padding: 10px 0; color: var(--accent); font-weight: 700; }
+      h1 { margin: 8px 0; font-size: 26px; }
+      h2 { margin: 32px 0 0; font-size: 20px; }
+      p { margin: 0; }
+      .note { color: var(--muted); }
+      ul { display: grid; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+      li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+      section { margin: 10px 0; padding: 12px 14px; border-radius: 14px; background: var(--surface); }
+      section p { margin-bottom: 8px; font-weight: 600; }
+      section div { display: flex; flex-wrap: wrap; gap: 6px; }
+      button { min-height: 44px; padding: 0 14px; border: 2px solid var(--edge); border-radius: 10px; background: var(--field); color: inherit; font: 600 15px system-ui, sans-serif; cursor: pointer; }
+      button[aria-pressed='true'] { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+      :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    </style>
+  </head>
+  <body>
+    <a id="back" href="./">← Back to the app</a>
+    <h1>Voice samples</h1>
+    <p class="note">Tap a name to listen, and tap it again to stop. Heart can be chosen in Settings.</p>
+    <p class="note" id="problem" role="status"></p>
+    <ul id="voices"></ul>
+    <h2>Sentences</h2>
+    <div id="sentences"></div>
+    <h2>Single words</h2>
+    <div id="words"></div>
+    <script>
+      // Recordings: voice-samples/<voice>-s<number>.m4a for sentences, -w<number>.m4a for words
+      const SENTENCES = [
+        'Can you hear the music?',
+        "I'm so excited about my birthday!",
+        'The dog is wagging its tail.',
+        "It's too hot in the sun, let's sit in the shade.",
+        'Hurry, put on your shoes, the bus is here!',
+        "I can't find my keys anywhere.",
+        'She was so tired that she could hardly walk.',
+        'Yesterday Dad read me a story.',
+        'Where should we look for the cat?',
+        'How much does this toy cost?',
+      ];
+      const WORDS = ['ship', 'sheep', 'bad', 'bed', 'think', 'sink', 'three', 'weather', 'thirteen', 'thirty'];
+      const VOICES = [
+        { id: 'heart', name: 'Heart', about: 'American woman' },
+        { id: 'bella', name: 'Bella', about: 'American woman, only here' },
+        { id: 'michael', name: 'Michael', about: 'American man, only here' },
+        { id: 'emma', name: 'Emma', about: 'British woman, only here' },
+      ];
+      const TEXTS = [
+        ...SENTENCES.map((text, i) => ({ text, id: `s${i}`, place: 'sentences' })),
+        ...WORDS.map((text, i) => ({ text, id: `w${i}`, place: 'words' })),
+      ];
+      const audio = new Audio();
+      /** The button that plays now. Its sounds are in the queue. */
+      let active = null;
+      let current = null;
+      let queue = [];
+      let timer;
+      let samantha;
+
+      const $ = id => document.getElementById(id);
+      const mark = () =>
+        document.querySelectorAll('button').forEach(button => {
+          button.setAttribute('aria-pressed', button === active || (current !== null && button.dataset.sound === current));
+        });
+      const stop = () => {
+        clearTimeout(timer);
+        queue = [];
+        active = current = null;
+        audio.pause();
+        if (window.speechSynthesis) speechSynthesis.cancel();
+        mark();
+      };
+      const fail = () => {
+        stop();
+        $('problem').textContent = 'This sample could not be played. Check the internet connection and try again.';
+      };
+      const next = () => {
+        const sound = queue.shift();
+        if (!sound) return stop();
+        current = `${sound.voice}-${sound.id}`;
+        mark();
+        const button = active;
+        const finish = () => {
+          if (active === button) timer = setTimeout(next, queue.length > 0 ? 350 : 0);
+        };
+        if (sound.voice === 'samantha') {
+          const speech = new SpeechSynthesisUtterance(sound.text);
+          speech.voice = samantha;
+          speech.lang = 'en-US';
+          speech.rate = 0.9;
+          speech.onend = finish;
+          speechSynthesis.speak(speech);
+          return;
+        }
+        audio.onended = finish;
+        audio.src = `voice-samples/${current}.m4a`;
+        audio.play().catch(error => {
+          if (error.name !== 'AbortError' && active === button) fail();
+        });
+      };
+      const addButton = (parent, label, sounds, description) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = label;
+        button.setAttribute('aria-pressed', 'false');
+        if (description) button.setAttribute('aria-label', description);
+        if (sounds.length === 1) button.dataset.sound = `${sounds[0].voice}-${sounds[0].id}`;
+        button.onclick = () => {
+          const wasActive = button.getAttribute('aria-pressed') === 'true';
+          stop();
+          $('problem').textContent = '';
+          if (wasActive) return;
+          active = button;
+          queue = [...sounds];
+          next();
+        };
+        parent.append(button);
+      };
+      const addVoice = ({ id, name, about }) => {
+        const item = document.createElement('li');
+        addButton(item, `Play all: ${name}`, TEXTS.map(text => ({ ...text, voice: id })));
+        item.append(about);
+        $('voices').append(item);
+        TEXTS.forEach(text => addButton($(text.id), name, [{ ...text, voice: id }], `${name}: ${text.text}`));
+      };
+
+      for (const { text, id, place } of TEXTS) {
+        const section = document.createElement('section');
+        const title = document.createElement('p');
+        const buttons = document.createElement('div');
+        title.textContent = text;
+        buttons.id = id;
+        section.append(title, buttons);
+        $(place).append(section);
+      }
+      VOICES.forEach(addVoice);
+
+      // Samantha belongs to Apple, so there is no recording: a device that has this voice speaks itself
+      const findSamantha = () => {
+        if (samantha) return;
+        samantha = speechSynthesis.getVoices().find(({ name }) => name.startsWith('Samantha'));
+        if (samantha) addVoice({ id: 'samantha', name: 'Samantha', about: 'American woman, the voice of this device' });
+      };
+      if (window.speechSynthesis) {
+        findSamantha();
+        speechSynthesis.addEventListener?.('voiceschanged', findSamantha);
+      }
+      addEventListener('pagehide', stop);
+      // From the app, go back to the same exercise
+      $('back').onclick = event => {
+        if (!document.referrer.startsWith(location.origin) || history.length < 2) return;
+        event.preventDefault();
+        history.back();
+      };
+    </script>
+  </body>
+</html>

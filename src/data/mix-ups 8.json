@@ -1,0 +1,275 @@
+[
+  {
+    "id": "5061",
+    "tip": "Звучать однаково! Right — правильний, правий. Write — писати, w мовчить.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "right",
+        "ukrainian": "правильний; правий",
+        "phrases": [
+          "Is this the right answer?",
+          "Turn right at the corner.",
+          "You're right, I was wrong.",
+          "I broke my right arm."
+        ]
+      },
+      {
+        "english": "write",
+        "ukrainian": "писати",
+        "phrases": [
+          "Can you write your name?",
+          "I want to write a letter to Santa.",
+          "Please write the answer on the board.",
+          "She likes to write funny stories."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5062",
+    "tip": "Звучать однаково! Hear — чути, у ньому є ear (вухо). Here — тут.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "hear",
+        "ukrainian": "чути",
+        "phrases": [
+          "Can you hear the music?",
+          "I didn't hear the phone.",
+          "Speak louder, I can't hear you.",
+          "Dogs can hear very well."
+        ]
+      },
+      {
+        "english": "here",
+        "ukrainian": "тут, сюди",
+        "phrases": [
+          "Come here, please.",
+          "I've lived here for ten years.",
+          "Is anybody here?",
+          "Put your bag here, next to mine."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5063",
+    "tip": "Звучать однаково! No — ні. Know — знати, k мовчить.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "no",
+        "ukrainian": "ні; жодного",
+        "phrases": [
+          "There's no milk in the fridge.",
+          "I asked Mom, but she said no.",
+          "We have no homework today!",
+          "Oh no, I forgot my keys!"
+        ]
+      },
+      {
+        "english": "know",
+        "ukrainian": "знати",
+        "phrases": [
+          "Do you know the answer?",
+          "I don't know his name.",
+          "I know how to ride a bike.",
+          "You know I love pizza!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5064",
+    "tip": "Звучать однаково! Buy — купувати. By — біля; ким зроблено. Bye — бувай.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "buy",
+        "ukrainian": "купувати",
+        "phrases": [
+          "I want to buy a new toy.",
+          "Can you buy some milk?",
+          "We need to buy a present for Dad.",
+          "You can't buy happiness."
+        ]
+      },
+      {
+        "english": "by",
+        "ukrainian": "біля; на (чому їхати); ким зроблено",
+        "phrases": [
+          "I go to school by bus.",
+          "This book is by my favorite writer.",
+          "She sat by the window.",
+          "Our house is by the river."
+        ]
+      },
+      {
+        "english": "bye",
+        "ukrainian": "бувай, до побачення",
+        "phrases": [
+          "Okay, bye! See you tomorrow!",
+          "He said bye and closed the door.",
+          "Wave bye to Grandma!",
+          "I have to go now, bye!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5065",
+    "tip": "Звучать однаково! There — там, у ньому є here. Their — їхній. They're = they are.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "there",
+        "ukrainian": "там, туди; there is — є",
+        "phrases": [
+          "Look over there!",
+          "There is a spider on your back!",
+          "We went there last summer.",
+          "Is there any juice left?"
+        ]
+      },
+      {
+        "english": "their",
+        "ukrainian": "їхній",
+        "phrases": [
+          "The kids forgot their coats.",
+          "My neighbors love their dog.",
+          "They washed their hands.",
+          "The birds are feeding their babies."
+        ]
+      },
+      {
+        "english": "they're",
+        "ukrainian": "вони (they are)",
+        "phrases": [
+          "I like my cousins, they're really funny.",
+          "Don't touch the cookies, they're hot!",
+          "Listen to them, they're singing.",
+          "My shoes are wet, and they're dirty too."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5066",
+    "tip": "Звучать однаково! To — до; перед дією (to go). Too — теж; занадто, у ньому зайва o. Two — два.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "to",
+        "ukrainian": "до, в (куди); перед дією",
+        "phrases": [
+          "Let's go to the park.",
+          "I want to sleep.",
+          "Give the ball to me.",
+          "She walks to school."
+        ]
+      },
+      {
+        "english": "too",
+        "ukrainian": "теж; занадто",
+        "phrases": [
+          "I like ice cream, and my brother does too.",
+          "This soup is too hot.",
+          "You're driving too fast!",
+          "Can I come too?"
+        ]
+      },
+      {
+        "english": "two",
+        "ukrainian": "два",
+        "phrases": [
+          "I have two hands.",
+          "One plus one is two.",
+          "A bicycle has two wheels.",
+          "We need two more players."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5067",
+    "tip": "Звучать однаково! Your — твій, ваш. You're = you are: ти є.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "your",
+        "ukrainian": "твій, ваш",
+        "phrases": [
+          "Is this your jacket?",
+          "I like your hair.",
+          "What's your name?",
+          "Don't forget your umbrella."
+        ]
+      },
+      {
+        "english": "you're",
+        "ukrainian": "ти, ви (you are)",
+        "phrases": [
+          "I think you're very brave.",
+          "Hurry up, you're late!",
+          "Smile, you're on camera!",
+          "I'm glad you're here."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5068",
+    "tip": "Звучать однаково! Its — його, її (про тварину чи річ). It's = it is.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "its",
+        "ukrainian": "його, її (тварини чи речі)",
+        "phrases": [
+          "The dog is chasing its tail.",
+          "The bird broke its wing.",
+          "Every country has its own flag.",
+          "The cat washed its face."
+        ]
+      },
+      {
+        "english": "it's",
+        "ukrainian": "це, воно (it is)",
+        "phrases": [
+          "Take a coat, it's cold outside.",
+          "I think it's a great idea.",
+          "Don't open it, it's a surprise!",
+          "Wake up, it's seven o'clock!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5069",
+    "tip": "Звучать однаково! Hole — дірка. Whole — цілий, увесь: w мовчить.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "hole",
+        "ukrainian": "дірка, яма",
+        "phrases": [
+          "There's a hole in my sock.",
+          "The dog dug a hole in the garden.",
+          "A mouse ran into its hole.",
+          "Water is coming through a hole in the roof."
+        ]
+      },
+      {
+        "english": "whole",
+        "ukrainian": "цілий, увесь",
+        "phrases": [
+          "He ate the whole pizza!",
+          "The whole class laughed.",
+          "I read the whole book in one day.",
+          "It rained the whole week."
+        ]
+      }
+    ]
+  }
+]

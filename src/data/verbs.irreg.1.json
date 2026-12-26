@@ -1,0 +1,546 @@
+[
+  {
+    "id": "4001",
+    "ukrainian": "бути",
+    "base": "be",
+    "past": "was / were",
+    "participle": "been",
+    "examples": {
+      "base": [
+        "I want to be a pilot.",
+        "Don't be sad!"
+      ],
+      "past": [
+        "I was at home yesterday.",
+        "We were so happy!"
+      ],
+      "participle": [
+        "I have never been to London.",
+        "She has been sick all week."
+      ]
+    }
+  },
+  {
+    "id": "4002",
+    "ukrainian": "мати",
+    "base": "have",
+    "past": "had",
+    "participle": "had",
+    "examples": {
+      "base": [
+        "I want to have a dog.",
+        "Do you have a pen?"
+      ],
+      "past": [
+        "We had a big house.",
+        "She had long hair last year."
+      ],
+      "participle": [
+        "I have had this bike for a year.",
+        "He has had three cookies already."
+      ]
+    }
+  },
+  {
+    "id": "4003",
+    "ukrainian": "робити (щось, справу)",
+    "base": "do",
+    "past": "did",
+    "participle": "done",
+    "examples": {
+      "base": [
+        "What do you do after school?",
+        "I can't do this alone."
+      ],
+      "past": [
+        "I did it!",
+        "She did her homework on the bus."
+      ],
+      "participle": [
+        "Have you done your homework?",
+        "Look what you have done!"
+      ]
+    }
+  },
+  {
+    "id": "4004",
+    "ukrainian": "казати, сказати",
+    "base": "say",
+    "past": "said",
+    "participle": "said",
+    "examples": {
+      "base": [
+        "What did she say to you?",
+        "Say it again, please."
+      ],
+      "past": [
+        "She said no.",
+        "He said he was tired."
+      ],
+      "participle": [
+        "I have said it a hundred times.",
+        "Nobody has said a word."
+      ]
+    }
+  },
+  {
+    "id": "4005",
+    "ukrainian": "йти, їхати",
+    "base": "go",
+    "past": "went",
+    "participle": "gone",
+    "examples": {
+      "base": [
+        "Let's go home!",
+        "I go to school by bus."
+      ],
+      "past": [
+        "We went to the zoo.",
+        "He went to bed early."
+      ],
+      "participle": [
+        "Where has everybody gone?",
+        "She has gone to the store."
+      ]
+    }
+  },
+  {
+    "id": "4006",
+    "ukrainian": "отримувати, діставати",
+    "base": "get",
+    "past": "got",
+    "participle": "got / gotten",
+    "examples": {
+      "base": [
+        "I hope I get a bike for my birthday.",
+        "Can you get me some water?"
+      ],
+      "past": [
+        "I got a letter from Grandma.",
+        "She got the best grade in class."
+      ],
+      "participle": [
+        "I have got two tickets for the show.",
+        "Your cat has gotten so big!"
+      ]
+    }
+  },
+  {
+    "id": "4007",
+    "ukrainian": "робити, створювати (руками)",
+    "base": "make",
+    "past": "made",
+    "participle": "made",
+    "examples": {
+      "base": [
+        "Let's make a cake.",
+        "I can make a paper boat."
+      ],
+      "past": [
+        "We made a snowman.",
+        "She made me a birthday card."
+      ],
+      "participle": [
+        "Who has made this mess?",
+        "I have made you a sandwich."
+      ]
+    }
+  },
+  {
+    "id": "4008",
+    "ukrainian": "знати",
+    "base": "know",
+    "past": "knew",
+    "participle": "known",
+    "examples": {
+      "base": [
+        "I know the answer!",
+        "Do you know my brother?"
+      ],
+      "past": [
+        "I knew it was you!",
+        "She knew all the words of the song."
+      ],
+      "participle": [
+        "I have known him for years.",
+        "We have always known the truth."
+      ]
+    }
+  },
+  {
+    "id": "4009",
+    "ukrainian": "думати",
+    "base": "think",
+    "past": "thought",
+    "participle": "thought",
+    "examples": {
+      "base": [
+        "I think it's a good idea.",
+        "Think before you speak."
+      ],
+      "past": [
+        "I thought you were asleep.",
+        "She thought about it all day."
+      ],
+      "participle": [
+        "Have you thought about my question?",
+        "I have never thought of that!"
+      ]
+    }
+  },
+  {
+    "id": "4010",
+    "ukrainian": "брати",
+    "base": "take",
+    "past": "took",
+    "participle": "taken",
+    "examples": {
+      "base": [
+        "Take an umbrella with you.",
+        "Can I take one more cookie?"
+      ],
+      "past": [
+        "Who took my pencil?",
+        "He took the last cookie."
+      ],
+      "participle": [
+        "Somebody has taken my seat.",
+        "I have taken the wrong bag."
+      ]
+    }
+  },
+  {
+    "id": "4011",
+    "ukrainian": "бачити",
+    "base": "see",
+    "past": "saw",
+    "participle": "seen",
+    "examples": {
+      "base": [
+        "I can see the sea!",
+        "Do you see that bird?"
+      ],
+      "past": [
+        "I saw a fox in the garden.",
+        "We saw him yesterday."
+      ],
+      "participle": [
+        "Have you seen my glasses?",
+        "I have never seen a whale."
+      ]
+    }
+  },
+  {
+    "id": "4012",
+    "ukrainian": "приходити, приїжджати",
+    "base": "come",
+    "past": "came",
+    "participle": "come",
+    "examples": {
+      "base": [
+        "Come here!",
+        "Can you come to my party?"
+      ],
+      "past": [
+        "My cousins came for dinner.",
+        "The dog came when I called."
+      ],
+      "participle": [
+        "Spring has come!",
+        "They have come to help us."
+      ]
+    }
+  },
+  {
+    "id": "4013",
+    "ukrainian": "давати",
+    "base": "give",
+    "past": "gave",
+    "participle": "given",
+    "examples": {
+      "base": [
+        "Give me your hand.",
+        "Can you give this to Anna?"
+      ],
+      "past": [
+        "She gave me a present.",
+        "Dad gave us some money."
+      ],
+      "participle": [
+        "He has given me his old bike.",
+        "I have given you three chances!"
+      ]
+    }
+  },
+  {
+    "id": "4014",
+    "ukrainian": "знаходити",
+    "base": "find",
+    "past": "found",
+    "participle": "found",
+    "examples": {
+      "base": [
+        "I can't find my shoes.",
+        "Did you find the key?"
+      ],
+      "past": [
+        "I found a coin on the street.",
+        "She found her cat under the bed."
+      ],
+      "participle": [
+        "Have you found your phone?",
+        "We have found a great place to swim."
+      ]
+    }
+  },
+  {
+    "id": "4015",
+    "ukrainian": "розповідати (комусь)",
+    "base": "tell",
+    "past": "told",
+    "participle": "told",
+    "examples": {
+      "base": [
+        "Tell me a story.",
+        "Don't tell anyone!"
+      ],
+      "past": [
+        "He told us a joke.",
+        "I told you he was crazy!"
+      ],
+      "participle": [
+        "I have told you everything.",
+        "She has told me about you."
+      ]
+    }
+  },
+  {
+    "id": "4020",
+    "ukrainian": "класти",
+    "base": "put",
+    "past": "put",
+    "participle": "put",
+    "examples": {
+      "base": [
+        "Put the milk in the fridge.",
+        "Where can I put my bag?"
+      ],
+      "past": [
+        "I put my keys on the table, but now they're gone!",
+        "She put a hat on the snowman."
+      ],
+      "participle": [
+        "Who has put salt in my tea?",
+        "I have put your toys in the box."
+      ]
+    }
+  },
+  {
+    "id": "4058",
+    "ukrainian": "їсти",
+    "base": "eat",
+    "past": "ate",
+    "participle": "eaten",
+    "examples": {
+      "base": [
+        "I eat an apple every day.",
+        "Don't eat so fast!"
+      ],
+      "past": [
+        "We ate pizza last night.",
+        "The dog ate my homework!"
+      ],
+      "participle": [
+        "Who has eaten my cake?",
+        "I have never eaten snails."
+      ]
+    }
+  },
+  {
+    "id": "4059",
+    "ukrainian": "пити",
+    "base": "drink",
+    "past": "drank",
+    "participle": "drunk",
+    "examples": {
+      "base": [
+        "I drink milk in the morning.",
+        "Drink some water."
+      ],
+      "past": [
+        "He drank all the juice.",
+        "We drank hot chocolate by the fire."
+      ],
+      "participle": [
+        "Have you drunk your tea?",
+        "Somebody has drunk my lemonade!"
+      ]
+    }
+  },
+  {
+    "id": "4060",
+    "ukrainian": "спати",
+    "base": "sleep",
+    "past": "slept",
+    "participle": "slept",
+    "examples": {
+      "base": [
+        "Cats sleep all day.",
+        "I can't sleep."
+      ],
+      "past": [
+        "I slept in a tent.",
+        "She slept until noon."
+      ],
+      "participle": [
+        "Have you slept well?",
+        "I haven't slept all night."
+      ]
+    }
+  },
+  {
+    "id": "4038",
+    "ukrainian": "читати",
+    "base": "read",
+    "past": "read",
+    "participle": "read",
+    "examples": {
+      "base": [
+        "I read before bed.",
+        "Can you read this for me?"
+      ],
+      "past": [
+        "I read that book last summer.",
+        "She read us a story yesterday."
+      ],
+      "participle": [
+        "Have you read this comic?",
+        "I have read it twice."
+      ]
+    },
+    "speech": {
+      "base": "reed",
+      "past": "red",
+      "participle": "red"
+    },
+    "speechExamples": {
+      "base": [
+        "I reed before bed.",
+        "Can you reed this for me?"
+      ],
+      "past": [
+        "I red that book last summer.",
+        "She red us a story yesterday."
+      ],
+      "participle": [
+        "Have you red this comic?",
+        "I have red it twice."
+      ]
+    }
+  },
+  {
+    "id": "4025",
+    "ukrainian": "писати",
+    "base": "write",
+    "past": "wrote",
+    "participle": "written",
+    "examples": {
+      "base": [
+        "Write your name here.",
+        "I want to write a book."
+      ],
+      "past": [
+        "She wrote me a letter.",
+        "He wrote his name on the wall."
+      ],
+      "participle": [
+        "I have written a poem.",
+        "Who has written this?"
+      ]
+    }
+  },
+  {
+    "id": "4032",
+    "ukrainian": "бігти",
+    "base": "run",
+    "past": "ran",
+    "participle": "run",
+    "examples": {
+      "base": [
+        "Don't run in the hall!",
+        "I can run faster than you."
+      ],
+      "past": [
+        "He ran to the bus stop.",
+        "The cat ran up the tree."
+      ],
+      "participle": [
+        "I have run five kilometers!",
+        "She has run all the way home."
+      ]
+    }
+  },
+  {
+    "id": "4034",
+    "ukrainian": "сидіти, сідати",
+    "base": "sit",
+    "past": "sat",
+    "participle": "sat",
+    "examples": {
+      "base": [
+        "Can I sit here?",
+        "Come and sit next to me."
+      ],
+      "past": [
+        "We sat on the grass.",
+        "The cat sat on my book."
+      ],
+      "participle": [
+        "I have sat here for an hour.",
+        "He has never sat still in his life!"
+      ]
+    }
+  },
+  {
+    "id": "4035",
+    "ukrainian": "говорити, розмовляти (мовою)",
+    "base": "speak",
+    "past": "spoke",
+    "participle": "spoken",
+    "examples": {
+      "base": [
+        "Can you speak louder?",
+        "They speak French at home."
+      ],
+      "past": [
+        "She spoke very quietly.",
+        "I spoke to your teacher today."
+      ],
+      "participle": [
+        "Have you spoken to him?",
+        "We haven't spoken since Monday."
+      ]
+    }
+  },
+  {
+    "id": "4050",
+    "ukrainian": "купувати",
+    "base": "buy",
+    "past": "bought",
+    "participle": "bought",
+    "examples": {
+      "base": [
+        "I want to buy a new game.",
+        "Can we buy some ice cream?"
+      ],
+      "past": [
+        "Dad bought a new car.",
+        "I bought this hat in Italy."
+      ],
+      "participle": [
+        "Have you bought the tickets?",
+        "She has bought too many shoes."
+      ]
+    }
+  }
+]

@@ -1,0 +1,689 @@
+[
+  {
+    "id": "248",
+    "ukrainian": "клас (кімната)",
+    "english": "classroom",
+    "phrases": [
+      "Our classroom is on the second floor.",
+      "The classroom was empty because everyone was outside.",
+      "Someone is still in the classroom.",
+      "We decorated our classroom for the holidays.",
+      "It's so hot in this classroom that I can't think.",
+      "I left my jacket in the classroom."
+    ]
+  },
+  {
+    "id": "424",
+    "ukrainian": "урок",
+    "english": "lesson",
+    "phrases": [
+      "We have five lessons today.",
+      "I fell asleep in the lesson!",
+      "My first lesson is history.",
+      "I'm taking driving lessons next year.",
+      "The lesson felt so long today.",
+      "My piano lesson is at four."
+    ]
+  },
+  {
+    "id": "426",
+    "ukrainian": "дошка (у класі)",
+    "english": "board",
+    "alternatives": [
+      "blackboard",
+      "whiteboard"
+    ],
+    "phrases": [
+      "Can you come up to the board, please?",
+      "I can't see the board from here.",
+      "Copy the words from the board.",
+      "The teacher wrote my name on the board.",
+      "Who drew that on the board?",
+      "It's my turn to clean the board."
+    ]
+  },
+  {
+    "id": "425",
+    "ukrainian": "предмет (шкільний); тема",
+    "english": "subject",
+    "phrases": [
+      "What's your favorite subject?",
+      "History is my best subject.",
+      "I'm bad at every subject except art.",
+      "Which subjects do you have on Monday?",
+      "We're starting a new subject this year.",
+      "Can we change the subject, please?"
+    ]
+  },
+  {
+    "id": "430",
+    "ukrainian": "домашнє завдання",
+    "english": "homework",
+    "phrases": [
+      "I've got so much homework today!",
+      "Did we have any homework?",
+      "The dog really did eat my homework!",
+      "I can't come out until I finish my homework.",
+      "What was the homework for today?",
+      "I forgot my homework at home again."
+    ]
+  },
+  {
+    "id": "245",
+    "ukrainian": "зошит",
+    "english": "notebook",
+    "british": [
+      "exercise book"
+    ],
+    "phrases": [
+      "I need a new notebook. This one is full.",
+      "Copy these words into your notebook, please.",
+      "She draws funny pictures in the back of her notebook.",
+      "I left my notebook at home, so I wrote on some paper.",
+      "She opened her notebook and started writing.",
+      "Can I look at your notebook? I missed the lesson."
+    ]
+  },
+  {
+    "id": "246",
+    "ukrainian": "лінійка",
+    "english": "ruler",
+    "phrases": [
+      "Can I borrow your ruler for a second?",
+      "You need a ruler to draw a straight line.",
+      "My ruler broke when I sat on my bag.",
+      "This ruler is only fifteen centimeters long.",
+      "He measured the paper with a ruler.",
+      "You'll need a pencil and a ruler for the test."
+    ]
+  },
+  {
+    "id": "247",
+    "ukrainian": "гумка (для стирання)",
+    "english": "eraser",
+    "british": [
+      "rubber"
+    ],
+    "phrases": [
+      "Has anyone seen my eraser? It was here a minute ago.",
+      "My eraser is so old that it makes the page dirty.",
+      "I made a mistake. Can I use your eraser?",
+      "He threw an eraser at me during the lesson.",
+      "You don't need an eraser if you write in pen.",
+      "I have an eraser that smells like strawberries."
+    ]
+  },
+  {
+    "id": "184",
+    "ukrainian": "математика",
+    "english": "math",
+    "alternatives": [
+      "mathematics"
+    ],
+    "british": [
+      "maths"
+    ],
+    "phrases": [
+      "We have math first thing on Monday morning.",
+      "Math is my favorite subject, but the homework is hard.",
+      "I got full marks on my math test!",
+      "Can you help me with my math homework? I'm stuck.",
+      "My brother is really good at math, so I always ask him.",
+      "I left my math book at my friend's house."
+    ]
+  },
+  {
+    "id": "185",
+    "ukrainian": "наука; природничі науки (предмет)",
+    "english": "science",
+    "phrases": [
+      "We grew our own plants in science this year.",
+      "I love science because we do lots of experiments.",
+      "For our science project, we built a small volcano.",
+      "Our science teacher once set his sleeve on fire!",
+      "She wants to study science at university.",
+      "I need to do some reading for science."
+    ]
+  },
+  {
+    "id": "1161",
+    "ukrainian": "тест; контрольна",
+    "english": "test",
+    "phrases": [
+      "We have a test tomorrow.",
+      "How did you do on the test?",
+      "The test was easier than I thought.",
+      "I studied for the test all weekend.",
+      "There are twenty questions on the test.",
+      "Our teacher forgot about the test!"
+    ]
+  },
+  {
+    "id": "428",
+    "ukrainian": "слово",
+    "english": "word",
+    "phrases": [
+      "I have never heard this word before.",
+      "We learn new words every week.",
+      "How do you say this word in English?",
+      "I can't think of the right word.",
+      "He didn't say a word all evening.",
+      "This word is hard to say."
+    ]
+  },
+  {
+    "id": "427",
+    "ukrainian": "літера; лист",
+    "english": "letter",
+    "phrases": [
+      "I got a letter from my school.",
+      "How many letters are there in the alphabet?",
+      "She wrote him a letter, but he never answered.",
+      "Please write your name in capital letters.",
+      "What letter does your name start with?",
+      "We wrote a letter to Santa."
+    ]
+  },
+  {
+    "id": "431",
+    "ukrainian": "сторінка",
+    "english": "page",
+    "phrases": [
+      "What page are we on?",
+      "Someone has torn a page out of this book.",
+      "The answers are on the last page.",
+      "Turn the page. I've finished.",
+      "This book has over 500 pages!",
+      "I fell asleep after two pages."
+    ]
+  },
+  {
+    "id": "218",
+    "ukrainian": "питання",
+    "english": "question",
+    "phrases": [
+      "Can I ask you a question?",
+      "I didn't understand the question, so I guessed.",
+      "That's a good question! I don't know the answer.",
+      "My little sister asks questions all day long.",
+      "The last question on the test was the hardest.",
+      "Does anyone have any questions before we start?"
+    ]
+  },
+  {
+    "id": "429",
+    "ukrainian": "історія (розповідь)",
+    "english": "story",
+    "phrases": [
+      "Tell us a story, Grandpa!",
+      "Is it a true story?",
+      "Do you know how this story ends?",
+      "It's a long story. I'll tell you later.",
+      "I've heard this story a hundred times.",
+      "We had to write a story about a dragon."
+    ]
+  },
+  {
+    "id": "667",
+    "ukrainian": "однокласник",
+    "english": "classmate",
+    "phrases": [
+      "One of my classmates is moving away.",
+      "I went to the cinema with my classmates.",
+      "My classmate broke his leg skiing.",
+      "Mom met an old classmate in the street.",
+      "All my classmates came to my party.",
+      "I borrowed a pen from a classmate."
+    ]
+  },
+  {
+    "id": "337",
+    "ukrainian": "вчитися (чогось навчитися)",
+    "english": "learn",
+    "phrases": [
+      "I'm learning to play the guitar.",
+      "What did you learn about dinosaurs?",
+      "I learned to ride a bike when I was five.",
+      "You can learn a lot from your mistakes.",
+      "I learned this song by heart.",
+      "It's never too late to learn!"
+    ]
+  },
+  {
+    "id": "338",
+    "ukrainian": "пам'ятати",
+    "english": "remember",
+    "phrases": [
+      "I can't remember my password.",
+      "Do you remember me?",
+      "Remember to bring your swimsuit tomorrow.",
+      "I don't remember saying that!",
+      "He never remembers where he puts his glasses.",
+      "Remember that day when we got lost?"
+    ]
+  },
+  {
+    "id": "339",
+    "ukrainian": "забувати",
+    "english": "forget",
+    "phrases": [
+      "I forgot to do my homework!",
+      "Don't forget your lunch!",
+      "Oh no, I forgot her birthday!",
+      "I always forget his name.",
+      "Sorry, I completely forgot.",
+      "I'll never forget that day."
+    ]
+  },
+  {
+    "id": "341",
+    "ukrainian": "розуміти",
+    "english": "understand",
+    "phrases": [
+      "I don't understand this question.",
+      "Do you understand what the teacher means?",
+      "She understands Spanish, but she doesn't speak it.",
+      "I don't understand why he's so upset.",
+      "Now I understand why you were so angry!",
+      "Nobody understands my jokes."
+    ]
+  },
+  {
+    "id": "1052",
+    "ukrainian": "розповідати",
+    "english": "tell",
+    "phrases": [
+      "Tell me what happened!",
+      "Don't tell anyone. It's a surprise.",
+      "Grandpa told us a funny story.",
+      "I told you it was hot!",
+      "Can you tell me the way to the station?",
+      "She tells her best friend everything."
+    ]
+  },
+  {
+    "id": "689",
+    "ukrainian": "рахувати",
+    "english": "count",
+    "phrases": [
+      "Count to twenty and then look for us.",
+      "I can count to ten in five languages.",
+      "Don't forget to count me!",
+      "We counted the stairs, and there were 97.",
+      "That one doesn't count!",
+      "I'm counting the days until summer."
+    ]
+  },
+  {
+    "id": "269",
+    "ukrainian": "легкий (не складний); простий",
+    "english": "easy",
+    "alternatives": [
+      "simple"
+    ],
+    "phrases": [
+      "That was easy! Give me a harder one.",
+      "It's easy to make this cake. I'll show you.",
+      "It's not easy to get up at six.",
+      "The first level is easy, but then it gets really hard.",
+      "Finding their house was easy because it's bright green.",
+      "It's easy to say, but hard to do."
+    ]
+  },
+  {
+    "id": "359",
+    "ukrainian": "складний",
+    "english": "difficult",
+    "alternatives": [
+      "hard"
+    ],
+    "phrases": [
+      "This exercise is more difficult than yesterday's.",
+      "Learning a new language can be difficult.",
+      "It's difficult to hear you. Can you speak up?",
+      "Which question was the most difficult?",
+      "My little brother can be really difficult.",
+      "It's not as difficult as it looks."
+    ]
+  },
+  {
+    "id": "358",
+    "ukrainian": "нудний",
+    "english": "boring",
+    "phrases": [
+      "This film is so boring. Let's watch something else.",
+      "It's boring here without you.",
+      "The first chapter is a bit boring, but then it gets good.",
+      "Sundays are boring when it rains.",
+      "The lesson wasn't boring because we played games.",
+      "I don't think history is boring at all."
+    ]
+  },
+  {
+    "id": "361",
+    "ukrainian": "веселий",
+    "english": "fun",
+    "phrases": [
+      "Your party was so much fun!",
+      "It's no fun playing alone.",
+      "That looks like fun! Can I try?",
+      "Did you have fun at the zoo?",
+      "The trip was fun until it started raining.",
+      "Swimming in the rain is fun!"
+    ]
+  },
+  {
+    "id": "464",
+    "ukrainian": "правильний (вірний, точний, безпомилковий)",
+    "english": "correct",
+    "alternatives": [
+      "right"
+    ],
+    "phrases": [
+      "Is this the correct spelling?",
+      "That's correct! Well done!",
+      "Which answer is correct, A or B?",
+      "Please correct me if I'm wrong.",
+      "Only one person got the correct answer.",
+      "You were correct about the weather."
+    ]
+  },
+  {
+    "id": "465",
+    "ukrainian": "неправильний (помилковий, хибний, невірний)",
+    "english": "wrong",
+    "alternatives": [
+      "incorrect"
+    ],
+    "phrases": [
+      "You're wrong, and I can prove it!",
+      "I went the wrong way and got lost.",
+      "We got on the wrong bus.",
+      "Sorry, you have the wrong number.",
+      "There's something wrong with my bike.",
+      "I put my T-shirt on the wrong way."
+    ]
+  },
+  {
+    "id": "360",
+    "ukrainian": "розумний",
+    "english": "smart",
+    "alternatives": [
+      "clever"
+    ],
+    "phrases": [
+      "She's smart and learns very quickly.",
+      "That was a smart idea!",
+      "Our dog is so smart that he can open doors.",
+      "If you're so smart, what's the answer?",
+      "She's the smartest person I know.",
+      "You have to be smart to win this game."
+    ]
+  },
+  {
+    "id": "390",
+    "ukrainian": "лінивий",
+    "english": "lazy",
+    "phrases": [
+      "I'm too lazy to get up and find my phone.",
+      "Don't be so lazy! Help me carry this.",
+      "Our cat is so lazy that he sleeps all day.",
+      "We had a lazy Sunday at home.",
+      "He's smart, but he's a bit lazy.",
+      "It was too hot, and everybody felt lazy."
+    ]
+  },
+  {
+    "id": "584",
+    "ukrainian": "помилка",
+    "english": "mistake",
+    "phrases": [
+      "Sorry, my mistake!",
+      "There's a mistake in this book.",
+      "I took your coat by mistake.",
+      "We all make mistakes.",
+      "I only made one mistake in the test!",
+      "It was a big mistake to come here."
+    ]
+  },
+  {
+    "id": "356",
+    "ukrainian": "ідея",
+    "english": "idea",
+    "alternatives": [
+      "thought"
+    ],
+    "phrases": [
+      "I've got a great idea!",
+      "Whose idea was this?",
+      "I have no idea what you're talking about.",
+      "That's the best idea I've heard all day.",
+      "We've run out of ideas.",
+      "Your idea sounds better than mine."
+    ]
+  },
+  {
+    "id": "472",
+    "ukrainian": "перший",
+    "english": "first",
+    "phrases": [
+      "I came first in the race!",
+      "Can I go first?",
+      "It was my first time on a plane.",
+      "I'll never forget my first day at school.",
+      "Who wants to go first?",
+      "First, wash your hands. Then we can eat."
+    ]
+  },
+  {
+    "id": "1078",
+    "ukrainian": "другий (після першого)",
+    "english": "second",
+    "phrases": [
+      "I came second in the race.",
+      "This is my second piece of cake.",
+      "Take the second door on the left.",
+      "I always wake up on the second alarm.",
+      "The second movie isn't as good as the first.",
+      "Monday is the second day of the week in the USA."
+    ]
+  },
+  {
+    "id": "1079",
+    "ukrainian": "третій",
+    "english": "third",
+    "phrases": [
+      "My little brother is in third grade.",
+      "That's the third time you've asked me!",
+      "We finished third, and I was happy.",
+      "Take the third street on the left.",
+      "This is his third bike this year.",
+      "Our apartment is on the third floor."
+    ]
+  },
+  {
+    "id": "473",
+    "ukrainian": "останній",
+    "english": "last",
+    "phrases": [
+      "What was the last film you saw?",
+      "When did you last see your keys?",
+      "This is your last chance!",
+      "I was the last person in line.",
+      "That was my last piece of cake.",
+      "We got the last two tickets!"
+    ]
+  },
+  {
+    "id": "474",
+    "ukrainian": "наступний (подальший, черговий)",
+    "english": "next",
+    "phrases": [
+      "Who's next?",
+      "We're getting off at the next stop.",
+      "We're going camping next weekend.",
+      "The next bus is in twenty minutes.",
+      "What happened next?",
+      "The boy next to me was asleep."
+    ]
+  },
+  {
+    "id": "180",
+    "ukrainian": "комп'ютер",
+    "english": "computer",
+    "phrases": [
+      "My computer is so old that it takes ages to start.",
+      "You've been on that computer all day. Go outside!",
+      "My grandpa is learning how to use a computer.",
+      "I was playing a computer game when the lights went out.",
+      "There's something wrong with my computer. It won't turn on.",
+      "Did you turn off the computer?"
+    ]
+  },
+  {
+    "id": "181",
+    "ukrainian": "ноутбук",
+    "english": "laptop",
+    "phrases": [
+      "Can I use your laptop for a minute?",
+      "I spilled water on my laptop, and now it doesn't work.",
+      "He took his laptop on vacation, but he didn't open it once.",
+      "We watched the film on my sister's laptop.",
+      "My laptop battery is nearly dead. Where's the charger?",
+      "My new laptop is really light, so I take it everywhere."
+    ]
+  },
+  {
+    "id": "399",
+    "ukrainian": "інтернет",
+    "english": "internet",
+    "phrases": [
+      "The internet isn't working again.",
+      "I found this recipe on the internet.",
+      "There's no internet at my grandma's house.",
+      "Don't believe everything you read on the internet.",
+      "How did people live without the internet?",
+      "We bought the tickets on the internet."
+    ]
+  },
+  {
+    "id": "404",
+    "ukrainian": "майже",
+    "english": "almost",
+    "phrases": [
+      "Are you ready? Almost!",
+      "We're almost there.",
+      "I almost forgot to tell you!",
+      "Be careful! You almost hit that tree.",
+      "I'm almost as tall as my mom.",
+      "It's almost midnight. Go to bed!"
+    ]
+  },
+  {
+    "id": "396",
+    "ukrainian": "готовий",
+    "english": "ready",
+    "phrases": [
+      "Are you ready? The taxi's here.",
+      "I'm not ready yet. Give me five minutes.",
+      "Is dinner ready?",
+      "Ready, steady, go!",
+      "Your photos will be ready tomorrow.",
+      "We're ready for our trip."
+    ]
+  },
+  {
+    "id": "413",
+    "ukrainian": "надсилати",
+    "english": "send",
+    "phrases": [
+      "Can you send me the photos?",
+      "I sent the message to the wrong person!",
+      "My aunt sent me a birthday card.",
+      "Send me a message when you get home.",
+      "They sent me the wrong size.",
+      "The teacher sent him home because he was ill."
+    ]
+  },
+  {
+    "id": "380",
+    "ukrainian": "показувати",
+    "english": "show",
+    "phrases": [
+      "Show me what's in your hand!",
+      "Can you show me how to do it?",
+      "She showed us photos of her new puppy.",
+      "I'll show you my room.",
+      "You have to show your ticket at the door.",
+      "He showed me a funny video."
+    ]
+  },
+  {
+    "id": "397",
+    "ukrainian": "скоро",
+    "english": "soon",
+    "phrases": [
+      "Get well soon!",
+      "See you soon!",
+      "I hope we can go back there soon.",
+      "It'll be summer soon.",
+      "Dinner will be ready soon.",
+      "It'll be dark soon, so let's go home."
+    ]
+  },
+  {
+    "id": "398",
+    "ukrainian": "пізніше",
+    "english": "later",
+    "phrases": [
+      "See you later!",
+      "I'll do it later, I promise.",
+      "Can we talk about this later?",
+      "Two days later, the cat came back.",
+      "You'll thank me later!",
+      "It's later than I thought."
+    ]
+  },
+  {
+    "id": "394",
+    "ukrainian": "разом",
+    "english": "together",
+    "phrases": [
+      "Let's go together!",
+      "We grew up together.",
+      "These two colors look nice together.",
+      "We put the tent up together.",
+      "The whole family got together for Christmas.",
+      "If we work together, we'll finish faster."
+    ]
+  },
+  {
+    "id": "498",
+    "ukrainian": "кожен (усі без винятку)",
+    "english": "every",
+    "alternatives": [
+      "each"
+    ],
+    "phrases": [
+      "I see her every day.",
+      "Every time I wash the car, it rains!",
+      "He eats the same thing every day.",
+      "I've read every book in this series.",
+      "We practice English every day.",
+      "The bus comes every ten minutes."
+    ]
+  },
+  {
+    "id": "1115",
+    "ukrainian": "якщо",
+    "english": "if",
+    "phrases": [
+      "If it rains, we'll stay at home.",
+      "Call me if you need help.",
+      "What will you do if you win?",
+      "If you're hungry, there's some soup in the fridge.",
+      "I don't know if he's coming.",
+      "Ask your mom if you can stay for dinner."
+    ]
+  }
+]

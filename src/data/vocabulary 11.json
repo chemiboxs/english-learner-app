@@ -1,0 +1,665 @@
+[
+  {
+    "id": "842",
+    "ukrainian": "тварина",
+    "english": "animal",
+    "phrases": [
+      "What animal has the longest neck?",
+      "Which animal is the fastest?",
+      "She's great with animals.",
+      "Don't feed the animals.",
+      "Is that an animal or a plant?",
+      "We heard an animal outside our tent."
+    ]
+  },
+  {
+    "id": "868",
+    "ukrainian": "домашня тварина",
+    "english": "pet",
+    "phrases": [
+      "Do you have a pet?",
+      "Our school has a pet snake!",
+      "You can't bring pets in here.",
+      "I want a pet, but my mom's allergic.",
+      "A pig can be a good pet.",
+      "Who looks after your pets when you're away?"
+    ]
+  },
+  {
+    "id": "7",
+    "ukrainian": "кошеня",
+    "english": "kitten",
+    "phrases": [
+      "The kitten fell asleep in my dad's shoe.",
+      "My aunt found a kitten under her car last week.",
+      "The kitten is playing with a ball of wool.",
+      "Can we keep the kitten? I promise I'll look after it!",
+      "Our cat has one little kitten with white paws.",
+      "The kitten climbed up the curtain and couldn't get down."
+    ]
+  },
+  {
+    "id": "113",
+    "ukrainian": "цуценя",
+    "english": "puppy",
+    "phrases": [
+      "The puppy followed me all the way home.",
+      "Our puppy is only eight weeks old, so he sleeps a lot.",
+      "We're getting a puppy next week, and I can't wait!",
+      "The puppy was scared and hid behind my legs.",
+      "The puppy is chewing my shoe.",
+      "My little brother wants a puppy for his birthday."
+    ]
+  },
+  {
+    "id": "152",
+    "ukrainian": "хом'як",
+    "english": "hamster",
+    "phrases": [
+      "I have to clean out my hamster's cage every weekend.",
+      "My hamster escaped, and we found it behind the sofa.",
+      "My hamster sleeps all day and plays at night.",
+      "A hamster can keep a lot of food in its cheeks.",
+      "Can you feed my hamster while we're on vacation?",
+      "The hamster is running in its wheel."
+    ]
+  },
+  {
+    "id": "241",
+    "ukrainian": "папуга",
+    "english": "parrot",
+    "phrases": [
+      "Our parrot says \"good morning\" even at night!",
+      "A parrot can live for more than fifty years.",
+      "The parrot kept repeating everything I said.",
+      "My friend is teaching his parrot to say hello.",
+      "The pirate had a parrot on his shoulder.",
+      "The parrot bit my finger when I gave it a nut."
+    ]
+  },
+  {
+    "id": "242",
+    "ukrainian": "золота рибка",
+    "english": "goldfish",
+    "phrases": [
+      "I won a goldfish at the fair when I was six.",
+      "Don't give the goldfish too much food.",
+      "A goldfish can live for more than ten years.",
+      "The cat won't stop looking at the goldfish.",
+      "I have to change the water for my goldfish today.",
+      "I named my goldfish Shark, but he's tiny."
+    ]
+  },
+  {
+    "id": "111",
+    "ukrainian": "кажан",
+    "english": "bat",
+    "phrases": [
+      "At night you can sometimes see a bat flying around our house.",
+      "A bat got into our bedroom, and my sister screamed.",
+      "The bat sleeps upside down in a dark cave.",
+      "A bat uses its ears to find its way in the dark.",
+      "A bat flies at night and eats insects.",
+      "We saw a bat flying near the old house last night."
+    ]
+  },
+  {
+    "id": "112",
+    "ukrainian": "щур",
+    "english": "rat",
+    "phrases": [
+      "A rat ran across the road right in front of us.",
+      "A rat is much bigger than a mouse.",
+      "There was a rat in the garage, so Dad called for help.",
+      "We saw a big rat near the river.",
+      "Rats are clever and can learn to do tricks.",
+      "My cousin has a white rat as a pet."
+    ]
+  },
+  {
+    "id": "156",
+    "ukrainian": "вовк",
+    "english": "wolf",
+    "phrases": [
+      "That dog looks just like a wolf!",
+      "We heard a wolf in the forest at night.",
+      "Wolves live and hunt in family groups.",
+      "The three little pigs were hiding from the big bad wolf.",
+      "The wolf in the story wore grandmother's clothes.",
+      "Did you hear that? It sounded like a wolf!"
+    ]
+  },
+  {
+    "id": "157",
+    "ukrainian": "лисиця",
+    "english": "fox",
+    "phrases": [
+      "A fox comes into our garden at night to look for food.",
+      "The fox got into the farm and stole a chicken.",
+      "In stories the fox is always clever and a bit mean.",
+      "I saw a fox crossing the road early this morning.",
+      "The fox has red fur and a long tail.",
+      "There's a fox and her babies living behind the school."
+    ]
+  },
+  {
+    "id": "158",
+    "ukrainian": "черепаха",
+    "english": "turtle",
+    "alternatives": [
+      "tortoise"
+    ],
+    "phrases": [
+      "The turtle pulled its head inside its shell when I touched it.",
+      "The turtle came out of the sea to lay its eggs.",
+      "My turtle eats lettuce and loves tomatoes.",
+      "We had to stop the car because a turtle was crossing the road.",
+      "A turtle has a hard shell on its back.",
+      "Some turtles live for more than a hundred years."
+    ]
+  },
+  {
+    "id": "159",
+    "ukrainian": "змія",
+    "english": "snake",
+    "phrases": [
+      "I'm not scared of snakes, but my dad is!",
+      "A snake can swallow an animal much bigger than its head.",
+      "Be careful, there's a snake in the grass!",
+      "Is that a snake or just a piece of rope?",
+      "The man at the zoo let me hold a snake.",
+      "My cousin has a pet snake that eats mice."
+    ]
+  },
+  {
+    "id": "116",
+    "ukrainian": "крокодил",
+    "english": "crocodile",
+    "phrases": [
+      "The crocodile stayed so still that I thought it wasn't real.",
+      "The crocodile has very sharp teeth.",
+      "A crocodile was lying in the sun by the river.",
+      "A crocodile can hide under the water and wait for hours.",
+      "We saw a big crocodile at the zoo.",
+      "Don't swim here! There might be crocodiles in the river."
+    ]
+  },
+  {
+    "id": "443",
+    "ukrainian": "верблюд",
+    "english": "camel",
+    "phrases": [
+      "I rode a camel in Egypt, and it was really high up!",
+      "A camel can live for days without water.",
+      "The camel wouldn't get up.",
+      "Some camels have two humps.",
+      "Be careful, camels can spit!",
+      "They crossed the desert on camels."
+    ]
+  },
+  {
+    "id": "444",
+    "ukrainian": "зебра",
+    "english": "zebra",
+    "phrases": [
+      "No two zebras look the same.",
+      "A zebra looks like a horse in pajamas!",
+      "The zebras ran when they saw the lion.",
+      "We watched a zebra drinking from the river.",
+      "Is a zebra white with black stripes, or black with white ones?",
+      "A zebra can kick really hard."
+    ]
+  },
+  {
+    "id": "445",
+    "ukrainian": "акула",
+    "english": "shark",
+    "phrases": [
+      "Is that a shark or a dolphin?",
+      "Most sharks aren't dangerous to people.",
+      "We watched a scary film about a shark.",
+      "Get out of the water! There's a shark!",
+      "A shark can smell blood from far away.",
+      "Sharks have been around since before the dinosaurs."
+    ]
+  },
+  {
+    "id": "446",
+    "ukrainian": "кит",
+    "english": "whale",
+    "phrases": [
+      "We went out on a boat to look for whales.",
+      "A blue whale's heart is as big as a small car.",
+      "A whale isn't a fish, although it lives in the sea.",
+      "You can hear whales singing under the water.",
+      "The whale jumped out of the water next to our boat!",
+      "They helped the whale to get back into the sea."
+    ]
+  },
+  {
+    "id": "447",
+    "ukrainian": "дельфін",
+    "english": "dolphin",
+    "phrases": [
+      "Dolphins sleep with one eye open.",
+      "A dolphin swam right next to our boat.",
+      "We saw a group of dolphins this morning.",
+      "Dolphins talk to each other with clicks and whistles.",
+      "I'd love to swim with dolphins.",
+      "That dolphin is showing off!"
+    ]
+  },
+  {
+    "id": "3",
+    "ukrainian": "восьминіг",
+    "english": "octopus",
+    "phrases": [
+      "An octopus can change color when it wants to hide.",
+      "Did you know that an octopus has three hearts?",
+      "An octopus has eight long arms.",
+      "The octopus was hiding under a rock in the sea.",
+      "We saw an octopus open a jar at the aquarium.",
+      "My brother drew an octopus, but he forgot two of its arms."
+    ]
+  },
+  {
+    "id": "516",
+    "ukrainian": "білка",
+    "english": "squirrel",
+    "phrases": [
+      "A squirrel stole my nuts!",
+      "The squirrel ran up the tree when it saw our dog.",
+      "Squirrels hide their nuts and then forget where they are.",
+      "There's a squirrel that visits our balcony every morning.",
+      "We fed the squirrels in the park.",
+      "Look at that squirrel's big fluffy tail!"
+    ]
+  },
+  {
+    "id": "438",
+    "ukrainian": "бджола",
+    "english": "bee",
+    "phrases": [
+      "There's a bee in the car! Open the window!",
+      "A bee stung me on the foot.",
+      "Don't be scared. It's only a bee.",
+      "The bees are busy in the garden today.",
+      "My grandpa keeps bees and makes honey.",
+      "If you stay still, the bee will go away."
+    ]
+  },
+  {
+    "id": "11",
+    "ukrainian": "метелик",
+    "english": "butterfly",
+    "phrases": [
+      "A butterfly landed on my hand and stayed there for a minute.",
+      "A butterfly landed on the yellow flower.",
+      "The butterfly has beautiful blue wings.",
+      "A caterpillar slowly turns into a butterfly.",
+      "We saw a big butterfly in the garden this morning.",
+      "I tried to take a photo, but the butterfly flew away."
+    ]
+  },
+  {
+    "id": "202",
+    "ukrainian": "мураха",
+    "english": "ant",
+    "phrases": [
+      "An ant can carry things much heavier than itself.",
+      "The ants got into our kitchen and found the sugar.",
+      "Don't sit there! There are ants everywhere.",
+      "A few ants were walking across our picnic blanket.",
+      "We watched the ants carry a dead fly to their nest.",
+      "I stepped on an ant by accident."
+    ]
+  },
+  {
+    "id": "439",
+    "ukrainian": "павук",
+    "english": "spider",
+    "phrases": [
+      "There's a huge spider in the bath!",
+      "My mom is terrified of spiders.",
+      "Some people are afraid of spiders.",
+      "I put the spider in a glass and took it outside.",
+      "Don't kill that spider! It eats the flies.",
+      "The spider ran across my hand."
+    ]
+  },
+  {
+    "id": "86",
+    "ukrainian": "муха (комаха)",
+    "english": "fly",
+    "alternatives": [
+      "housefly"
+    ],
+    "phrases": [
+      "There's a fly in my soup.",
+      "A fly is sitting on the window.",
+      "The spider caught a fly in its web.",
+      "A fly has six legs and two wings.",
+      "The fly kept landing on my nose.",
+      "Close the window, or a fly will get into the kitchen."
+    ]
+  },
+  {
+    "id": "201",
+    "ukrainian": "комаха",
+    "english": "insect",
+    "alternatives": [
+      "bug"
+    ],
+    "phrases": [
+      "There's an insect in my drink!",
+      "We learned about different insects in science class.",
+      "Some insects can walk on water.",
+      "I was bitten by an insect, and now my arm is red.",
+      "My brother looks at insects through a magnifying glass.",
+      "What's that insect on your shoulder? Don't move!"
+    ]
+  },
+  {
+    "id": "716",
+    "ukrainian": "коза",
+    "english": "goat",
+    "phrases": [
+      "The goat ate my hat!",
+      "Goats can climb almost anything.",
+      "That goat keeps looking at me.",
+      "This cheese is made from goat's milk.",
+      "The baby goat was jumping around.",
+      "A goat was standing on the roof of the car!"
+    ]
+  },
+  {
+    "id": "717",
+    "ukrainian": "гусак",
+    "english": "goose",
+    "phrases": [
+      "A goose ran after me in the park!",
+      "Geese fly south in the autumn.",
+      "That goose is louder than our dog.",
+      "A goose bit me when I was little.",
+      "The goose was guarding her eggs.",
+      "Don't go near the goose. It's angry."
+    ]
+  },
+  {
+    "id": "303",
+    "ukrainian": "крило",
+    "english": "wing",
+    "phrases": [
+      "The bird hurt its wing.",
+      "The plane's left wing was damaged.",
+      "The butterfly opened its wings and flew away.",
+      "These chicken wings are too spicy for me.",
+      "I had a window seat right above the wing.",
+      "Penguins have wings, but they can't fly."
+    ]
+  },
+  {
+    "id": "421",
+    "ukrainian": "ловити",
+    "english": "catch",
+    "phrases": [
+      "Catch! Oh no, you dropped it.",
+      "The police caught the thief.",
+      "Our cat has never caught a mouse.",
+      "You can't catch me!",
+      "If we run, we can still catch the train.",
+      "How many fish did you catch?"
+    ]
+  },
+  {
+    "id": "422",
+    "ukrainian": "кидати",
+    "english": "throw",
+    "phrases": [
+      "Throw me the keys!",
+      "Don't throw that away! I need it.",
+      "He threw a snowball at the teacher by mistake.",
+      "Throw a stick, and the dog will bring it back.",
+      "She can throw a ball really far.",
+      "I threw my old shoes away."
+    ]
+  },
+  {
+    "id": "1136",
+    "ukrainian": "бити ногою",
+    "english": "kick",
+    "phrases": [
+      "Kick the ball to me!",
+      "He kicked the ball over the wall.",
+      "Stop kicking my chair!",
+      "The horse kicked the door open.",
+      "She kicked off her shoes and lay down.",
+      "The baby kicks a lot at night."
+    ]
+  },
+  {
+    "id": "556",
+    "ukrainian": "ховатися",
+    "english": "hide",
+    "phrases": [
+      "Quick, hide! She's coming!",
+      "The cat always hides when we have guests.",
+      "I hid behind the door and jumped out.",
+      "Where did you hide my phone?",
+      "My brother hides candy under his bed.",
+      "You can't hide from me!"
+    ]
+  },
+  {
+    "id": "624",
+    "ukrainian": "слідувати; йти за",
+    "english": "follow",
+    "phrases": [
+      "Follow me! I know the way.",
+      "That dog is following us!",
+      "Just follow the signs to the station.",
+      "Follow the recipe, and it'll be fine.",
+      "I couldn't follow the story at all.",
+      "The ducklings followed their mother across the road."
+    ]
+  },
+  {
+    "id": "468",
+    "ukrainian": "небезпечний (ризикований, загрозливий, шкідливий)",
+    "english": "dangerous",
+    "phrases": [
+      "It's dangerous to swim here.",
+      "Don't climb up there! It's dangerous.",
+      "What's the most dangerous animal in the world?",
+      "This road is really dangerous at night.",
+      "Is this snake dangerous?",
+      "Being a firefighter is a dangerous job."
+    ]
+  },
+  {
+    "id": "466",
+    "ukrainian": "безпечний (захищений, нешкідливий, надійний)",
+    "english": "safe",
+    "phrases": [
+      "Is it safe to drink this water?",
+      "Have a safe trip!",
+      "Don't worry. You're safe now.",
+      "The ice isn't safe. Don't walk on it!",
+      "I keep my money in a safe place.",
+      "The cat is home, safe and sound."
+    ]
+  },
+  {
+    "id": "406",
+    "ukrainian": "сміливий",
+    "english": "brave",
+    "phrases": [
+      "It was brave of you to tell the truth.",
+      "I wasn't brave enough to jump.",
+      "You were so brave at the dentist!",
+      "A brave dog saved the boy from the river.",
+      "I try to be brave, but I hate spiders.",
+      "Who's brave enough to go first?"
+    ]
+  },
+  {
+    "id": "343",
+    "ukrainian": "сильний",
+    "english": "strong",
+    "phrases": [
+      "My brother is strong enough to lift me up.",
+      "The coffee is too strong for me.",
+      "You have to be strong to be a firefighter.",
+      "There was a strong smell of paint in the room.",
+      "Ants are very strong for their size.",
+      "The wind was so strong that it broke the tree."
+    ]
+  },
+  {
+    "id": "344",
+    "ukrainian": "слабкий",
+    "english": "weak",
+    "phrases": [
+      "I still feel weak after being sick.",
+      "The signal is too weak inside this building.",
+      "My legs felt weak after the race.",
+      "This tea is too weak. I can't taste it.",
+      "The ice was too weak to walk on.",
+      "My knees go weak when I look down."
+    ]
+  },
+  {
+    "id": "578",
+    "ukrainian": "дикий",
+    "english": "wild",
+    "phrases": [
+      "There are wild horses in these mountains.",
+      "Don't feed the wild animals.",
+      "We picked wild flowers for Mom.",
+      "A wild rabbit comes to our garden.",
+      "Is that a wild cat or somebody's pet?",
+      "The party got a bit wild!"
+    ]
+  },
+  {
+    "id": "964",
+    "ukrainian": "обидва; обоє",
+    "english": "both",
+    "phrases": [
+      "I like both!",
+      "Both of my sisters play the piano.",
+      "They're both wrong.",
+      "Hold it with both hands.",
+      "We both started laughing.",
+      "Can't we do both?"
+    ]
+  },
+  {
+    "id": "681",
+    "ukrainian": "без",
+    "english": "without",
+    "phrases": [
+      "I can't start the day without breakfast.",
+      "Don't go without me!",
+      "He went out without his keys.",
+      "I'd like a burger without onions.",
+      "You can't get in without a ticket.",
+      "We did it without any help."
+    ]
+  },
+  {
+    "id": "392",
+    "ukrainian": "дійсно",
+    "english": "really",
+    "alternatives": [
+      "truly",
+      "indeed"
+    ],
+    "phrases": [
+      "I really want to go home now.",
+      "It's really cold today.",
+      "Did you really see a bear?",
+      "I'm really sorry about your bike.",
+      "You're a cook? Really?",
+      "I don't really like mushrooms."
+    ]
+  },
+  {
+    "id": "435",
+    "ukrainian": "земля (під ногами)",
+    "english": "ground",
+    "phrases": [
+      "I found this coin on the ground.",
+      "The ground was covered with snow.",
+      "Don't leave your bag on the ground.",
+      "He fell to the ground and held his knee.",
+      "The ground is too hard to dig.",
+      "We sat on the ground because there were no chairs."
+    ]
+  },
+  {
+    "id": "549",
+    "ukrainian": "ферма",
+    "english": "farm",
+    "phrases": [
+      "I helped my uncle on his farm last summer.",
+      "My grandma grew up on a farm.",
+      "There are more than a hundred cows on this farm.",
+      "You have to get up really early on a farm.",
+      "The kids fed the lambs at the farm.",
+      "We buy our milk from a farm near here."
+    ]
+  },
+  {
+    "id": "866",
+    "ukrainian": "фермер",
+    "english": "farmer",
+    "phrases": [
+      "Farmers have to get up really early.",
+      "The farmer let us ride on his tractor.",
+      "My great-grandpa was a farmer.",
+      "The farmer was looking for a lost sheep.",
+      "We buy eggs from a farmer near here.",
+      "The farmer's dog is very friendly."
+    ]
+  },
+  {
+    "id": "869",
+    "ukrainian": "рости; вирощувати",
+    "english": "grow",
+    "phrases": [
+      "You've grown so much!",
+      "My baby cousin is growing so fast!",
+      "My hair grows really fast.",
+      "We grow tomatoes on our balcony.",
+      "Money doesn't grow on trees!",
+      "I've grown out of these shoes already."
+    ]
+  },
+  {
+    "id": "555",
+    "ukrainian": "лазити",
+    "english": "climb",
+    "phrases": [
+      "We're not allowed to climb this tree.",
+      "Our cat can climb the curtains!",
+      "I climbed over the fence to get my ball.",
+      "They climbed to the top in six hours.",
+      "The baby is trying to climb out of bed.",
+      "It's harder to climb down than up."
+    ]
+  },
+  {
+    "id": "1121",
+    "ukrainian": "навіть",
+    "english": "even",
+    "phrases": [
+      "Even my grandpa plays this game.",
+      "I didn't even see him.",
+      "It's hot here even at night.",
+      "Even the teacher laughed.",
+      "She can even ride a horse!",
+      "He didn't even say goodbye."
+    ]
+  }
+]

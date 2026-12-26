@@ -1,0 +1,679 @@
+[
+  {
+    "id": "874",
+    "ukrainian": "повідомлення",
+    "english": "message",
+    "phrases": [
+      "I sent you a message this morning.",
+      "I got a strange message from someone.",
+      "Can I leave a message?",
+      "There was a secret message in the letter.",
+      "I read your message, but I forgot to answer.",
+      "Twenty new messages! What happened?"
+    ]
+  },
+  {
+    "id": "873",
+    "ukrainian": "текст",
+    "english": "text",
+    "phrases": [
+      "Read the text and answer the questions.",
+      "The text on this page is too small.",
+      "I got a text from my mom.",
+      "There's a mistake in the text.",
+      "Send me a text when you're outside.",
+      "I didn't understand the last part of the text."
+    ]
+  },
+  {
+    "id": "1096",
+    "ukrainian": "електронний лист",
+    "english": "email",
+    "phrases": [
+      "I'll send you an email.",
+      "Did you get my email?",
+      "Dad reads his emails at breakfast.",
+      "There was a funny photo in the email.",
+      "I forgot to answer her email.",
+      "Don't open emails from strangers."
+    ]
+  },
+  {
+    "id": "876",
+    "ukrainian": "адреса",
+    "english": "address",
+    "phrases": [
+      "What's your address?",
+      "I wrote the wrong address on the envelope.",
+      "I don't know the address of the hotel.",
+      "What's your email address?",
+      "I know the street, but not the exact address.",
+      "The dog has our address on his collar."
+    ]
+  },
+  {
+    "id": "877",
+    "ukrainian": "дата",
+    "english": "date",
+    "phrases": [
+      "What's the date today?",
+      "We need to choose a date for the party.",
+      "Check the date on the milk.",
+      "Write the date under your name.",
+      "I forgot the date of the test.",
+      "My sister's on a date!"
+    ]
+  },
+  {
+    "id": "826",
+    "ukrainian": "новини",
+    "english": "news",
+    "phrases": [
+      "Have you heard the news? Our team won!",
+      "I've got good news and bad news.",
+      "It was on the news last night.",
+      "That's great news!",
+      "No news is good news.",
+      "My dad reads the news on his phone."
+    ]
+  },
+  {
+    "id": "827",
+    "ukrainian": "газета",
+    "english": "newspaper",
+    "alternatives": [
+      "paper"
+    ],
+    "phrases": [
+      "My grandpa reads the newspaper every morning.",
+      "Our school was in the newspaper!",
+      "We covered the table with newspaper.",
+      "The dog brings us the newspaper.",
+      "I made a hat out of newspaper.",
+      "Do people still buy newspapers?"
+    ]
+  },
+  {
+    "id": "875",
+    "ukrainian": "радіо",
+    "english": "radio",
+    "phrases": [
+      "Turn up the radio! I love this song.",
+      "There's nothing good on the radio.",
+      "I heard it on the radio this morning.",
+      "The radio in our car doesn't work.",
+      "My grandpa always falls asleep with the radio on.",
+      "Can you turn the radio down?"
+    ]
+  },
+  {
+    "id": "1098",
+    "ukrainian": "відео",
+    "english": "video",
+    "phrases": [
+      "Watch this video! It's so funny.",
+      "We made a video for the school project.",
+      "This video is ten minutes long.",
+      "Can you send me the video?",
+      "My video has a hundred likes!",
+      "I learned this trick from a video."
+    ]
+  },
+  {
+    "id": "1097",
+    "ukrainian": "пароль",
+    "english": "password",
+    "phrases": [
+      "I've forgotten my password again.",
+      "Don't tell anyone your password.",
+      "What's the wifi password?",
+      "Your password is too short.",
+      "You need to change your password.",
+      "\"1234\" isn't a good password!"
+    ]
+  },
+  {
+    "id": "969",
+    "ukrainian": "файл; справа",
+    "english": "file",
+    "phrases": [
+      "I can't open this file.",
+      "I saved the file, but now I can't find it.",
+      "I've deleted the wrong file!",
+      "Can you send me the file?",
+      "The file is too big to send.",
+      "What's this file called?"
+    ]
+  },
+  {
+    "id": "871",
+    "ukrainian": "речення",
+    "english": "sentence",
+    "phrases": [
+      "Can you finish my sentence?",
+      "This sentence is too long.",
+      "Write three sentences about your family.",
+      "She made a mistake in the last sentence.",
+      "Can you translate this sentence into Ukrainian?",
+      "Start every sentence with a capital letter."
+    ]
+  },
+  {
+    "id": "958",
+    "ukrainian": "знак; вивіска; позначка",
+    "english": "sign",
+    "phrases": [
+      "Didn't you see the sign?",
+      "The sign says \"No dogs\".",
+      "Follow the signs to the airport.",
+      "There's no sign of the bus.",
+      "We made a sign for our lemonade stand.",
+      "This sign means that you can't park here."
+    ]
+  },
+  {
+    "id": "1162",
+    "ukrainian": "жарт",
+    "english": "joke",
+    "phrases": [
+      "Do you know any good jokes?",
+      "It was just a joke!",
+      "Nobody laughed at my joke.",
+      "He's always telling jokes.",
+      "I don't get the joke.",
+      "That joke is older than my grandpa!"
+    ]
+  },
+  {
+    "id": "771",
+    "ukrainian": "секрет",
+    "english": "secret",
+    "phrases": [
+      "Can you keep a secret?",
+      "It's a secret, so don't tell anyone!",
+      "My sister always tells people my secrets.",
+      "They met in secret.",
+      "It's not a secret. Everybody knows!",
+      "I'll tell you my secret if you tell me yours."
+    ]
+  },
+  {
+    "id": "1171",
+    "ukrainian": "правда",
+    "english": "truth",
+    "phrases": [
+      "I just want to know the truth.",
+      "The truth is, I forgot your birthday.",
+      "Nobody knows the truth about that old house.",
+      "I told him the truth, but he didn't believe me.",
+      "Is that the truth, or are you joking?",
+      "Sooner or later, she'll find out the truth."
+    ]
+  },
+  {
+    "id": "925",
+    "ukrainian": "додавати",
+    "english": "add",
+    "phrases": [
+      "Add a bit of salt.",
+      "Can you add me to the group?",
+      "If you add five and six, you get eleven.",
+      "Do you want to add anything?",
+      "First add the eggs, then the milk.",
+      "I added your number to my phone."
+    ]
+  },
+  {
+    "id": "839",
+    "ukrainian": "вчитися (в університеті, до іспиту); вивчати",
+    "english": "study",
+    "british": [
+      "revise"
+    ],
+    "phrases": [
+      "I have to study for a test.",
+      "He's studying to be a vet.",
+      "We're studying the Romans at school.",
+      "I can't study with the TV on.",
+      "Did you study for this?",
+      "She studied all night."
+    ]
+  },
+  {
+    "id": "927",
+    "ukrainian": "повторювати",
+    "english": "repeat",
+    "phrases": [
+      "Could you repeat that, please?",
+      "Repeat after me.",
+      "Don't make me repeat myself!",
+      "The parrot repeats everything we say.",
+      "They always repeat the same films at Christmas.",
+      "Please don't repeat this to anyone."
+    ]
+  },
+  {
+    "id": "1143",
+    "ukrainian": "шепотіти",
+    "english": "whisper",
+    "phrases": [
+      "Why are you whispering?",
+      "She whispered something in my ear.",
+      "Don't whisper! It's rude.",
+      "\"Be quiet,\" he whispered.",
+      "You don't have to whisper. Nobody's asleep.",
+      "They were whispering at the back of the class."
+    ]
+  },
+  {
+    "id": "691",
+    "ukrainian": "описувати",
+    "english": "describe",
+    "phrases": [
+      "Can you describe the man you saw?",
+      "I can't describe how happy I was!",
+      "Describe your room in five sentences.",
+      "It's hard to describe the taste.",
+      "She described it so well that I could see it.",
+      "How would you describe your best friend?"
+    ]
+  },
+  {
+    "id": "342",
+    "ukrainian": "пояснювати",
+    "english": "explain",
+    "phrases": [
+      "Can you explain the rules again?",
+      "I can explain everything!",
+      "It's hard to explain, so I'll show you.",
+      "Dad explained how the engine works.",
+      "The teacher explained it twice, but I still didn't get it.",
+      "She didn't explain why she left."
+    ]
+  },
+  {
+    "id": "776",
+    "ukrainian": "погоджуватися (з кимось)",
+    "english": "agree",
+    "phrases": [
+      "I agree with you.",
+      "I don't agree at all!",
+      "We can never agree on a film.",
+      "My parents finally agreed to get a dog.",
+      "Everyone agreed that it was a great trip.",
+      "Do you agree or disagree?"
+    ]
+  },
+  {
+    "id": "1055",
+    "ukrainian": "сперечатися",
+    "english": "argue",
+    "phrases": [
+      "Please stop arguing!",
+      "My brothers argue about everything.",
+      "I don't want to argue with you.",
+      "They argued about who should sit in front.",
+      "You can't argue with that!",
+      "We never argue for very long."
+    ]
+  },
+  {
+    "id": "1141",
+    "ukrainian": "вибачатися",
+    "english": "apologize",
+    "alternatives": [
+      "say sorry"
+    ],
+    "british": [
+      "apologise"
+    ],
+    "phrases": [
+      "I want to apologize for yesterday.",
+      "You should apologize to your sister.",
+      "He apologized for being late.",
+      "She never apologizes!",
+      "There's no need to apologize.",
+      "I apologized, but he's still angry."
+    ]
+  },
+  {
+    "id": "1142",
+    "ukrainian": "пробачати",
+    "english": "forgive",
+    "phrases": [
+      "Please forgive me!",
+      "I forgave him a long time ago.",
+      "She'll never forgive you for that!",
+      "He said sorry, so I forgave him.",
+      "It's hard to forgive someone who lies.",
+      "Dogs always forgive you."
+    ]
+  },
+  {
+    "id": "754",
+    "ukrainian": "обіцяти",
+    "english": "promise",
+    "phrases": [
+      "I won't tell anyone. I promise!",
+      "You promised to help me!",
+      "Promise me that you'll be careful.",
+      "Dad promised to take us to the zoo.",
+      "I can't promise, but I'll try.",
+      "She promised to call, but she forgot."
+    ]
+  },
+  {
+    "id": "775",
+    "ukrainian": "пропонувати; пропозиція",
+    "english": "offer",
+    "phrases": [
+      "He offered me his seat on the bus.",
+      "Can I offer you a drink?",
+      "She offered to help me with my bags.",
+      "Thanks for the offer, but I'm fine.",
+      "They offered him a place on the team.",
+      "There's a special offer on ice cream today!"
+    ]
+  },
+  {
+    "id": "923",
+    "ukrainian": "іспит",
+    "english": "exam",
+    "alternatives": [
+      "examination"
+    ],
+    "phrases": [
+      "I've got an exam tomorrow.",
+      "How was your exam?",
+      "I passed all my exams!",
+      "The exam wasn't as hard as I thought.",
+      "You can't talk during the exam.",
+      "I studied all weekend for this exam."
+    ]
+  },
+  {
+    "id": "962",
+    "ukrainian": "пропустити; сумувати за; не встигнути",
+    "english": "miss",
+    "phrases": [
+      "I miss you!",
+      "Run, or you'll miss the bus!",
+      "I miss my family when I'm away.",
+      "He missed the goal by a meter.",
+      "I missed the first ten minutes of the film.",
+      "I miss my old school sometimes."
+    ]
+  },
+  {
+    "id": "1026",
+    "ukrainian": "мабуть; ймовірно",
+    "english": "probably",
+    "phrases": [
+      "It'll probably rain.",
+      "You're probably right.",
+      "She's probably still asleep.",
+      "I'll probably be late.",
+      "It's probably nothing, but I'll check.",
+      "You probably don't remember me."
+    ]
+  },
+  {
+    "id": "1024",
+    "ukrainian": "насправді; фактично",
+    "english": "actually",
+    "phrases": [
+      "Actually, I'm eleven, not ten.",
+      "She's actually very good at English.",
+      "Did you actually see it?",
+      "I thought it was a dog, but it was actually a fox.",
+      "I thought it would be difficult, but it was actually easy.",
+      "He doesn't actually live here."
+    ]
+  },
+  {
+    "id": "577",
+    "ukrainian": "нарешті (після довгого очікування)",
+    "english": "finally",
+    "phrases": [
+      "Finally! Where have you been?",
+      "We finally found our hotel.",
+      "It finally stopped raining.",
+      "I've finally finished my project!",
+      "After two hours, the bus finally came.",
+      "She finally said yes."
+    ]
+  },
+  {
+    "id": "680",
+    "ukrainian": "раптово",
+    "english": "suddenly",
+    "alternatives": [
+      "all of a sudden"
+    ],
+    "phrases": [
+      "Suddenly, all the lights went out.",
+      "The bus stopped suddenly, and I fell over.",
+      "She suddenly started laughing.",
+      "I suddenly felt really tired.",
+      "Suddenly, I heard someone behind me.",
+      "The dog suddenly jumped up and barked."
+    ]
+  },
+  {
+    "id": "1032",
+    "ukrainian": "поки; тоді як; у той час як",
+    "english": "while",
+    "phrases": [
+      "I listened to music while I was waiting.",
+      "Someone called while you were out.",
+      "I fell asleep while I was reading.",
+      "It's quiet here for a while, and then the kids come home!",
+      "My sister loves cats, while I prefer dogs.",
+      "Can you hold this while I open the door?"
+    ]
+  },
+  {
+    "id": "508",
+    "ukrainian": "важливий",
+    "english": "important",
+    "phrases": [
+      "Listen! This is important.",
+      "It's important to drink water when it's hot.",
+      "I have an important test tomorrow.",
+      "My friends are really important to me.",
+      "The most important thing is that you're safe.",
+      "I've got something important to tell you."
+    ]
+  },
+  {
+    "id": "787",
+    "ukrainian": "можливий",
+    "english": "possible",
+    "phrases": [
+      "Is it possible to change my ticket?",
+      "Come as quickly as possible!",
+      "Anything is possible!",
+      "It's possible that I left it at school.",
+      "If possible, I'd like a window seat.",
+      "It isn't possible to do all this in one day."
+    ]
+  },
+  {
+    "id": "1122",
+    "ukrainian": "коли-небудь",
+    "english": "ever",
+    "phrases": [
+      "Have you ever seen a whale?",
+      "This is the longest day ever!",
+      "Nobody ever tells me anything.",
+      "Have you ever broken a bone?",
+      "That was the funniest thing I've ever seen.",
+      "Do you ever feel shy?"
+    ]
+  },
+  {
+    "id": "1118",
+    "ukrainian": "під час",
+    "english": "during",
+    "phrases": [
+      "My phone rang during the lesson.",
+      "I fell asleep during the concert.",
+      "Bats sleep during the day.",
+      "Don't use your phone during dinner.",
+      "We went to the beach every day during the summer.",
+      "It started to rain during the game."
+    ]
+  },
+  {
+    "id": "878",
+    "ukrainian": "людина; особа",
+    "english": "person",
+    "phrases": [
+      "You're a very kind person.",
+      "I'm not a morning person.",
+      "He's the funniest person I know.",
+      "How much is it per person?",
+      "There's room for one more person.",
+      "She's a different person on the football field."
+    ]
+  },
+  {
+    "id": "899",
+    "ukrainian": "дорослий; доросла людина",
+    "english": "adult",
+    "alternatives": [
+      "grown-up"
+    ],
+    "phrases": [
+      "Two adults and one child, please.",
+      "The adults talked, and we played outside.",
+      "Ask an adult to help you with the oven.",
+      "Children must be with an adult.",
+      "Even adults love this game.",
+      "I'll do what I want when I'm an adult!"
+    ]
+  },
+  {
+    "id": "898",
+    "ukrainian": "підліток",
+    "english": "teenager",
+    "alternatives": [
+      "teen"
+    ],
+    "phrases": [
+      "My sister is a typical teenager. She's always in her room!",
+      "A group of teenagers was sitting on the wall.",
+      "I'll be a teenager in three years.",
+      "This book is for teenagers.",
+      "My mom had blue hair when she was a teenager.",
+      "Teenagers need a lot of sleep."
+    ]
+  },
+  {
+    "id": "566",
+    "ukrainian": "сусід",
+    "english": "neighbor",
+    "british": [
+      "neighbour"
+    ],
+    "phrases": [
+      "Our neighbor has three noisy dogs.",
+      "My best friend is also my neighbor.",
+      "Our neighbor feeds the cat when we're away.",
+      "We have new neighbors from Italy.",
+      "The neighbors can hear everything we say!",
+      "I broke our neighbor's window with my ball."
+    ]
+  },
+  {
+    "id": "1023",
+    "ukrainian": "інформація",
+    "english": "information",
+    "phrases": [
+      "Where can I get more information?",
+      "I found some information about it online.",
+      "That's too much information!",
+      "For more information, visit our website.",
+      "Don't give your personal information to strangers.",
+      "That's a useful piece of information."
+    ]
+  },
+  {
+    "id": "1022",
+    "ukrainian": "приклад",
+    "english": "example",
+    "phrases": [
+      "Can you give me an example?",
+      "I love winter sports, for example, skiing.",
+      "That's a bad example.",
+      "Look at the example first.",
+      "For example, you could take the bus.",
+      "Follow your sister's example!"
+    ]
+  },
+  {
+    "id": "711",
+    "ukrainian": "словник",
+    "english": "dictionary",
+    "phrases": [
+      "Look it up in the dictionary.",
+      "This word isn't in my dictionary.",
+      "Can I use a dictionary in the test?",
+      "This dictionary is so heavy!",
+      "I use an online dictionary.",
+      "My grandpa reads the dictionary for fun!"
+    ]
+  },
+  {
+    "id": "483",
+    "ukrainian": "планшет",
+    "english": "tablet",
+    "phrases": [
+      "My little brother broke my tablet.",
+      "Can I watch cartoons on your tablet?",
+      "She draws on her tablet.",
+      "The tablet is charging. You can have it later.",
+      "I like reading on my tablet in bed.",
+      "No tablet before homework!"
+    ]
+  },
+  {
+    "id": "403",
+    "ukrainian": "клавіатура",
+    "english": "keyboard",
+    "phrases": [
+      "I spilled juice on my keyboard, and now it's sticky.",
+      "The cat walked across my keyboard and sent the email!",
+      "My keyboard stopped working this morning.",
+      "He can type without looking at the keyboard.",
+      "I need a new keyboard for my computer.",
+      "Some of the letters on my keyboard don't work."
+    ]
+  },
+  {
+    "id": "484",
+    "ukrainian": "екран",
+    "english": "screen",
+    "phrases": [
+      "My screen is cracked, but it still works.",
+      "Don't sit so close to the screen.",
+      "The screen suddenly went black.",
+      "You've been looking at that screen all day!",
+      "Can you clean your screen? I can't see anything.",
+      "The screen is really big in this cinema."
+    ]
+  },
+  {
+    "id": "575",
+    "ukrainian": "ще (станом на зараз, у запереченнях і запитаннях)",
+    "english": "yet",
+    "phrases": [
+      "Is it ready yet?",
+      "I haven't finished yet.",
+      "Don't go yet!",
+      "Has the mail come yet?",
+      "I don't know him very well yet.",
+      "The film hasn't started yet."
+    ]
+  }
+]

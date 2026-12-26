@@ -1,0 +1,666 @@
+[
+  {
+    "id": "18",
+    "ukrainian": "дерево (рослина)",
+    "english": "tree",
+    "phrases": [
+      "Our cat climbed the tree and couldn't get down.",
+      "There's a bird's nest in the tree near our house.",
+      "We sat under the big tree because it was very hot.",
+      "My dad and I planted this tree when I was five.",
+      "The tree behind our school is more than a hundred years old.",
+      "The ball got stuck in a tree, so we shook it."
+    ]
+  },
+  {
+    "id": "98",
+    "ukrainian": "квітка",
+    "english": "flower",
+    "phrases": [
+      "This flower smells very nice.",
+      "She put a yellow flower in her hair.",
+      "A bee is sitting on the flower.",
+      "We gave our teacher a flower on the last day of school.",
+      "Don't pick that flower! It's my grandma's favorite.",
+      "There was only one flower left on the plant."
+    ]
+  },
+  {
+    "id": "527",
+    "ukrainian": "трава",
+    "english": "grass",
+    "phrases": [
+      "Keep off the grass!",
+      "We lay on the grass and looked at the clouds.",
+      "The grass is really long. We need to cut it.",
+      "I've got grass all over my pants.",
+      "The grass was still wet, so we couldn't sit down.",
+      "I love the smell of fresh grass."
+    ]
+  },
+  {
+    "id": "526",
+    "ukrainian": "листок",
+    "english": "leaf",
+    "phrases": [
+      "There's a leaf in your hair!",
+      "I found a leaf that looks like a heart.",
+      "The path was covered with yellow leaves.",
+      "We jumped into a big pile of leaves.",
+      "The caterpillar ate the whole leaf.",
+      "There's only one leaf left on the tree."
+    ]
+  },
+  {
+    "id": "432",
+    "ukrainian": "рослина",
+    "english": "plant",
+    "phrases": [
+      "My plant died because I forgot to water it.",
+      "This plant needs more light.",
+      "Can you water my plants while I'm away?",
+      "That plant eats flies!",
+      "Don't touch that plant. It's poisonous.",
+      "There are plants all over her flat."
+    ]
+  },
+  {
+    "id": "528",
+    "ukrainian": "насіння",
+    "english": "seed",
+    "phrases": [
+      "Do apple seeds grow if you plant them?",
+      "I planted some seeds, but nothing came up.",
+      "This tiny seed will be a huge sunflower.",
+      "I don't like grapes with seeds.",
+      "We give the birds seeds in winter.",
+      "Water the seeds every day and wait."
+    ]
+  },
+  {
+    "id": "243",
+    "ukrainian": "ліс",
+    "english": "forest",
+    "alternatives": [
+      "wood",
+      "woods"
+    ],
+    "phrases": [
+      "Don't go into the forest alone. You might get lost.",
+      "It was so dark in the forest that we needed a flashlight.",
+      "There are wolves and bears in this forest.",
+      "We picked mushrooms in the forest all morning.",
+      "The path through the forest is shorter.",
+      "They live in a little house on the edge of the forest."
+    ]
+  },
+  {
+    "id": "234",
+    "ukrainian": "річка",
+    "english": "river",
+    "phrases": [
+      "Is it safe to swim in this river?",
+      "My shoe fell into the river and floated away.",
+      "The river freezes in winter, and people walk across it.",
+      "We sat by the river and ate our sandwiches.",
+      "What's the longest river in the world?",
+      "The bridge goes across the river near the town."
+    ]
+  },
+  {
+    "id": "235",
+    "ukrainian": "озеро",
+    "english": "lake",
+    "phrases": [
+      "We jumped into the lake to cool down.",
+      "The lake was so clear that we could see the bottom.",
+      "My grandpa goes fishing on the lake every weekend.",
+      "You can walk around the whole lake in two hours.",
+      "Our dog loves to swim in the lake.",
+      "There's a small island in the middle of the lake."
+    ]
+  },
+  {
+    "id": "199",
+    "ukrainian": "море",
+    "english": "sea",
+    "phrases": [
+      "The sea was too cold for swimming.",
+      "The sea is really calm today, so let's take the boat out.",
+      "We could hear the sea from our hotel room.",
+      "I'd love to live near the sea.",
+      "There's a lot of plastic in the sea, and it hurts the animals.",
+      "I ran straight into the sea with my T-shirt on!"
+    ]
+  },
+  {
+    "id": "200",
+    "ukrainian": "гора",
+    "english": "mountain",
+    "phrases": [
+      "It took us five hours to climb the mountain.",
+      "There's snow on top of that mountain, even in summer.",
+      "Everest is the highest mountain in the world.",
+      "We could see the whole town from the top of the mountain.",
+      "They got lost on the mountain in the fog.",
+      "We're going to the mountains to ski."
+    ]
+  },
+  {
+    "id": "433",
+    "ukrainian": "пагорб",
+    "english": "hill",
+    "phrases": [
+      "We raced down the hill on our bikes.",
+      "The castle is on top of a hill.",
+      "It was hard to cycle up the hill.",
+      "The ball rolled all the way down the hill.",
+      "You can see the sea from that hill.",
+      "There's a great hill for sledding near our house."
+    ]
+  },
+  {
+    "id": "236",
+    "ukrainian": "острів",
+    "english": "island",
+    "phrases": [
+      "You can only get to the island by boat.",
+      "Only about a hundred people live on the island.",
+      "In the story, a boy is left alone on an island.",
+      "What would you take to a desert island?",
+      "We walked around the whole island in one day.",
+      "I'd like to have my own island one day!"
+    ]
+  },
+  {
+    "id": "703",
+    "ukrainian": "пляж",
+    "english": "beach",
+    "phrases": [
+      "Let's go to the beach!",
+      "We had the whole beach to ourselves.",
+      "I found a message in a bottle on the beach!",
+      "The beach is only five minutes away.",
+      "Dogs aren't allowed on this beach.",
+      "We played on the beach until dark."
+    ]
+  },
+  {
+    "id": "244",
+    "ukrainian": "пісок",
+    "english": "sand",
+    "phrases": [
+      "The sand was so hot that I couldn't walk on it.",
+      "I still have sand in my shoes from the beach.",
+      "We buried Dad in the sand up to his neck!",
+      "The kids were digging a hole in the sand.",
+      "He wrote her name in the sand with a stick.",
+      "There was sand in our sandwiches, but we ate them."
+    ]
+  },
+  {
+    "id": "267",
+    "ukrainian": "камінь",
+    "english": "stone",
+    "alternatives": [
+      "rock"
+    ],
+    "phrases": [
+      "There's a stone in my shoe.",
+      "The stone was smooth and cold in my hand.",
+      "We threw stones into the lake to see the splash.",
+      "The old church is made of stone.",
+      "I painted a face on a smooth stone.",
+      "The stone was so heavy that two people had to lift it."
+    ]
+  },
+  {
+    "id": "434",
+    "ukrainian": "поле",
+    "english": "field",
+    "phrases": [
+      "There were hundreds of sheep in the field.",
+      "We ran across the field to get home faster.",
+      "The farmer shouted at us to get out of his field.",
+      "The school has a big playing field.",
+      "The field is full of yellow flowers.",
+      "Farmers work in the fields every day."
+    ]
+  },
+  {
+    "id": "238",
+    "ukrainian": "вогонь",
+    "english": "fire",
+    "phrases": [
+      "We sat around the fire and told scary stories.",
+      "Don't leave a fire burning when you go to bed.",
+      "Come and sit by the fire. You look cold!",
+      "My father made a fire, and we cooked sausages on it.",
+      "There was a fire in an old building last night.",
+      "Firefighters put out the fire in ten minutes."
+    ]
+  },
+  {
+    "id": "239",
+    "ukrainian": "повітря",
+    "english": "air",
+    "phrases": [
+      "I need some fresh air. Let's go for a walk.",
+      "The air smells so good after the rain.",
+      "There's no air on the moon.",
+      "He threw his hat up in the air.",
+      "There's no air in this tire.",
+      "Open the window and let some air in."
+    ]
+  },
+  {
+    "id": "917",
+    "ukrainian": "лід",
+    "english": "ice",
+    "phrases": [
+      "Can I have some ice in my drink?",
+      "I slipped on the ice.",
+      "Be careful! There's ice on the road.",
+      "The ice is too thin to walk on.",
+      "My hands are like ice!",
+      "There was ice on the inside of the window!"
+    ]
+  },
+  {
+    "id": "237",
+    "ukrainian": "земля (планета)",
+    "english": "earth",
+    "phrases": [
+      "The Earth is about 150 million kilometers from the sun.",
+      "People once believed that the Earth was flat.",
+      "What's the coldest place on Earth?",
+      "The Earth moves around the Sun every year.",
+      "From space, the Earth looks blue and white.",
+      "No other animal on Earth is as big as a blue whale."
+    ]
+  },
+  {
+    "id": "94",
+    "ukrainian": "місяць (супутник Землі, небесне тіло)",
+    "english": "moon",
+    "phrases": [
+      "There's a full moon tonight. Come and look!",
+      "The first people walked on the moon in 1969.",
+      "The moon goes around the Earth.",
+      "You can sometimes see the moon during the day.",
+      "The moon is very bright tonight.",
+      "We walked home by the light of the moon."
+    ]
+  },
+  {
+    "id": "95",
+    "ukrainian": "зірка",
+    "english": "star",
+    "phrases": [
+      "I saw a shooting star last night and made a wish.",
+      "That star is very bright tonight.",
+      "The sun is a star.",
+      "My teacher put a gold star next to my name.",
+      "She drew a yellow star at the top of the page.",
+      "He wants to be a football star, so he trains every day."
+    ]
+  },
+  {
+    "id": "261",
+    "ukrainian": "веселка",
+    "english": "rainbow",
+    "phrases": [
+      "Look, there's a rainbow over the school!",
+      "Can you name all the colors of the rainbow?",
+      "A colorful rainbow appeared after the summer storm.",
+      "By the time I got my camera, the rainbow was gone.",
+      "They say there's gold at the end of the rainbow.",
+      "I've never seen a double rainbow before."
+    ]
+  },
+  {
+    "id": "233",
+    "ukrainian": "намет",
+    "english": "tent",
+    "phrases": [
+      "We slept in a tent, and I could hear animals outside.",
+      "The tent was so small that we couldn't sit up.",
+      "It took us two hours to put up the tent.",
+      "My little brother has a toy tent in his bedroom.",
+      "Close the tent, or the mosquitoes will get in!",
+      "It rained all night, but our tent stayed dry."
+    ]
+  },
+  {
+    "id": "295",
+    "ukrainian": "свято",
+    "english": "holiday",
+    "phrases": [
+      "Easter is my favorite holiday because of the chocolate eggs.",
+      "Tomorrow is a holiday, so the shops are closed.",
+      "New Year is a big holiday in our family.",
+      "We always decorate the house for the holidays.",
+      "Happy holidays, everyone!",
+      "What do you usually eat on this holiday?"
+    ]
+  },
+  {
+    "id": "1164",
+    "ukrainian": "поїздка; подорож",
+    "english": "trip",
+    "alternatives": [
+      "journey"
+    ],
+    "phrases": [
+      "Have a good trip!",
+      "How was your trip?",
+      "We're planning a trip to the mountains.",
+      "I took a hundred photos on our trip.",
+      "The class trip is next Friday.",
+      "It was a long trip, but it was worth it."
+    ]
+  },
+  {
+    "id": "320",
+    "ukrainian": "будувати",
+    "english": "build",
+    "phrases": [
+      "They're building a new bridge over the river.",
+      "We built a treehouse with my grandpa.",
+      "It took a hundred years to build this castle.",
+      "Birds are building a nest on our balcony.",
+      "Let's build a fort out of pillows!",
+      "My brother builds robots in his room."
+    ]
+  },
+  {
+    "id": "621",
+    "ukrainian": "ламати",
+    "english": "break",
+    "phrases": [
+      "I broke my arm last summer.",
+      "Who broke this?",
+      "Be careful! You'll break it!",
+      "The chair broke when he sat on it.",
+      "My phone is broken again.",
+      "We broke the window with a snowball."
+    ]
+  },
+  {
+    "id": "558",
+    "ukrainian": "нести",
+    "english": "carry",
+    "phrases": [
+      "Can you carry this for me?",
+      "He carried the shopping up five floors.",
+      "I can't carry all these books.",
+      "Dad was carrying my sister because she was asleep.",
+      "That ant is carrying a leaf!",
+      "I'll carry the bags, and you open the door."
+    ]
+  },
+  {
+    "id": "1042",
+    "ukrainian": "впустити (випадково)",
+    "english": "drop",
+    "phrases": [
+      "Don't drop it! It's made of glass.",
+      "I dropped my phone in the toilet!",
+      "She dropped her ice cream on the ground.",
+      "Oops! I think you dropped something.",
+      "He drops everything!",
+      "I was so surprised that I dropped my spoon."
+    ]
+  },
+  {
+    "id": "988",
+    "ukrainian": "високо; високий (не про людину)",
+    "english": "high",
+    "phrases": [
+      "How high is that mountain?",
+      "The shelf is too high for me.",
+      "I'm scared of high places.",
+      "The plane was high above the clouds.",
+      "The waves were really high yesterday.",
+      "She threw the ball high into the air."
+    ]
+  },
+  {
+    "id": "987",
+    "ukrainian": "низький; низько",
+    "english": "low",
+    "phrases": [
+      "My battery's low.",
+      "The table is too low for me.",
+      "The sun is low in the sky now.",
+      "I got a low mark for my drawing.",
+      "The plane flew really low over the beach.",
+      "He can sing very low notes."
+    ]
+  },
+  {
+    "id": "919",
+    "ukrainian": "глибокий",
+    "english": "deep",
+    "phrases": [
+      "The water is too deep to stand in.",
+      "The snow was so deep that we couldn't open the door.",
+      "Take a deep breath.",
+      "We dug a deep hole in the sand.",
+      "He has a very deep voice.",
+      "Don't go in. It's too deep!"
+    ]
+  },
+  {
+    "id": "1039",
+    "ukrainian": "величезний",
+    "english": "huge",
+    "alternatives": [
+      "enormous",
+      "giant"
+    ],
+    "phrases": [
+      "There's a huge tree in front of our school.",
+      "They live in a huge house by the lake.",
+      "The waves were huge, so we didn't swim.",
+      "My brother ate a huge plate of pasta.",
+      "It was a huge surprise for everyone.",
+      "That dog is huge! Is it friendly?"
+    ]
+  },
+  {
+    "id": "471",
+    "ukrainian": "темний",
+    "english": "dark",
+    "phrases": [
+      "Turn the light on. It's too dark to read.",
+      "I used to be scared of the dark.",
+      "It was so dark that I fell over the dog.",
+      "She has dark hair and green eyes.",
+      "It gets dark at four in winter.",
+      "There was no moon, and the night was very dark."
+    ]
+  },
+  {
+    "id": "470",
+    "ukrainian": "яскравий",
+    "english": "bright",
+    "phrases": [
+      "The light is too bright. It hurts my eyes.",
+      "He was wearing bright orange socks.",
+      "That star is really bright!",
+      "It was a bright, cold morning.",
+      "I like bright colors.",
+      "The screen is too bright. Turn it down."
+    ]
+  },
+  {
+    "id": "1109",
+    "ukrainian": "вище; над (на вищому рівні)",
+    "english": "above",
+    "phrases": [
+      "There's a clock above the door.",
+      "We flew above the clouds.",
+      "My neighbors above me are so noisy.",
+      "The picture above my bed is crooked.",
+      "It's two degrees above zero.",
+      "Hold it above your head."
+    ]
+  },
+  {
+    "id": "953",
+    "ukrainian": "крізь; через (усередині чогось)",
+    "english": "through",
+    "phrases": [
+      "We walked home through the park.",
+      "The train went through a long tunnel.",
+      "I can see you through the window!",
+      "The cat got in through the bathroom window.",
+      "I'm halfway through the book.",
+      "The ball went right through the window!"
+    ]
+  },
+  {
+    "id": "1112",
+    "ukrainian": "геть; подалі (звідси)",
+    "english": "away",
+    "phrases": [
+      "Go away! I'm busy.",
+      "The bird flew away.",
+      "The beach is ten minutes away.",
+      "Don't throw it away!",
+      "He ran away when he saw the dog.",
+      "Put your toys away, please."
+    ]
+  },
+  {
+    "id": "437",
+    "ukrainian": "океан",
+    "english": "ocean",
+    "phrases": [
+      "The Pacific is the biggest ocean in the world.",
+      "We saw dolphins jumping in the ocean.",
+      "There are strange fish deep in the ocean.",
+      "They sailed across the ocean in a small boat.",
+      "Too much plastic ends up in the ocean.",
+      "I've never swum in the ocean."
+    ]
+  },
+  {
+    "id": "813",
+    "ukrainian": "північ (сторона світу)",
+    "english": "north",
+    "phrases": [
+      "Which way is north?",
+      "It's much colder in the north.",
+      "My cousins live in the north of England.",
+      "The road goes north to the mountains.",
+      "There's a cold wind from the north.",
+      "They sailed north for ten days."
+    ]
+  },
+  {
+    "id": "814",
+    "ukrainian": "південь",
+    "english": "south",
+    "phrases": [
+      "These birds fly south every autumn.",
+      "It's warmer in the south.",
+      "We're driving south tomorrow.",
+      "My room faces south, so it's always sunny.",
+      "We spent a week in the south of France.",
+      "Penguins live in the south, not in the north."
+    ]
+  },
+  {
+    "id": "815",
+    "ukrainian": "захід",
+    "english": "west",
+    "phrases": [
+      "The sun sets in the west.",
+      "Go west for about two kilometers.",
+      "There's a big forest in the west of the country.",
+      "They traveled west to look for gold.",
+      "The west side of the city is quieter.",
+      "The rain is coming from the west."
+    ]
+  },
+  {
+    "id": "1271",
+    "ukrainian": "полюс; стовп, жердина",
+    "english": "pole",
+    "phrases": [
+      "Penguins live near the South Pole.",
+      "Santa lives at the North Pole.",
+      "He hit his head on a pole.",
+      "It's always cold at the pole.",
+      "The flag is at the top of the pole.",
+      "We need a long pole for the tent."
+    ]
+  },
+  {
+    "id": "816",
+    "ukrainian": "схід",
+    "english": "east",
+    "phrases": [
+      "The sun rises in the east.",
+      "We drove east and watched the sun come up.",
+      "My grandparents live in the east.",
+      "The hotel is just east of the river.",
+      "The river runs from west to east.",
+      "The market is in the east of the city."
+    ]
+  },
+  {
+    "id": "1120",
+    "ukrainian": "так (настільки); тому (отже)",
+    "english": "so",
+    "phrases": [
+      "I'm so happy to see you!",
+      "It was late, so we went home.",
+      "Why are you so quiet today?",
+      "You're so funny!",
+      "The store was closed, so we came back later.",
+      "There were so many bugs!"
+    ]
+  },
+  {
+    "id": "418",
+    "ukrainian": "рухати; пересувати",
+    "english": "move",
+    "phrases": [
+      "Can you move over a bit?",
+      "We're moving to a new house next month.",
+      "Don't move! There's a bee on your head.",
+      "I can't move my arm. It really hurts.",
+      "My best friend moved away last year.",
+      "Help me move this table, please."
+    ]
+  },
+  {
+    "id": "865",
+    "ukrainian": "човен",
+    "english": "boat",
+    "phrases": [
+      "The boat was going up and down, and I felt sick.",
+      "There's water in the boat!",
+      "My uncle taught me how to drive a boat.",
+      "The boat leaves at nine, so don't be late.",
+      "The boat turned over, but everyone was fine.",
+      "My grandpa has a small fishing boat."
+    ]
+  },
+  {
+    "id": "560",
+    "ukrainian": "туман",
+    "english": "fog",
+    "phrases": [
+      "The fog was so thick that we couldn't see the road.",
+      "Our flight was late because of the fog.",
+      "Drive slowly in the fog.",
+      "The top of the tower disappeared in the fog.",
+      "I could hear him, but I couldn't see him in the fog.",
+      "The fog will be gone by lunchtime."
+    ]
+  }
+]

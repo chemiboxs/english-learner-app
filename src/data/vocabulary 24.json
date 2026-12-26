@@ -1,0 +1,673 @@
+[
+  {
+    "id": "1175",
+    "ukrainian": "рівень",
+    "english": "level",
+    "phrases": [
+      "I'm stuck on this level.",
+      "The next level is really hard!",
+      "What level are you on?",
+      "I finished the last level in ten minutes.",
+      "There's a secret door on level five.",
+      "Each level has a new monster."
+    ]
+  },
+  {
+    "id": "1176",
+    "ukrainian": "рахунок (у грі)",
+    "english": "score",
+    "phrases": [
+      "What's the score?",
+      "The score is two to one.",
+      "My best score is nine hundred.",
+      "She has the highest score in our class.",
+      "Nobody can beat my score!",
+      "Look at the score, we're winning!"
+    ]
+  },
+  {
+    "id": "1177",
+    "ukrainian": "очко, бал (у грі)",
+    "english": "point",
+    "phrases": [
+      "You get one point for every coin.",
+      "We lost by one point.",
+      "I only need one more point!",
+      "That's a point for our team.",
+      "She scored the last point.",
+      "Every right answer gives you a point."
+    ]
+  },
+  {
+    "id": "1178",
+    "ukrainian": "життя",
+    "english": "life",
+    "phrases": [
+      "I have only one life left!",
+      "Life is good when it's summer.",
+      "My grandpa had an interesting life.",
+      "A cat has nine lives, but I have one life.",
+      "That helmet saved his life.",
+      "I've never been so scared in my life!"
+    ]
+  },
+  {
+    "id": "1179",
+    "ukrainian": "ворог",
+    "english": "enemy",
+    "phrases": [
+      "Watch out, there's an enemy behind you!",
+      "The enemy is hiding in the forest.",
+      "Cats and dogs aren't always enemies.",
+      "You need a sword to fight this enemy.",
+      "He was my enemy, but now we're friends.",
+      "Every enemy has a weak spot."
+    ]
+  },
+  {
+    "id": "1180",
+    "ukrainian": "персонаж; характер",
+    "english": "character",
+    "phrases": [
+      "Who's your favorite character?",
+      "You can choose your character here.",
+      "My character can fly!",
+      "The main character is a brave girl.",
+      "I gave my character green hair.",
+      "Our dog has a funny character."
+    ]
+  },
+  {
+    "id": "1170",
+    "ukrainian": "гравець",
+    "english": "player",
+    "phrases": [
+      "Each player gets five cards.",
+      "She's the best player on our team.",
+      "This is a game for two to six players.",
+      "One of the players hurt his knee.",
+      "Who's your favorite basketball player?",
+      "We need one more player."
+    ]
+  },
+  {
+    "id": "1181",
+    "ukrainian": "лідер",
+    "english": "leader",
+    "phrases": [
+      "Who's the leader of your team?",
+      "A good leader listens to everyone.",
+      "Follow the leader!",
+      "She was born to be a leader.",
+      "The leader of the pirates has one eye.",
+      "We need a leader with a plan."
+    ]
+  },
+  {
+    "id": "1182",
+    "ukrainian": "принц",
+    "english": "prince",
+    "phrases": [
+      "The prince fell off his horse.",
+      "The frog turned into a prince.",
+      "Every prince needs a castle.",
+      "The prince lost his way in the forest.",
+      "She didn't want to marry the prince.",
+      "In this game, you play as a prince."
+    ]
+  },
+  {
+    "id": "1183",
+    "ukrainian": "лиходій",
+    "english": "villain",
+    "alternatives": [
+      "bad guy"
+    ],
+    "phrases": [
+      "The villain has a black hat.",
+      "Every story needs a villain.",
+      "I always want to play the villain.",
+      "The villain laughed and ran away.",
+      "Who's the villain in this movie?",
+      "In the end, the villain said sorry."
+    ]
+  },
+  {
+    "id": "1184",
+    "ukrainian": "легенда",
+    "english": "legend",
+    "phrases": [
+      "There's a legend about this lake.",
+      "Have you heard the legend of King Arthur?",
+      "It's just an old legend.",
+      "My grandma told me a scary legend.",
+      "That football player is a legend!",
+      "The legend says a dragon sleeps here."
+    ]
+  },
+  {
+    "id": "1185",
+    "ukrainian": "королівство",
+    "english": "kingdom",
+    "phrases": [
+      "The king loved his kingdom.",
+      "Who will save the kingdom?",
+      "It was a small kingdom by the sea.",
+      "A dragon attacked the kingdom.",
+      "The whole kingdom came to the wedding.",
+      "Welcome to my kingdom!"
+    ]
+  },
+  {
+    "id": "1186",
+    "ukrainian": "зона",
+    "english": "zone",
+    "alternatives": [
+      "area"
+    ],
+    "phrases": [
+      "This is a dangerous zone.",
+      "Get out of the red zone!",
+      "Stay in the safe zone.",
+      "You can't park in this zone.",
+      "There's a play zone for little kids.",
+      "The next zone is full of ice."
+    ]
+  },
+  {
+    "id": "1187",
+    "ukrainian": "підземелля",
+    "english": "dungeon",
+    "phrases": [
+      "It's dark in the dungeon.",
+      "A monster lives in the dungeon.",
+      "They locked him in the dungeon.",
+      "We found gold in the dungeon.",
+      "How do I get out of this dungeon?",
+      "The castle has a real dungeon!"
+    ]
+  },
+  {
+    "id": "1188",
+    "ukrainian": "квест, пригодницьке завдання",
+    "english": "quest",
+    "phrases": [
+      "This quest is too hard for me.",
+      "Our quest is to find the golden key.",
+      "Let's do this quest together.",
+      "I got a new quest from the old man.",
+      "The knights went on a quest.",
+      "You get a sword after this quest."
+    ]
+  },
+  {
+    "id": "1189",
+    "ukrainian": "місія",
+    "english": "mission",
+    "phrases": [
+      "Your mission is to save the cat.",
+      "The mission starts at midnight.",
+      "Mission complete!",
+      "It was a secret mission.",
+      "We failed the mission again.",
+      "They're on a mission to Mars."
+    ]
+  },
+  {
+    "id": "1190",
+    "ukrainian": "завдання (справа, яку треба зробити)",
+    "english": "task",
+    "phrases": [
+      "Your first task is easy.",
+      "I have one more task to do.",
+      "Give me a task, I want to help!",
+      "Each team got a different task.",
+      "It's not a simple task.",
+      "My task was to feed the fish."
+    ]
+  },
+  {
+    "id": "1191",
+    "ukrainian": "мета; гол",
+    "english": "goal",
+    "phrases": [
+      "My goal is to read twenty books.",
+      "He scored a goal!",
+      "What's the goal of this game?",
+      "That was the best goal of the day.",
+      "Her goal is to become a pilot.",
+      "We need one more goal to win."
+    ]
+  },
+  {
+    "id": "1192",
+    "ukrainian": "предмет, річ (у грі, у списку)",
+    "english": "item",
+    "phrases": [
+      "You can carry only ten items.",
+      "This item gives you extra speed.",
+      "Pick up every item you see.",
+      "What's the first item on your list?",
+      "I sold a rare item for a hundred coins.",
+      "That item is useless, throw it away."
+    ]
+  },
+  {
+    "id": "1193",
+    "ukrainian": "зброя",
+    "english": "weapon",
+    "phrases": [
+      "Choose your weapon!",
+      "My only weapon was a pillow.",
+      "This weapon is too heavy for me.",
+      "He dropped his weapon and ran.",
+      "You need a better weapon to win.",
+      "The guard had no weapon."
+    ]
+  },
+  {
+    "id": "1194",
+    "ukrainian": "меч",
+    "english": "sword",
+    "phrases": [
+      "The knight lost his sword.",
+      "I made a sword out of cardboard.",
+      "This sword is really heavy!",
+      "Put down that sword!",
+      "He pulled the sword out of the stone.",
+      "A magic sword can break any wall."
+    ]
+  },
+  {
+    "id": "1195",
+    "ukrainian": "щит",
+    "english": "shield",
+    "phrases": [
+      "Hide behind your shield!",
+      "The arrow hit his shield.",
+      "My shield is broken.",
+      "You can't swim with a shield!",
+      "There's a lion on his shield.",
+      "A strong shield will protect you."
+    ]
+  },
+  {
+    "id": "1196",
+    "ukrainian": "броня, обладунки",
+    "english": "armor",
+    "british": [
+      "armour"
+    ],
+    "phrases": [
+      "The knight put on his armor.",
+      "This armor is made of gold.",
+      "It's hard to run in armor.",
+      "My armor is almost broken.",
+      "Turtles have their own armor.",
+      "You need better armor for this level."
+    ]
+  },
+  {
+    "id": "1197",
+    "ukrainian": "сила, влада",
+    "english": "power",
+    "phrases": [
+      "What's your special power?",
+      "Her power is reading minds.",
+      "The king had too much power.",
+      "Use your power to open the door.",
+      "I wish I had the power to fly.",
+      "The power of the wind moves the boat."
+    ]
+  },
+  {
+    "id": "1172",
+    "ukrainian": "енергія",
+    "english": "energy",
+    "phrases": [
+      "I don't have the energy to walk home.",
+      "My little brother has too much energy!",
+      "Bananas give you energy before a match.",
+      "We use energy from the sun to heat our water.",
+      "Save your energy for the last race.",
+      "These lights use very little energy."
+    ]
+  },
+  {
+    "id": "1198",
+    "ukrainian": "здібність",
+    "english": "ability",
+    "phrases": [
+      "He has the ability to run very fast.",
+      "What ability does your hero have?",
+      "This ability lets you jump higher.",
+      "Bats have the ability to find food in the dark.",
+      "I unlocked a new ability!",
+      "She has a great ability to make people laugh."
+    ]
+  },
+  {
+    "id": "1199",
+    "ukrainian": "бонус",
+    "english": "bonus",
+    "phrases": [
+      "You get a bonus for finishing early.",
+      "I got a bonus life!",
+      "There's a bonus level at the end.",
+      "As a bonus, we got free ice cream.",
+      "Collect all the stars for a bonus.",
+      "Is there a bonus question?"
+    ]
+  },
+  {
+    "id": "1200",
+    "ukrainian": "винагорода",
+    "english": "reward",
+    "phrases": [
+      "What's the reward?",
+      "The reward is a bag of gold.",
+      "You did it! Here's your reward.",
+      "They offered a reward for the lost dog.",
+      "I cleaned my room and got a reward.",
+      "A big hug is the best reward."
+    ]
+  },
+  {
+    "id": "1201",
+    "ukrainian": "ціль, мішень",
+    "english": "target",
+    "phrases": [
+      "I hit the target!",
+      "The target is too far away.",
+      "Keep your eyes on the target.",
+      "My arrow missed the target.",
+      "That big balloon is an easy target.",
+      "Who can hit the moving target?"
+    ]
+  },
+  {
+    "id": "1202",
+    "ukrainian": "цілитися",
+    "english": "aim",
+    "phrases": [
+      "Aim at the red balloon.",
+      "Close one eye and aim.",
+      "I tried to aim, but my hand was shaking.",
+      "Don't aim at people, even in a game!",
+      "Aim a little higher.",
+      "He took his time to aim."
+    ]
+  },
+  {
+    "id": "1203",
+    "ukrainian": "атакувати, нападати",
+    "english": "attack",
+    "phrases": [
+      "Don't attack me, I'm on your team!",
+      "The dragon will attack the castle.",
+      "Bees attack when they're angry.",
+      "Let's attack from the left.",
+      "Wolves usually attack at night.",
+      "We were ready to attack."
+    ]
+  },
+  {
+    "id": "1204",
+    "ukrainian": "захищати(ся) від нападу",
+    "english": "defend",
+    "phrases": [
+      "We have to defend the castle.",
+      "Use your shield to defend yourself.",
+      "Who will defend our goal?",
+      "The cat fought to defend her kittens.",
+      "I'll defend you!",
+      "They couldn't defend the bridge."
+    ]
+  },
+  {
+    "id": "1205",
+    "ukrainian": "перемогти, здолати (ворога)",
+    "english": "defeat",
+    "alternatives": [
+      "beat"
+    ],
+    "phrases": [
+      "We have to defeat the dragon.",
+      "It took me an hour to defeat this monster.",
+      "Nobody can defeat her at chess.",
+      "How do you defeat the last enemy?",
+      "Together we can defeat them!",
+      "He defeated three giants."
+    ]
+  },
+  {
+    "id": "1206",
+    "ukrainian": "знищити",
+    "english": "destroy",
+    "phrases": [
+      "Don't destroy my sandcastle!",
+      "The robot wants to destroy the city.",
+      "A big storm can destroy a house.",
+      "Let's destroy that wall and get out.",
+      "The fire destroyed everything.",
+      "My little brother will destroy your tower."
+    ]
+  },
+  {
+    "id": "1207",
+    "ukrainian": "бити кулаком",
+    "english": "punch",
+    "phrases": [
+      "Don't punch your brother!",
+      "Press this button to punch.",
+      "He wanted to punch the wall.",
+      "My character can punch and kick.",
+      "Boxers punch very hard.",
+      "Never punch a robot, it hurts!"
+    ]
+  },
+  {
+    "id": "1208",
+    "ukrainian": "ухилятися",
+    "english": "dodge",
+    "phrases": [
+      "Dodge the snowball!",
+      "I can't dodge that fast.",
+      "You have to dodge the arrows.",
+      "She's quick and can dodge anything.",
+      "Jump left to dodge the fire.",
+      "I tried to dodge the ball, but it hit me."
+    ]
+  },
+  {
+    "id": "1209",
+    "ukrainian": "гнатися за, переслідувати",
+    "english": "chase",
+    "alternatives": [
+      "run after"
+    ],
+    "phrases": [
+      "Dogs love to chase cats.",
+      "Don't chase the birds!",
+      "The police had to chase the thief.",
+      "A monster began to chase me.",
+      "My puppy will chase any ball.",
+      "Why does he always chase me?"
+    ]
+  },
+  {
+    "id": "1210",
+    "ukrainian": "схопити",
+    "english": "grab",
+    "phrases": [
+      "Grab my hand!",
+      "Grab your coat, we're leaving.",
+      "I saw the monkey grab his hat.",
+      "Grab the key and run!",
+      "Let's grab a snack first.",
+      "He tried to grab the rope."
+    ]
+  },
+  {
+    "id": "1211",
+    "ukrainian": "керувати, контролювати",
+    "english": "control",
+    "phrases": [
+      "I can't control this car!",
+      "Use two fingers to control the plane.",
+      "You can control the robot with your phone.",
+      "Nobody can control the weather.",
+      "Try to control your dog, please.",
+      "Which button do I use to control the ship?"
+    ]
+  },
+  {
+    "id": "1212",
+    "ukrainian": "напрямок",
+    "english": "direction",
+    "phrases": [
+      "We're going in the wrong direction.",
+      "Which direction is the beach?",
+      "He ran in the other direction.",
+      "The wind changed direction.",
+      "A compass shows the direction.",
+      "Look in that direction!"
+    ]
+  },
+  {
+    "id": "1213",
+    "ukrainian": "ставити на паузу",
+    "english": "pause",
+    "phrases": [
+      "Pause the game, dinner is ready!",
+      "Can you pause the movie for a minute?",
+      "I can't pause it, we're playing online.",
+      "Press here to pause.",
+      "Pause it, I need the bathroom!",
+      "Let's pause and think."
+    ]
+  },
+  {
+    "id": "1214",
+    "ukrainian": "перезапустити, почати спочатку",
+    "english": "restart",
+    "alternatives": [
+      "reboot"
+    ],
+    "phrases": [
+      "I had to restart the level.",
+      "Restart your computer and try again.",
+      "If you lose, just restart.",
+      "Do you want to restart the game?",
+      "My phone is slow, so I'll restart it.",
+      "Don't restart, I'm winning!"
+    ]
+  },
+  {
+    "id": "1215",
+    "ukrainian": "завершити, пройти до кінця",
+    "english": "complete",
+    "phrases": [
+      "Complete the level to get a star.",
+      "I need two hours to complete this quest.",
+      "Did you complete the puzzle?",
+      "We have to complete the project by Friday.",
+      "Nobody could complete the last mission.",
+      "Complete three tasks and win a prize."
+    ]
+  },
+  {
+    "id": "1216",
+    "ukrainian": "вихід",
+    "english": "exit",
+    "alternatives": [
+      "way out"
+    ],
+    "phrases": [
+      "Where's the exit?",
+      "The exit is behind the red door.",
+      "We couldn't find the exit.",
+      "Use the other exit, please.",
+      "There's a monster next to the exit!",
+      "I'll wait for you at the exit."
+    ]
+  },
+  {
+    "id": "1217",
+    "ukrainian": "прихований, схований",
+    "english": "hidden",
+    "phrases": [
+      "There's a hidden door behind the bookshelf.",
+      "We found the hidden treasure!",
+      "This level has a hidden room.",
+      "The key was hidden under a stone.",
+      "Can you see the hidden cat in this picture?",
+      "A hidden camera filmed the fox."
+    ]
+  },
+  {
+    "id": "1218",
+    "ukrainian": "стародавній",
+    "english": "ancient",
+    "phrases": [
+      "They found an ancient city under the sand.",
+      "This coin is ancient!",
+      "An ancient map shows the way.",
+      "The ancient Egyptians loved cats.",
+      "We walked around the ancient castle.",
+      "My computer is ancient, it's older than me!"
+    ]
+  },
+  {
+    "id": "1219",
+    "ukrainian": "загадковий, таємничий",
+    "english": "mysterious",
+    "phrases": [
+      "I heard a mysterious noise.",
+      "A mysterious man gave me this map.",
+      "The forest looks mysterious at night.",
+      "Who sent this mysterious letter?",
+      "Our new neighbor is very mysterious.",
+      "A mysterious light moved across the sky."
+    ]
+  },
+  {
+    "id": "1220",
+    "ukrainian": "потужний, могутній",
+    "english": "powerful",
+    "phrases": [
+      "The dragon is very powerful.",
+      "You need a powerful computer for this game.",
+      "She's the most powerful witch in the land.",
+      "This car has a powerful engine.",
+      "That's a powerful weapon!",
+      "Words can be powerful."
+    ]
+  },
+  {
+    "id": "1221",
+    "ukrainian": "лихий, злобний (не добрий)",
+    "english": "evil",
+    "phrases": [
+      "The evil queen turned him into a frog.",
+      "An evil robot wants our planet.",
+      "He has an evil laugh.",
+      "Is that wizard good or evil?",
+      "My cat isn't evil, she's just hungry.",
+      "The evil king locked the gates."
+    ]
+  },
+  {
+    "id": "1222",
+    "ukrainian": "фінальний, заключний",
+    "english": "final",
+    "phrases": [
+      "This is the final level!",
+      "Is that your final answer?",
+      "The final question was the hardest.",
+      "We're in the final round.",
+      "I cried in the final part of the movie.",
+      "The answer is no, and that's final!"
+    ]
+  }
+]

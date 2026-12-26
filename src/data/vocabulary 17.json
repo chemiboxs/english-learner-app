@@ -1,0 +1,684 @@
+[
+  {
+    "id": "216",
+    "ukrainian": "країна",
+    "english": "country",
+    "phrases": [
+      "Which country would you like to visit most?",
+      "What's the biggest country in the world?",
+      "My aunt has lived in four different countries.",
+      "She left her country when she was a child.",
+      "People drive on the left in some countries.",
+      "It's a small country, but it has a lot of mountains."
+    ]
+  },
+  {
+    "id": "843",
+    "ukrainian": "світ",
+    "english": "world",
+    "phrases": [
+      "My dream is to travel around the world.",
+      "I want to see the world.",
+      "You're the best dad in the world!",
+      "English is spoken in many parts of the world.",
+      "What's the smallest country in the world?",
+      "It's a small world!"
+    ]
+  },
+  {
+    "id": "857",
+    "ukrainian": "Європа",
+    "english": "Europe",
+    "phrases": [
+      "We traveled around Europe by train.",
+      "What's the longest river in Europe?",
+      "There are more than forty countries in Europe.",
+      "Most of Europe was covered in snow.",
+      "They won every match in Europe.",
+      "She's never been outside Europe."
+    ]
+  },
+  {
+    "id": "858",
+    "ukrainian": "Україна",
+    "english": "Ukraine",
+    "phrases": [
+      "I'm from Ukraine.",
+      "Kyiv is the capital of Ukraine.",
+      "It's the highest mountain in Ukraine.",
+      "I miss Ukraine when I'm away.",
+      "Ukraine won the match!",
+      "My cousins are coming to Ukraine this summer."
+    ]
+  },
+  {
+    "id": "859",
+    "ukrainian": "Англія",
+    "english": "England",
+    "phrases": [
+      "It rains a lot in England.",
+      "My friend moved to England last year.",
+      "They drive on the left in England.",
+      "We drank tea every day in England!",
+      "I'm going to a summer camp in England.",
+      "My friend has family in England."
+    ]
+  },
+  {
+    "id": "860",
+    "ukrainian": "Італія",
+    "english": "Italy",
+    "phrases": [
+      "Italy looks like a boot on the map.",
+      "We ate ice cream every day in Italy.",
+      "Rome is the capital of Italy.",
+      "The best pizza I ever had was in Italy.",
+      "It's still warm in Italy in October.",
+      "My aunt married a man from Italy."
+    ]
+  },
+  {
+    "id": "861",
+    "ukrainian": "Франція",
+    "english": "France",
+    "phrases": [
+      "Paris is the capital of France.",
+      "We saw the Eiffel Tower when we were in France.",
+      "They eat snails in France!",
+      "My pen pal lives in France.",
+      "We drove through France to get to Spain.",
+      "France won the World Cup in 2018."
+    ]
+  },
+  {
+    "id": "862",
+    "ukrainian": "Німеччина",
+    "english": "Germany",
+    "phrases": [
+      "Berlin is the capital of Germany.",
+      "My uncle works in Germany.",
+      "It takes all day to drive to Germany.",
+      "They have great Christmas markets in Germany.",
+      "I bought this toy train in Germany.",
+      "My German is getting better because we live in Germany."
+    ]
+  },
+  {
+    "id": "863",
+    "ukrainian": "Японія",
+    "english": "Japan",
+    "phrases": [
+      "The trains in Japan are never late.",
+      "Tokyo is the capital of Japan.",
+      "There's an island full of rabbits in Japan!",
+      "I'd love to see the cherry trees in Japan.",
+      "Karate comes from Japan.",
+      "People take off their shoes at home in Japan."
+    ]
+  },
+  {
+    "id": "864",
+    "ukrainian": "Іспанія",
+    "english": "Spain",
+    "phrases": [
+      "They have dinner really late in Spain.",
+      "Madrid is the capital of Spain.",
+      "We're going to Spain for two weeks.",
+      "I tried to speak Spanish in Spain.",
+      "It was forty degrees in Spain!",
+      "Flamenco dancing comes from Spain."
+    ]
+  },
+  {
+    "id": "217",
+    "ukrainian": "мова",
+    "english": "language",
+    "phrases": [
+      "How many languages can you speak?",
+      "I couldn't understand what language they were speaking.",
+      "The best way to learn a language is to use it every day.",
+      "My friend and I made up our own secret language.",
+      "English isn't my first language, so please speak slowly.",
+      "Is Chinese a difficult language to learn?"
+    ]
+  },
+  {
+    "id": "867",
+    "ukrainian": "село; селище",
+    "english": "village",
+    "phrases": [
+      "Everyone knows everyone in our village.",
+      "There's no cinema in the village.",
+      "We spent the summer in my grandma's village.",
+      "There's a small shop in the center of the village.",
+      "She grew up in a tiny village.",
+      "The village is hidden in the mountains."
+    ]
+  },
+  {
+    "id": "1092",
+    "ukrainian": "церква",
+    "english": "church",
+    "phrases": [
+      "They got married in a small church.",
+      "You can hear the church bells from here.",
+      "The church is over 300 years old.",
+      "My grandma goes to church on Sundays.",
+      "Turn left after the church.",
+      "It was cold and quiet inside the church."
+    ]
+  },
+  {
+    "id": "749",
+    "ukrainian": "палац",
+    "english": "palace",
+    "phrases": [
+      "Does a king still live in this palace?",
+      "The palace has more than a hundred rooms.",
+      "We weren't allowed to take photos in the palace.",
+      "The princess ran away from the palace.",
+      "There were soldiers outside the palace.",
+      "I'd get lost in a palace like that!"
+    ]
+  },
+  {
+    "id": "1048",
+    "ukrainian": "замок (фортеця)",
+    "english": "castle",
+    "phrases": [
+      "We built a castle out of sand.",
+      "Nobody has lived in this castle for years.",
+      "They say there's a ghost in the castle.",
+      "The castle has a hundred rooms and one bathroom.",
+      "You can walk around the castle walls.",
+      "The princess escaped from the castle at night."
+    ]
+  },
+  {
+    "id": "837",
+    "ukrainian": "університет",
+    "english": "university",
+    "alternatives": [
+      "college"
+    ],
+    "british": [
+      "uni"
+    ],
+    "phrases": [
+      "My sister is at university.",
+      "I'm not sure I want to go to university.",
+      "He's studying art at university.",
+      "My parents met at university.",
+      "Which university did you go to?",
+      "The university is just across the river."
+    ]
+  },
+  {
+    "id": "478",
+    "ukrainian": "офіс",
+    "english": "office",
+    "phrases": [
+      "My dad works in an office.",
+      "The teacher asked me to go to the office.",
+      "I sometimes do my homework in my mom's office.",
+      "The office is on the top floor.",
+      "There was nobody in the office.",
+      "The office is closed on Sundays."
+    ]
+  },
+  {
+    "id": "1091",
+    "ukrainian": "супермаркет",
+    "english": "supermarket",
+    "alternatives": [
+      "grocery store"
+    ],
+    "phrases": [
+      "We need to stop at the supermarket.",
+      "The supermarket closes at nine.",
+      "I got lost in the supermarket when I was three.",
+      "Can you get some milk from the supermarket?",
+      "There's a big supermarket across the street.",
+      "I met my teacher at the supermarket!"
+    ]
+  },
+  {
+    "id": "763",
+    "ukrainian": "будівля",
+    "english": "building",
+    "phrases": [
+      "What's the tallest building in the world?",
+      "There's a swimming pool in our building.",
+      "Everyone had to leave the building.",
+      "That old building used to be a school.",
+      "My friend lives in the building opposite.",
+      "This building is over 500 years old."
+    ]
+  },
+  {
+    "id": "1047",
+    "ukrainian": "канікули; відпустка",
+    "english": "vacation",
+    "british": [
+      "holiday",
+      "holidays"
+    ],
+    "phrases": [
+      "We're going on vacation tomorrow!",
+      "Where did you go on vacation?",
+      "I can't wait for summer vacation.",
+      "Our neighbors are on vacation, so we're feeding their cat.",
+      "It rained for our whole vacation.",
+      "Mom needs a vacation!"
+    ]
+  },
+  {
+    "id": "957",
+    "ukrainian": "політ; рейс",
+    "english": "flight",
+    "phrases": [
+      "Our flight is at six in the morning.",
+      "Our flight was canceled because of the snow.",
+      "Have a good flight!",
+      "I slept for the whole flight.",
+      "We arrived at the airport two hours before our flight.",
+      "Which gate is our flight?"
+    ]
+  },
+  {
+    "id": "666",
+    "ukrainian": "турист",
+    "english": "tourist",
+    "phrases": [
+      "The town is full of tourists in summer.",
+      "A tourist asked me the way in English.",
+      "We felt like tourists in our own city!",
+      "A tourist dropped his camera in the river.",
+      "Not many tourists come here in winter.",
+      "The market is mostly for tourists."
+    ]
+  },
+  {
+    "id": "668",
+    "ukrainian": "пасажир",
+    "english": "passenger",
+    "phrases": [
+      "There were only five passengers on the bus.",
+      "One passenger slept the whole way.",
+      "All passengers must wear a seat belt.",
+      "The passengers got off at the last stop.",
+      "We're still waiting for two more passengers.",
+      "A passenger helped me with my suitcase."
+    ]
+  },
+  {
+    "id": "1040",
+    "ukrainian": "пригода",
+    "english": "adventure",
+    "phrases": [
+      "Our camping trip was a real adventure.",
+      "I love books about adventures at sea.",
+      "Are you ready for an adventure?",
+      "Getting lost was part of the adventure.",
+      "He told us about his adventures in Africa.",
+      "Let's go on an adventure this weekend!"
+    ]
+  },
+  {
+    "id": "1050",
+    "ukrainian": "скарб",
+    "english": "treasure",
+    "phrases": [
+      "The pirates hid their treasure on an island.",
+      "We found an old map, but no treasure.",
+      "There's treasure at the bottom of the sea!",
+      "My little brother keeps his treasures in a shoebox.",
+      "Let's play a treasure hunt!",
+      "The dragon was guarding the treasure."
+    ]
+  },
+  {
+    "id": "648",
+    "ukrainian": "пустеля",
+    "english": "desert",
+    "phrases": [
+      "It gets really cold in the desert at night.",
+      "It almost never rains in the desert.",
+      "They got lost in the desert without any water.",
+      "A lot of desert animals only come out at night.",
+      "The Sahara is the biggest hot desert in the world.",
+      "How do plants live in the desert?"
+    ]
+  },
+  {
+    "id": "762",
+    "ukrainian": "джунглі",
+    "english": "jungle",
+    "phrases": [
+      "Mowgli grew up in the jungle.",
+      "It's hot and wet in the jungle.",
+      "Our garden looks like a jungle!",
+      "You can hear monkeys all over the jungle.",
+      "They walked through the jungle for three days.",
+      "There's an old city hidden in the jungle."
+    ]
+  },
+  {
+    "id": "1077",
+    "ukrainian": "мільйон",
+    "english": "million",
+    "phrases": [
+      "What would you do with a million dollars?",
+      "Kyiv has about three million people.",
+      "This video has ten million views!",
+      "The sun is millions of kilometers away.",
+      "You're one in a million!",
+      "A million years ago, there were no people here."
+    ]
+  },
+  {
+    "id": "647",
+    "ukrainian": "стежка",
+    "english": "path",
+    "phrases": [
+      "Stay on the path, or you'll get lost.",
+      "There was a snake on the path!",
+      "This path goes down to the beach.",
+      "The path was too muddy for our bikes.",
+      "They followed a narrow path through the trees.",
+      "Is this the right path?"
+    ]
+  },
+  {
+    "id": "532",
+    "ukrainian": "скеля",
+    "english": "rock",
+    "alternatives": [
+      "cliff"
+    ],
+    "phrases": [
+      "He was sitting on a rock and looking at the sea.",
+      "I climbed onto a rock to get a better view.",
+      "The boat hit a rock and started to sink.",
+      "We found a crab under a rock.",
+      "Be careful, the rocks are slippery!",
+      "That rock looks like a sleeping bear."
+    ]
+  },
+  {
+    "id": "376",
+    "ukrainian": "подорожувати",
+    "english": "travel",
+    "phrases": [
+      "I'd love to travel around the world.",
+      "We traveled all night to get here.",
+      "My uncle travels a lot for work.",
+      "Is it cheaper to travel by bus?",
+      "We're traveling with my grandparents this year.",
+      "Light travels faster than sound."
+    ]
+  },
+  {
+    "id": "613",
+    "ukrainian": "входити",
+    "english": "enter",
+    "phrases": [
+      "Please knock before you enter.",
+      "Everyone went quiet when he entered the room.",
+      "You can't enter without a ticket.",
+      "Enter your password here.",
+      "They entered the castle at night.",
+      "I'm going to enter the drawing competition."
+    ]
+  },
+  {
+    "id": "961",
+    "ukrainian": "перетинати; хрест; хреститися",
+    "english": "cross",
+    "phrases": [
+      "It's not safe to cross here.",
+      "We crossed the river on a rope bridge!",
+      "Put a cross next to the wrong answers.",
+      "Wait for the green light before you cross.",
+      "X marks the spot with a big red cross.",
+      "A black cat crossed our path."
+    ]
+  },
+  {
+    "id": "922",
+    "ukrainian": "тисяча",
+    "english": "thousand",
+    "alternatives": [
+      "one thousand",
+      "a thousand"
+    ],
+    "phrases": [
+      "There were thousands of stars in the sky.",
+      "My video has a thousand views!",
+      "This castle is a thousand years old.",
+      "I've got a thousand things to do today.",
+      "This puzzle has a thousand pieces.",
+      "It costs over two thousand euros."
+    ]
+  },
+  {
+    "id": "963",
+    "ukrainian": "сучасний",
+    "english": "modern",
+    "phrases": [
+      "I don't really understand modern art.",
+      "Their house is very modern.",
+      "It's a modern version of an old story.",
+      "The new library looks really modern.",
+      "My grandma doesn't like modern music.",
+      "It's an old castle with a modern kitchen!"
+    ]
+  },
+  {
+    "id": "910",
+    "ukrainian": "дивний",
+    "english": "strange",
+    "alternatives": [
+      "weird"
+    ],
+    "phrases": [
+      "I heard a strange noise last night.",
+      "That's strange. The door was open.",
+      "There's a strange smell in here.",
+      "It feels strange to be back at school.",
+      "This milk tastes strange.",
+      "It's strange that he hasn't called."
+    ]
+  },
+  {
+    "id": "1157",
+    "ukrainian": "особливий",
+    "english": "special",
+    "phrases": [
+      "Today is a special day.",
+      "You're very special to me.",
+      "Is this a special occasion?",
+      "She made a special cake for the party.",
+      "What's so special about this place?",
+      "He keeps his special coins in a box."
+    ]
+  },
+  {
+    "id": "271",
+    "ukrainian": "хвилина",
+    "english": "minute",
+    "phrases": [
+      "Just a minute! I'm getting dressed.",
+      "They scored in the last minute.",
+      "Boil the egg for six minutes.",
+      "The next bus is in five minutes.",
+      "Can you wait a minute? I forgot my phone.",
+      "He was here a minute ago."
+    ]
+  },
+  {
+    "id": "272",
+    "ukrainian": "година",
+    "english": "hour",
+    "phrases": [
+      "We waited for an hour, but nobody came.",
+      "It takes about an hour to get there by car.",
+      "I'll be back in half an hour.",
+      "The flight was three hours late.",
+      "I slept for eleven hours last night!",
+      "You've been on your phone for hours."
+    ]
+  },
+  {
+    "id": "522",
+    "ukrainian": "полудень",
+    "english": "noon",
+    "alternatives": [
+      "midday"
+    ],
+    "phrases": [
+      "It's nearly noon, and he's still asleep!",
+      "Let's meet at noon in front of the cinema.",
+      "The shop closes at noon on Saturdays.",
+      "The sun is really strong at noon, so stay in the shade.",
+      "We have to leave the hotel by noon.",
+      "My brother slept until noon today."
+    ]
+  },
+  {
+    "id": "523",
+    "ukrainian": "північ (час доби)",
+    "english": "midnight",
+    "phrases": [
+      "We stayed up until midnight on New Year's Eve.",
+      "It was after midnight when we got home.",
+      "Cinderella had to leave the ball before midnight.",
+      "The last train leaves at midnight.",
+      "I heard a strange noise just after midnight.",
+      "At midnight everyone went outside to watch the fireworks."
+    ]
+  },
+  {
+    "id": "521",
+    "ukrainian": "день (після обіду)",
+    "english": "afternoon",
+    "phrases": [
+      "Are you free this afternoon?",
+      "I fell asleep in the afternoon, and now I can't sleep.",
+      "We spent the afternoon at the pool.",
+      "Good afternoon! How can I help you?",
+      "It's too hot to play football in the afternoon.",
+      "I've got a dentist appointment tomorrow afternoon."
+    ]
+  },
+  {
+    "id": "645",
+    "ukrainian": "кут (кімнати, вулиці)",
+    "english": "corner",
+    "phrases": [
+      "There's a bakery on the corner.",
+      "It's just around the corner.",
+      "I hit my leg on the corner of the bed.",
+      "The dog was sitting in the corner and looked guilty.",
+      "I'll meet you on the corner at five.",
+      "Write the date in the top corner of the page."
+    ]
+  },
+  {
+    "id": "872",
+    "ukrainian": "кожен; кожна; кожне (окремо)",
+    "english": "each",
+    "alternatives": [
+      "every"
+    ],
+    "phrases": [
+      "They cost two euros each.",
+      "We each got a present.",
+      "Each team has five players.",
+      "You can have two cookies each.",
+      "Each room is a different color.",
+      "Write one word on each card."
+    ]
+  },
+  {
+    "id": "665",
+    "ukrainian": "гість",
+    "english": "guest",
+    "phrases": [
+      "We've got guests this weekend.",
+      "The first guests are here!",
+      "How many guests are coming?",
+      "You're our guest, so sit down!",
+      "All the guests brought presents.",
+      "Our guests stayed until midnight."
+    ]
+  },
+  {
+    "id": "1111",
+    "ukrainian": "уздовж",
+    "english": "along",
+    "phrases": [
+      "We walked along the beach.",
+      "There are trees along the river.",
+      "Drive along this road for a kilometer.",
+      "A mouse ran along the wall.",
+      "We rode our bikes along the lake.",
+      "There are little shops all along the street."
+    ]
+  },
+  {
+    "id": "644",
+    "ukrainian": "світлофор",
+    "english": "traffic light",
+    "british": [
+      "traffic lights"
+    ],
+    "phrases": [
+      "There's a traffic light near our school.",
+      "The traffic light has turned green. Go!",
+      "Turn right at the next traffic light.",
+      "This traffic light is taking forever!",
+      "The traffic light isn't working, so be careful.",
+      "He didn't stop at the traffic light."
+    ]
+  },
+  {
+    "id": "1093",
+    "ukrainian": "стадіон",
+    "english": "stadium",
+    "phrases": [
+      "The stadium was full of fans.",
+      "Our school team played in a real stadium!",
+      "We could hear the stadium from our house.",
+      "They're building a new stadium.",
+      "How many people can fit in this stadium?",
+      "Everyone in the stadium stood up."
+    ]
+  },
+  {
+    "id": "952",
+    "ukrainian": "скрізь; всюди",
+    "english": "everywhere",
+    "phrases": [
+      "I've looked everywhere!",
+      "There was water everywhere.",
+      "The dog follows me everywhere.",
+      "He goes everywhere by bike.",
+      "There are toys everywhere in this room!",
+      "You can't be everywhere at once."
+    ]
+  },
+  {
+    "id": "554",
+    "ukrainian": "пілот",
+    "english": "pilot",
+    "phrases": [
+      "The pilot told us to put on our seat belts.",
+      "My cousin wants to be a pilot.",
+      "The pilot let me sit in his seat!",
+      "Everyone clapped when the pilot landed the plane.",
+      "Is that the pilot over there in the uniform?",
+      "You need good eyes to be a pilot."
+    ]
+  }
+]

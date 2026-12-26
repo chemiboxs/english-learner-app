@@ -1,0 +1,220 @@
+[
+  {
+    "id": "5070",
+    "tip": "Say — казати щось. Tell — розповідати КОМУСЬ: tell me, tell him.",
+    "words": [
+      {
+        "english": "say",
+        "ukrainian": "казати, сказати (щось)",
+        "phrases": [
+          "How do you say this in English?",
+          "Did you say something?",
+          "What did she say to you?",
+          "Say \"cheese\"!"
+        ]
+      },
+      {
+        "english": "tell",
+        "ukrainian": "розповідати, сказати (комусь)",
+        "phrases": [
+          "Can you tell me a story?",
+          "Don't tell anyone our secret.",
+          "Please tell him to come.",
+          "I'll tell you everything."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5071",
+    "tip": "Speak — говорити мовою; говорити голосно чи тихо. Talk — розмовляти з кимось, балакати.",
+    "words": [
+      {
+        "english": "speak",
+        "ukrainian": "говорити (мовою, голосно чи тихо)",
+        "phrases": [
+          "Do you speak English?",
+          "They speak French at home.",
+          "My teacher can speak Spanish.",
+          "My uncle can speak three languages."
+        ]
+      },
+      {
+        "english": "talk",
+        "ukrainian": "розмовляти; розмова (a talk)",
+        "phrases": [
+          "We had a long talk after dinner.",
+          "Mom and I had a talk about school.",
+          "Let's sit down and have a talk.",
+          "After a good talk, we were friends again."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5072",
+    "tip": "Look (at) — подивитися на щось. See — побачити очима. Watch — дивитися довго: фільм, гру.",
+    "words": [
+      {
+        "english": "look",
+        "ukrainian": "подивитися (look at)",
+        "phrases": [
+          "Look at that funny dog!",
+          "Don't look at me like that.",
+          "Can I look at your pictures?",
+          "Stop and look both ways."
+        ]
+      },
+      {
+        "english": "see",
+        "ukrainian": "бачити",
+        "phrases": [
+          "From the hill you can see the whole city.",
+          "I need glasses to see the board.",
+          "Can you see the island from here?",
+          "I was surprised to see him there."
+        ]
+      },
+      {
+        "english": "watch",
+        "ukrainian": "дивитися (фільм, гру)",
+        "phrases": [
+          "Let's watch TV tonight.",
+          "We always watch football on TV.",
+          "I could watch cartoons for hours.",
+          "I watch my favorite show every evening."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5073",
+    "tip": "Hear — чути: звук сам приходить. Listen (to) — слухати уважно.",
+    "words": [
+      {
+        "english": "hear",
+        "ukrainian": "чути",
+        "phrases": [
+          "I can't hear you, it's too noisy.",
+          "Did you hear that strange noise?",
+          "We could hear the sea from our room.",
+          "Suddenly I could hear footsteps."
+        ]
+      },
+      {
+        "english": "listen",
+        "ukrainian": "слухати (listen to)",
+        "phrases": [
+          "I listen to music every day.",
+          "Listen to your teacher!",
+          "You never listen to me.",
+          "Sit down and listen carefully."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5074",
+    "tip": "Make — створювати щось нове: a cake, a mess. Do — виконувати справу: homework, sports.",
+    "words": [
+      {
+        "english": "make",
+        "ukrainian": "робити, створювати",
+        "phrases": [
+          "Let's make a cake!",
+          "Please don't make a mess.",
+          "Birds make nests.",
+          "Can you make me a sandwich?"
+        ]
+      },
+      {
+        "english": "do",
+        "ukrainian": "робити, виконувати (справу)",
+        "phrases": [
+          "I have to do my homework.",
+          "Can you do the dishes tonight?",
+          "We have nothing to do today.",
+          "I can't do this exercise."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5075",
+    "tip": "Bring — принести СЮДИ. Take — віднести ТУДИ або взяти з собою.",
+    "words": [
+      {
+        "english": "bring",
+        "ukrainian": "приносити (сюди)",
+        "phrases": [
+          "Come to my party and bring your sister!",
+          "Waiter, can you bring us some water?",
+          "Bring me that book, please.",
+          "When you come here, bring your guitar."
+        ]
+      },
+      {
+        "english": "take",
+        "ukrainian": "брати (з собою), відносити (туди)",
+        "phrases": [
+          "Take an umbrella when you go out.",
+          "Dad will take me to the airport.",
+          "Please take these plates to the kitchen.",
+          "Go home and take your bag with you."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5076",
+    "tip": "Fun — весело, розвага. Funny — смішний: ха-ха!",
+    "words": [
+      {
+        "english": "fun",
+        "ukrainian": "весело; розвага",
+        "phrases": [
+          "We had a lot of fun at the beach.",
+          "Swimming is great fun.",
+          "Have fun at the party!",
+          "We had so much fun today!"
+        ]
+      },
+      {
+        "english": "funny",
+        "ukrainian": "смішний",
+        "phrases": [
+          "He told a funny joke, and we all laughed.",
+          "The clown has a funny nose.",
+          "Your brother makes funny faces.",
+          "Stop laughing, it's not funny!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5077",
+    "tip": "Job — професія, місце роботи: a job. Work — робота взагалі, без a.",
+    "words": [
+      {
+        "english": "job",
+        "ukrainian": "робота, професія (a job)",
+        "phrases": [
+          "My sister got a job at the zoo.",
+          "Being a pilot is an exciting job.",
+          "He's looking for a new job.",
+          "What job do you want when you grow up?"
+        ]
+      },
+      {
+        "english": "work",
+        "ukrainian": "працювати; робота (без a)",
+        "phrases": [
+          "I have too much work today.",
+          "Doctors work very hard.",
+          "Dad is still at work.",
+          "Let's work together!"
+        ]
+      }
+    ]
+  }
+]

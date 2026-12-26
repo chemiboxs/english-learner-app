@@ -1,0 +1,686 @@
+[
+  {
+    "id": "585",
+    "ukrainian": "думка (особистий погляд)",
+    "english": "opinion",
+    "phrases": [
+      "What's your opinion of the new teacher?",
+      "In my opinion, the book is better.",
+      "We asked everyone for their opinion.",
+      "That's just your opinion!",
+      "Nobody asked for my opinion.",
+      "My sister has an opinion about everything."
+    ]
+  },
+  {
+    "id": "772",
+    "ukrainian": "вирішувати (проблему, задачу); розв'язувати",
+    "english": "solve",
+    "phrases": [
+      "Can you solve this puzzle?",
+      "It took me an hour to solve it.",
+      "Shouting doesn't solve anything.",
+      "The police still haven't solved the crime.",
+      "Problem solved!",
+      "My dad can solve a Rubik's cube in two minutes."
+    ]
+  },
+  {
+    "id": "774",
+    "ukrainian": "розвивати; розробляти",
+    "english": "develop",
+    "phrases": [
+      "You develop new skills when you play music.",
+      "They're developing a new game.",
+      "Babies develop so quickly!",
+      "Our town is developing fast.",
+      "The story develops slowly, but it's worth it.",
+      "He developed a love of cooking when he was nine."
+    ]
+  },
+  {
+    "id": "777",
+    "ukrainian": "відмовлятися",
+    "english": "refuse",
+    "phrases": [
+      "My little brother refuses to eat vegetables.",
+      "I asked him to help, but he refused.",
+      "The cat refuses to go out in the rain.",
+      "She refused to tell me the secret.",
+      "My computer refuses to start!",
+      "He refused to say sorry."
+    ]
+  },
+  {
+    "id": "778",
+    "ukrainian": "залежати",
+    "english": "depend",
+    "phrases": [
+      "Are you coming? It depends.",
+      "It depends on the weather.",
+      "The price depends on the size.",
+      "It depends what you like.",
+      "It all depends on you!",
+      "You can always depend on your friends."
+    ]
+  },
+  {
+    "id": "779",
+    "ukrainian": "незалежність",
+    "english": "independence",
+    "phrases": [
+      "Ukraine celebrates its independence in August.",
+      "Having a bike gives me some independence.",
+      "The country won its independence after a long war.",
+      "My grandma is ninety, but she loves her independence.",
+      "Teenagers want more independence.",
+      "We don't have school on Independence Day."
+    ]
+  },
+  {
+    "id": "780",
+    "ukrainian": "незалежний",
+    "english": "independent",
+    "phrases": [
+      "Cats are more independent than dogs.",
+      "I'm quite independent. I even cook my own dinner!",
+      "My sister is only four, but she's very independent.",
+      "Ukraine became independent in 1991.",
+      "He wants to live alone and be independent.",
+      "My parents want me to be more independent."
+    ]
+  },
+  {
+    "id": "783",
+    "ukrainian": "розглядати (варіант); брати до уваги",
+    "english": "consider",
+    "phrases": [
+      "Have you considered asking for help?",
+      "We're considering getting a cat.",
+      "I'll consider it.",
+      "Consider the weather before you pack.",
+      "He never considers other people.",
+      "I consider her my best friend."
+    ]
+  },
+  {
+    "id": "784",
+    "ukrainian": "терплячий",
+    "english": "patient",
+    "phrases": [
+      "Be patient! It's nearly ready.",
+      "I'm not a very patient person.",
+      "Our teacher is so patient with us.",
+      "You have to be patient when you're fishing.",
+      "The dog was patient and waited for his dinner.",
+      "Thank you for being so patient."
+    ]
+  },
+  {
+    "id": "579",
+    "ukrainian": "вибір",
+    "english": "choice",
+    "phrases": [
+      "You have two choices: pizza or pasta.",
+      "I had no choice. I had to tell her.",
+      "Good choice! That's my favorite too.",
+      "It was a difficult choice, but I took the blue one.",
+      "It's your choice, not mine.",
+      "There's too much choice in this shop!"
+    ]
+  },
+  {
+    "id": "789",
+    "ukrainian": "успішний",
+    "english": "successful",
+    "phrases": [
+      "The first Harry Potter book was hugely successful.",
+      "My first try wasn't very successful!",
+      "She's a successful writer now.",
+      "They run a successful little café.",
+      "What makes a team successful?",
+      "The operation was successful, and our dog is fine."
+    ]
+  },
+  {
+    "id": "790",
+    "ukrainian": "підтримувати; підтримка",
+    "english": "support",
+    "phrases": [
+      "I support my team even when they lose.",
+      "My friends always support me.",
+      "Thanks for all your support!",
+      "Dad has supported the same team all his life.",
+      "We all went to support her at the competition.",
+      "I'll support you, whatever you decide."
+    ]
+  },
+  {
+    "id": "792",
+    "ukrainian": "покладатися (на когось)",
+    "english": "rely",
+    "phrases": [
+      "You can always rely on me.",
+      "Don't rely on the weather here!",
+      "I rely on my phone for everything.",
+      "We can't rely on the bus to be on time.",
+      "She's a friend that you can rely on.",
+      "The team relies on its goalkeeper."
+    ]
+  },
+  {
+    "id": "794",
+    "ukrainian": "заперечувати; відмовлятися визнавати",
+    "english": "deny",
+    "phrases": [
+      "He denied it, but he had chocolate on his face!",
+      "She denies breaking the window.",
+      "I can't deny that it was fun.",
+      "Don't try to deny it. I saw you!",
+      "They denied everything.",
+      "He denied that he was scared."
+    ]
+  },
+  {
+    "id": "795",
+    "ukrainian": "згадувати; зазначати",
+    "english": "mention",
+    "phrases": [
+      "Did I mention that it's my birthday?",
+      "She mentioned you in her letter.",
+      "Nobody mentioned any homework!",
+      "Don't mention it to Dad. It's a surprise.",
+      "I forgot to mention that I don't eat fish.",
+      "Thank you! Don't mention it."
+    ]
+  },
+  {
+    "id": "796",
+    "ukrainian": "обговорювати",
+    "english": "discuss",
+    "phrases": [
+      "We need to discuss the plan for tomorrow.",
+      "Can we discuss this later?",
+      "We discussed the book in class.",
+      "There's nothing to discuss!",
+      "I'd like to discuss something with you.",
+      "They discussed it all evening but didn't decide anything."
+    ]
+  },
+  {
+    "id": "797",
+    "ukrainian": "переконувати",
+    "english": "convince",
+    "alternatives": [
+      "persuade"
+    ],
+    "phrases": [
+      "I finally convinced Dad to let me stay up late.",
+      "You haven't convinced me yet!",
+      "She convinced me to try the big slide.",
+      "How can I convince you?",
+      "He tried to convince us that he saw a ghost.",
+      "I'm not convinced that it's a good idea."
+    ]
+  },
+  {
+    "id": "798",
+    "ukrainian": "звичний; типовий",
+    "english": "usual",
+    "alternatives": [
+      "normal",
+      "common"
+    ],
+    "phrases": [
+      "I'll have my usual, please.",
+      "He was late, as usual.",
+      "The bus was more crowded than usual.",
+      "We met at the usual place.",
+      "I woke up earlier than usual today.",
+      "She wasn't her usual happy self."
+    ]
+  },
+  {
+    "id": "799",
+    "ukrainian": "незвичайний; нетиповий",
+    "english": "unusual",
+    "phrases": [
+      "That's an unusual name!",
+      "It's unusual for him to be so quiet.",
+      "I found an unusual shell on the beach.",
+      "Did you see anything unusual?",
+      "It's unusual to have snow in May.",
+      "My uncle has an unusual job. He tastes ice cream!"
+    ]
+  },
+  {
+    "id": "800",
+    "ukrainian": "приватний; особистий",
+    "english": "private",
+    "phrases": [
+      "Can we talk in private?",
+      "It's private! Don't read it!",
+      "This is a private beach.",
+      "She has private English lessons.",
+      "I'd like a private room, please.",
+      "My diary is private."
+    ]
+  },
+  {
+    "id": "801",
+    "ukrainian": "публічний; громадський",
+    "english": "public",
+    "phrases": [
+      "This garden is open to the public.",
+      "I don't like speaking in public.",
+      "Is there a public bathroom here?",
+      "It's cheaper to go by public transport.",
+      "Don't sing in public, Dad!",
+      "It's a public beach, so anyone can come."
+    ]
+  },
+  {
+    "id": "825",
+    "ukrainian": "скаржитися; нарікати",
+    "english": "complain",
+    "phrases": [
+      "He always complains when he has too much homework to do.",
+      "Stop complaining and help me!",
+      "Don't complain about the food before you've even tried it.",
+      "My little brother often complains when he has to go to bed early.",
+      "The students complained because the classroom was too hot.",
+      "I can't complain. Everything's great!"
+    ]
+  },
+  {
+    "id": "880",
+    "ukrainian": "представляти; знайомити",
+    "english": "introduce",
+    "phrases": [
+      "Let me introduce you to my friends.",
+      "Can you introduce me to your sister?",
+      "She introduced herself and sat down.",
+      "The teacher asked the new boy to introduce himself.",
+      "My cousin introduced me to this game.",
+      "Our teacher introduced a new game to help us learn English."
+    ]
+  },
+  {
+    "id": "912",
+    "ukrainian": "віддавати перевагу; більше любити",
+    "english": "prefer",
+    "phrases": [
+      "Which one do you prefer?",
+      "I prefer the blue one.",
+      "My brother prefers cats to dogs.",
+      "Would you prefer to sit inside?",
+      "I prefer walking to taking the bus.",
+      "I'd prefer to stay at home tonight."
+    ]
+  },
+  {
+    "id": "946",
+    "ukrainian": "змагання; конкурс",
+    "english": "competition",
+    "alternatives": [
+      "contest"
+    ],
+    "phrases": [
+      "I came third in the competition!",
+      "Who won the competition?",
+      "There's a drawing competition at school.",
+      "I'm nervous about the dance competition.",
+      "It isn't a competition!",
+      "We won a trip in a competition."
+    ]
+  },
+  {
+    "id": "950",
+    "ukrainian": "заохочувати; підбадьорювати",
+    "english": "encourage",
+    "phrases": [
+      "My parents encourage me to try new things.",
+      "The teacher encouraged us to ask questions when we didn't understand.",
+      "Her friends encouraged her to join the school football team.",
+      "My coach encourages me to keep practicing when something is difficult.",
+      "Don't laugh! It'll only encourage him.",
+      "My friends encouraged me to enter the competition."
+    ]
+  },
+  {
+    "id": "970",
+    "ukrainian": "колега",
+    "english": "colleague",
+    "alternatives": [
+      "coworker",
+      "co-worker"
+    ],
+    "british": [
+      "workmate"
+    ],
+    "phrases": [
+      "My mom is having lunch with a colleague.",
+      "Dad's colleagues gave him a funny cake.",
+      "She's a colleague, but she's also a friend.",
+      "One of my dad's colleagues has a parrot in the office!",
+      "My mom's colleague is picking her up today.",
+      "He gets on well with his colleagues."
+    ]
+  },
+  {
+    "id": "971",
+    "ukrainian": "компанія; фірма",
+    "english": "company",
+    "alternatives": [
+      "firm"
+    ],
+    "phrases": [
+      "What company does your dad work for?",
+      "The company makes toys.",
+      "My uncle has his own company.",
+      "A film company used our street!",
+      "The company sent us a new one for free.",
+      "My aunt started a small cleaning company."
+    ]
+  },
+  {
+    "id": "978",
+    "ukrainian": "доступний; наявний",
+    "english": "available",
+    "phrases": [
+      "Is this book available in the school library?",
+      "Is this available in blue?",
+      "The game is available for free online.",
+      "Sorry, there are no rooms available.",
+      "The doctor isn't available today.",
+      "Tickets are available at the door."
+    ]
+  },
+  {
+    "id": "1037",
+    "ukrainian": "втекти; вирватися",
+    "english": "escape",
+    "phrases": [
+      "The hamster escaped from its cage again!",
+      "They escaped through a secret tunnel.",
+      "Nobody has ever escaped from this prison.",
+      "We ran under a tree to escape the rain.",
+      "There's no escape! I'll find you!",
+      "The cat tried to escape from the vet."
+    ]
+  },
+  {
+    "id": "991",
+    "ukrainian": "дієслово",
+    "english": "verb",
+    "phrases": [
+      "\"Run\" is a verb.",
+      "What's the past form of this verb?",
+      "Every sentence needs a verb.",
+      "I always forget the irregular verbs.",
+      "Find all the verbs in the text.",
+      "Is \"sleep\" a verb or a noun?"
+    ]
+  },
+  {
+    "id": "992",
+    "ukrainian": "іменник",
+    "english": "noun",
+    "phrases": [
+      "\"Dog\" is a noun.",
+      "Is this word a noun?",
+      "In German, all nouns start with a capital letter.",
+      "\"Love\" can be a noun or a verb.",
+      "Can you find the noun in this sentence?",
+      "Can you think of a noun that starts with Z?"
+    ]
+  },
+  {
+    "id": "994",
+    "ukrainian": "вступ; введення; знайомство",
+    "english": "introduction",
+    "phrases": [
+      "I skipped the introduction.",
+      "The introduction is longer than the story!",
+      "She gave a short introduction before the film.",
+      "Write an introduction for your project.",
+      "After a quick introduction, we started the game.",
+      "He needs no introduction!"
+    ]
+  },
+  {
+    "id": "995",
+    "ukrainian": "розділ",
+    "english": "chapter",
+    "phrases": [
+      "I read the first chapter last night.",
+      "Just one more chapter, please!",
+      "The last chapter made me cry.",
+      "Every chapter has a funny title.",
+      "The book has thirty short chapters.",
+      "Read chapter two for Monday."
+    ]
+  },
+  {
+    "id": "1005",
+    "ukrainian": "зручний; комфортний",
+    "english": "comfortable",
+    "alternatives": [
+      "comfy"
+    ],
+    "phrases": [
+      "This couch is so comfortable!",
+      "Are you comfortable there?",
+      "I can't get comfortable in this bed.",
+      "The hotel room was clean and comfortable.",
+      "Make yourself comfortable.",
+      "These boots aren't very comfortable."
+    ]
+  },
+  {
+    "id": "1004",
+    "ukrainian": "впевнений (без сумнівів); певний",
+    "english": "certain",
+    "phrases": [
+      "Are you certain?",
+      "I'm certain I locked the door.",
+      "I'm not certain, but I think it's Tuesday.",
+      "One thing is certain: we're late!",
+      "I only like certain kinds of cheese.",
+      "The shop is only open on certain days."
+    ]
+  },
+  {
+    "id": "692",
+    "ukrainian": "заробляти",
+    "english": "earn",
+    "phrases": [
+      "How much does a pilot earn?",
+      "I earned ten euros by washing the car.",
+      "He doesn't earn much, but he likes his job.",
+      "You've earned a rest!",
+      "My sister earns money by babysitting.",
+      "You earn a point for every right answer."
+    ]
+  },
+  {
+    "id": "1014",
+    "ukrainian": "порада",
+    "english": "advice",
+    "alternatives": [
+      "tip"
+    ],
+    "phrases": [
+      "I need some advice.",
+      "Thanks for the advice!",
+      "Take my advice and bring a coat.",
+      "His advice helped me make a decision.",
+      "He never listens to my advice.",
+      "Let me give you a piece of advice."
+    ]
+  },
+  {
+    "id": "1015",
+    "ukrainian": "можливість",
+    "english": "opportunity",
+    "alternatives": [
+      "chance"
+    ],
+    "phrases": [
+      "Don't miss this opportunity!",
+      "It's a great opportunity to make new friends.",
+      "I never had the opportunity to thank her.",
+      "We had the opportunity to meet a real astronaut.",
+      "You'll get another opportunity.",
+      "Our dog never misses an opportunity to steal food!"
+    ]
+  },
+  {
+    "id": "1016",
+    "ukrainian": "стосунки; взаємини",
+    "english": "relationship",
+    "phrases": [
+      "I have a great relationship with my sister.",
+      "They're not in a relationship. They're just friends.",
+      "What's your relationship with your cousins like?",
+      "Their relationship isn't very good at the moment.",
+      "It takes time to build a good relationship.",
+      "I've got a special relationship with my grandma."
+    ]
+  },
+  {
+    "id": "1017",
+    "ukrainian": "ситуація; становище",
+    "english": "situation",
+    "phrases": [
+      "What would you do in this situation?",
+      "It was a really funny situation.",
+      "We were in a difficult situation.",
+      "I've been in the same situation.",
+      "Stay calm in any situation.",
+      "The situation got worse when it started to rain."
+    ]
+  },
+  {
+    "id": "1019",
+    "ukrainian": "неприємність; клопіт",
+    "english": "trouble",
+    "alternatives": [
+      "problem"
+    ],
+    "phrases": [
+      "You're in big trouble!",
+      "I don't want to get into trouble.",
+      "I had trouble sleeping last night.",
+      "The trouble is, I don't have any money.",
+      "Sorry to give you so much trouble.",
+      "My little brother is always getting into trouble."
+    ]
+  },
+  {
+    "id": "1020",
+    "ukrainian": "перевага",
+    "english": "advantage",
+    "phrases": [
+      "Being tall is an advantage in basketball.",
+      "The other team had an advantage because they were older.",
+      "What are the advantages of living in a village?",
+      "One big advantage is that it's free.",
+      "We took advantage of the sun and went out.",
+      "There are advantages to being the youngest!"
+    ]
+  },
+  {
+    "id": "1021",
+    "ukrainian": "виклик; складне завдання",
+    "english": "challenge",
+    "phrases": [
+      "Learning a new language is a challenge.",
+      "It's a challenge to get up at six.",
+      "Are you ready for a challenge?",
+      "I challenge you to a race!",
+      "That was a real challenge, but we did it.",
+      "The hardest challenge was the last one."
+    ]
+  },
+  {
+    "id": "1025",
+    "ukrainian": "особливо",
+    "english": "especially",
+    "phrases": [
+      "I love fruit, especially mangoes.",
+      "It's always busy, especially on Saturdays.",
+      "I made this especially for you.",
+      "I don't like getting up, especially in winter.",
+      "I wasn't especially hungry.",
+      "I miss everyone, especially my dog."
+    ]
+  },
+  {
+    "id": "1033",
+    "ukrainian": "зразок; пробник",
+    "english": "sample",
+    "phrases": [
+      "They were giving out free samples of cheese!",
+      "Can I try a sample?",
+      "Here's a sample of my work.",
+      "We looked at some water samples in science.",
+      "I got a free sample of this shampoo.",
+      "The teacher showed us a sample test."
+    ]
+  },
+  {
+    "id": "1034",
+    "ukrainian": "тиск (фізичний або психологічний)",
+    "english": "pressure",
+    "phrases": [
+      "There's a lot of pressure before the exams.",
+      "Don't worry, no pressure!",
+      "I don't play well under pressure.",
+      "Check the pressure in your bike tires.",
+      "My grandpa has high blood pressure.",
+      "My parents never put pressure on me."
+    ]
+  },
+  {
+    "id": "1036",
+    "ukrainian": "марнувати; витрачати даремно; відходи",
+    "english": "waste",
+    "phrases": [
+      "Don't waste your time on that game.",
+      "Turn off the faucet! You're wasting water.",
+      "That was a waste of money!",
+      "It's a shame to waste all this food.",
+      "Don't waste your chance to learn something new.",
+      "We made robots from plastic waste.",
+      "Let's not waste any more time.",
+      "Stop wasting paper!"
+    ]
+  },
+  {
+    "id": "1113",
+    "ukrainian": "навпроти; протилежний",
+    "english": "opposite",
+    "phrases": [
+      "The bank is opposite the station.",
+      "We sat opposite each other.",
+      "\"Hot\" is the opposite of \"cold\".",
+      "They went in the opposite direction.",
+      "There's a park opposite our school.",
+      "She's quiet, and her sister is the opposite."
+    ]
+  },
+  {
+    "id": "1146",
+    "ukrainian": "не скласти; зазнати невдачі",
+    "english": "fail",
+    "phrases": [
+      "I failed my math test.",
+      "What if I fail?",
+      "He failed twice, but then he passed.",
+      "Don't worry if you fail the first time.",
+      "Our plan failed because of the rain.",
+      "She never fails to make me laugh."
+    ]
+  }
+]

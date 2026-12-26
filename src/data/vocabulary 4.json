@@ -1,0 +1,680 @@
+[
+  {
+    "id": "58",
+    "ukrainian": "понеділок",
+    "english": "Monday",
+    "phrases": [
+      "I hate getting up early on Monday after the weekend.",
+      "We've got a math test on Monday, so I have to study.",
+      "The museum is closed on Monday, so let's go on Tuesday.",
+      "I have a piano lesson every Monday after school.",
+      "See you on Monday! Have a great weekend!",
+      "On Monday morning everyone was talking about the match."
+    ]
+  },
+  {
+    "id": "59",
+    "ukrainian": "вівторок",
+    "english": "Tuesday",
+    "phrases": [
+      "I can't come on Tuesday because I have swimming.",
+      "We have two hours of art on Tuesday, which is great.",
+      "My tooth hurts, so I'm going to the dentist on Tuesday.",
+      "The library is open until seven on Tuesday.",
+      "It's only Tuesday, and I'm already tired!",
+      "On Tuesday we always have fish for dinner."
+    ]
+  },
+  {
+    "id": "60",
+    "ukrainian": "середа",
+    "english": "Wednesday",
+    "phrases": [
+      "We're going on a school trip next Wednesday.",
+      "On Wednesday we finish school early, so I go to my friend's house.",
+      "Wednesday comes after Tuesday.",
+      "Can you give the book back to me by Wednesday?",
+      "I was ill on Wednesday and missed the English test.",
+      "Wednesday is the middle of the week, so the weekend isn't far away!"
+    ]
+  },
+  {
+    "id": "61",
+    "ukrainian": "четвер",
+    "english": "Thursday",
+    "phrases": [
+      "My grandma comes for dinner every Thursday and brings us cake.",
+      "The match was on Thursday, but they moved it to Friday.",
+      "Don't forget your sneakers. We have PE on Thursday.",
+      "It's Dad's birthday on Thursday, and I still haven't got him a present!",
+      "We're going to the cinema on Thursday evening.",
+      "We went to the theater with our class last Thursday."
+    ]
+  },
+  {
+    "id": "62",
+    "ukrainian": "п'ятниця",
+    "english": "Friday",
+    "phrases": [
+      "We always order pizza on Friday night and watch a film.",
+      "Thank goodness it's Friday! I need a rest.",
+      "On Friday I can stay up late because there's no school the next day.",
+      "Bring your project to school by Friday, please.",
+      "We're leaving on Friday straight after school.",
+      "I'm having a sleepover at my friend's house on Friday."
+    ]
+  },
+  {
+    "id": "63",
+    "ukrainian": "субота",
+    "english": "Saturday",
+    "phrases": [
+      "We usually clean the house on Saturday morning.",
+      "On Saturday I go swimming with my dad.",
+      "What are you doing on Saturday? Do you want to come over?",
+      "I slept until ten on Saturday because I was so tired.",
+      "The shops are really busy on Saturday afternoon.",
+      "We played football on Saturday and lost five to one."
+    ]
+  },
+  {
+    "id": "64",
+    "ukrainian": "неділя",
+    "english": "Sunday",
+    "phrases": [
+      "On Sunday we stay in our pajamas until lunchtime.",
+      "We have a big family lunch every Sunday.",
+      "I left all my homework until Sunday evening again.",
+      "There's no school on Sunday, so nobody wakes me up.",
+      "We went for a long walk in the forest on Sunday.",
+      "My dad makes pancakes for everyone on Sunday morning."
+    ]
+  },
+  {
+    "id": "1065",
+    "ukrainian": "одинадцять",
+    "english": "eleven",
+    "phrases": [
+      "I'll be eleven in March.",
+      "I have eleven stickers, and I need one more.",
+      "The movie finishes at eleven.",
+      "Only eleven people came.",
+      "We live at number eleven.",
+      "It's already eleven o'clock!"
+    ]
+  },
+  {
+    "id": "1066",
+    "ukrainian": "дванадцять",
+    "english": "twelve",
+    "phrases": [
+      "There are twelve months in a year.",
+      "We have lunch at twelve.",
+      "A box of twelve eggs, please.",
+      "My sister is twelve.",
+      "The clock struck twelve.",
+      "I counted twelve cats in that yard!"
+    ]
+  },
+  {
+    "id": "1067",
+    "ukrainian": "тринадцять",
+    "english": "thirteen",
+    "phrases": [
+      "My cousin turned thirteen last week.",
+      "Some people think thirteen is unlucky.",
+      "Our hotel has no room thirteen.",
+      "It's thirteen degrees outside.",
+      "There are only thirteen pages left.",
+      "I got thirteen out of fifteen."
+    ]
+  },
+  {
+    "id": "1068",
+    "ukrainian": "чотирнадцять",
+    "english": "fourteen",
+    "phrases": [
+      "You have to be fourteen to join.",
+      "We leave in fourteen days.",
+      "My brother is fourteen.",
+      "The trip took fourteen hours.",
+      "She has fourteen fish!",
+      "Turn to page fourteen."
+    ]
+  },
+  {
+    "id": "1069",
+    "ukrainian": "п'ятнадцять",
+    "english": "fifteen",
+    "phrases": [
+      "I'll be ready in fifteen minutes.",
+      "He's fifteen, but he looks older.",
+      "There were fifteen of us in the van.",
+      "It costs fifteen euros.",
+      "The bus comes every fifteen minutes.",
+      "We need fifteen more chairs."
+    ]
+  },
+  {
+    "id": "1070",
+    "ukrainian": "шістнадцять",
+    "english": "sixteen",
+    "phrases": [
+      "My babysitter is sixteen.",
+      "You can't drive until you're sixteen.",
+      "The next game is on May sixteenth.",
+      "There are sixteen teams this year.",
+      "Cut the pizza into sixteen pieces.",
+      "She left home at sixteen."
+    ]
+  },
+  {
+    "id": "1071",
+    "ukrainian": "сімнадцять",
+    "english": "seventeen",
+    "phrases": [
+      "My sister has just turned seventeen.",
+      "It's seventeen minutes past five.",
+      "Seventeen students were sick today.",
+      "We waited for seventeen minutes.",
+      "The bus number is seventeen.",
+      "He won when he was only seventeen."
+    ]
+  },
+  {
+    "id": "1072",
+    "ukrainian": "вісімнадцять",
+    "english": "eighteen",
+    "phrases": [
+      "You can vote when you're eighteen.",
+      "The oldest cat here is eighteen!",
+      "There are eighteen kids in my class.",
+      "It takes eighteen hours by train.",
+      "My cousin will be eighteen soon.",
+      "We live on the eighteenth floor."
+    ]
+  },
+  {
+    "id": "1073",
+    "ukrainian": "дев'ятнадцять",
+    "english": "nineteen",
+    "phrases": [
+      "My uncle moved here when he was nineteen.",
+      "I got nineteen points out of twenty.",
+      "There are nineteen steps to our door.",
+      "She's nineteen and studies in Kyiv.",
+      "Only nineteen tickets are left.",
+      "The shirt costs nineteen dollars."
+    ]
+  },
+  {
+    "id": "1074",
+    "ukrainian": "двадцять",
+    "english": "twenty",
+    "phrases": [
+      "Can you lend me twenty dollars?",
+      "We've lived here for twenty years.",
+      "There are twenty people in line!",
+      "I'll call you back in twenty minutes.",
+      "She can do twenty push-ups.",
+      "My teacher has read this book twenty times."
+    ]
+  },
+  {
+    "id": "1075",
+    "ukrainian": "тридцять",
+    "english": "thirty",
+    "phrases": [
+      "My mom is thirty-five.",
+      "April has thirty days.",
+      "It's thirty degrees today!",
+      "We have a thirty-minute break.",
+      "There are thirty students in each class.",
+      "I'll give you thirty seconds."
+    ]
+  },
+  {
+    "id": "1076",
+    "ukrainian": "п'ятдесят",
+    "english": "fifty",
+    "phrases": [
+      "There are fifty states in the USA.",
+      "I found fifty cents under the sofa.",
+      "My grandpa has fifty hats.",
+      "Fifty people came to the party.",
+      "This car is over fifty years old.",
+      "I've told you fifty times!"
+    ]
+  },
+  {
+    "id": "921",
+    "ukrainian": "сто",
+    "english": "hundred",
+    "alternatives": [
+      "one hundred",
+      "a hundred"
+    ],
+    "phrases": [
+      "I've told you a hundred times!",
+      "My great-grandma is nearly a hundred.",
+      "Can you count to a hundred in English?",
+      "It costs a hundred euros!",
+      "There were about a hundred people in line.",
+      "The tree is hundreds of years old."
+    ]
+  },
+  {
+    "id": "214",
+    "ukrainian": "день (доба; не ніч)",
+    "english": "day",
+    "phrases": [
+      "Have a nice day at school!",
+      "How was your day at school?",
+      "It was the best day of my life!",
+      "One day I'm going to visit Australia.",
+      "We went home the day after the party.",
+      "It rained all day, so we played board games."
+    ]
+  },
+  {
+    "id": "215",
+    "ukrainian": "ніч",
+    "english": "night",
+    "phrases": [
+      "I couldn't sleep last night because it was too hot.",
+      "I had a strange dream last night.",
+      "The dog next door barked all night.",
+      "My mom works at night and sleeps during the day.",
+      "We could hear strange noises at night.",
+      "Good night! Sleep well."
+    ]
+  },
+  {
+    "id": "519",
+    "ukrainian": "ранок",
+    "english": "morning",
+    "phrases": [
+      "Good morning! Did you sleep well?",
+      "I'm always hungry in the morning.",
+      "We left early in the morning, when it was still dark.",
+      "I don't like talking to anyone in the morning.",
+      "I took a shower this morning, so my hair's still wet.",
+      "See you tomorrow morning at eight!"
+    ]
+  },
+  {
+    "id": "520",
+    "ukrainian": "вечір",
+    "english": "evening",
+    "phrases": [
+      "What are you doing this evening?",
+      "Good evening, ladies and gentlemen!",
+      "We usually watch something together in the evening.",
+      "It gets cold in the evening, so bring a jacket.",
+      "We spent the whole evening playing cards.",
+      "I called her yesterday evening, but she was out."
+    ]
+  },
+  {
+    "id": "273",
+    "ukrainian": "тиждень",
+    "english": "week",
+    "phrases": [
+      "I've been ill all week.",
+      "Last week I lost my keys, and this week I lost my phone!",
+      "I have guitar lessons twice a week.",
+      "See you next week!",
+      "It's only a week until my birthday!",
+      "We stayed at my aunt's for two weeks."
+    ]
+  },
+  {
+    "id": "274",
+    "ukrainian": "рік",
+    "english": "year",
+    "phrases": [
+      "I started this school a year ago.",
+      "Happy New Year!",
+      "My sister is a year younger than me.",
+      "This year I want to learn to skate.",
+      "It was the best year of my life.",
+      "They go to the same place every year."
+    ]
+  },
+  {
+    "id": "213",
+    "ukrainian": "час",
+    "english": "time",
+    "phrases": [
+      "I don't have time to eat breakfast today.",
+      "Time goes so slowly when you're bored!",
+      "What time is it? My phone is dead.",
+      "We had a great time at the water park.",
+      "It's time to go. Get your coat!",
+      "I've seen that film four times."
+    ]
+  },
+  {
+    "id": "296",
+    "ukrainian": "день народження",
+    "english": "birthday",
+    "phrases": [
+      "Happy birthday! Make a wish!",
+      "I forgot my dad's birthday, and I feel terrible.",
+      "What did you get for your birthday?",
+      "My birthday is on a Saturday this year.",
+      "Are you having a party for your birthday?",
+      "I share a birthday with my cousin."
+    ]
+  },
+  {
+    "id": "1062",
+    "ukrainian": "бабуся",
+    "english": "grandmother",
+    "alternatives": [
+      "grandma",
+      "granny"
+    ],
+    "british": [
+      "gran",
+      "nan"
+    ],
+    "phrases": [
+      "My grandmother makes the best soup.",
+      "Her grandmother lives in the next village.",
+      "My grandmother taught me this game.",
+      "I call my grandmother every Sunday.",
+      "His grandmother is nearly ninety.",
+      "We're staying with my grandmother this summer."
+    ]
+  },
+  {
+    "id": "1063",
+    "ukrainian": "дідусь",
+    "english": "grandfather",
+    "alternatives": [
+      "grandpa",
+      "granddad"
+    ],
+    "british": [
+      "grandad"
+    ],
+    "phrases": [
+      "My grandfather was a sailor.",
+      "My grandfather knows a lot about birds.",
+      "My grandfather has lots of stories about the sea.",
+      "My grandfather never goes out without his hat.",
+      "Her grandfather built this house.",
+      "I play chess with my grandfather."
+    ]
+  },
+  {
+    "id": "203",
+    "ukrainian": "син",
+    "english": "son",
+    "phrases": [
+      "Their son goes to the same school as me.",
+      "Her son is taller than her now.",
+      "He taught his son to swim last summer.",
+      "They named their son after his grandfather.",
+      "The older son moved abroad, but the younger one stayed.",
+      "Our neighbor's son plays the drums at night!"
+    ]
+  },
+  {
+    "id": "142",
+    "ukrainian": "дочка",
+    "english": "daughter",
+    "phrases": [
+      "Their daughter is five years old.",
+      "They called their daughter Emma after her grandmother.",
+      "My aunt's daughter goes to the same school as me.",
+      "Her daughter is a doctor in a big hospital.",
+      "He taught his daughter to ride a bike.",
+      "They have one daughter and two sons."
+    ]
+  },
+  {
+    "id": "206",
+    "ukrainian": "чоловік (стать)",
+    "english": "man",
+    "phrases": [
+      "A man stopped us and asked for directions.",
+      "The man at the ticket desk was really helpful.",
+      "The man in the black coat is my uncle.",
+      "An old man was feeding the birds in the park.",
+      "There's a man at the door. Do you know him?",
+      "The man next to me on the bus was snoring."
+    ]
+  },
+  {
+    "id": "207",
+    "ukrainian": "жінка",
+    "english": "woman",
+    "phrases": [
+      "A woman on the train gave me her seat.",
+      "The woman in this photo is my great-grandmother.",
+      "A woman found my phone and called my mom.",
+      "Who's that woman talking to our teacher?",
+      "The woman at the market gave us an extra apple.",
+      "She was the first woman to fly across the ocean alone."
+    ]
+  },
+  {
+    "id": "830",
+    "ukrainian": "мити",
+    "english": "wash",
+    "phrases": [
+      "Go and wash your hands.",
+      "I have to wash my hair tonight.",
+      "You wash, and I'll dry.",
+      "We washed the dog in the garden.",
+      "This T-shirt needs washing.",
+      "Have you washed these apples?"
+    ]
+  },
+  {
+    "id": "85",
+    "ukrainian": "нуль",
+    "english": "zero",
+    "british": [
+      "nought"
+    ],
+    "phrases": [
+      "The temperature is zero degrees today.",
+      "Our team lost the game three to zero.",
+      "Five minus five is zero.",
+      "My phone number ends with a zero.",
+      "It's ten degrees below zero outside.",
+      "One hundred has two zeros, and ten has one zero."
+    ]
+  },
+  {
+    "id": "230",
+    "ukrainian": "знати",
+    "english": "know",
+    "phrases": [
+      "I don't know what to wear to the party.",
+      "Do you know that girl over there?",
+      "I know a really good place for pizza.",
+      "Do you know where my book is?",
+      "He knows how to fix bikes.",
+      "How do you know my name?"
+    ]
+  },
+  {
+    "id": "1051",
+    "ukrainian": "сказати",
+    "english": "say",
+    "phrases": [
+      "What did you say?",
+      "Say hi to your mom for me.",
+      "She didn't say where she was going.",
+      "How do you say \"thank you\" in Japanese?",
+      "She said she was sorry.",
+      "The sign says it opens at ten."
+    ]
+  },
+  {
+    "id": "32",
+    "ukrainian": "ходити пішки; гуляти",
+    "english": "walk",
+    "phrases": [
+      "I missed the bus, so I had to walk home.",
+      "I walk to school every morning.",
+      "Let's walk along the beach after dinner.",
+      "It takes ten minutes to walk to the station.",
+      "My cousin's baby has just learned to walk.",
+      "It's too far to walk. Let's take the bus."
+    ]
+  },
+  {
+    "id": "33",
+    "ukrainian": "стрибати",
+    "english": "jump",
+    "phrases": [
+      "Kangaroos can jump very far.",
+      "The children like to jump on the bed.",
+      "How high can you jump?",
+      "The cat can jump onto the table.",
+      "My little sister loves to jump in puddles.",
+      "Don't jump into the water here because it isn't deep."
+    ]
+  },
+  {
+    "id": "34",
+    "ukrainian": "плавати",
+    "english": "swim",
+    "phrases": [
+      "I swim in the pool twice a week.",
+      "You can't go out in the boat if you can't swim.",
+      "Fish swim in the river near our house.",
+      "I learned to swim when I was six.",
+      "Can you swim, or do you need help?",
+      "The water was so cold that nobody wanted to swim."
+    ]
+  },
+  {
+    "id": "43",
+    "ukrainian": "танцювати",
+    "english": "dance",
+    "phrases": [
+      "Everyone started to dance when they played that song.",
+      "I can't dance, but I don't care. It's fun!",
+      "My sister dances twice a week after school.",
+      "My grandparents still love to dance together.",
+      "Come and dance with us!",
+      "We danced all evening at my cousin's wedding."
+    ]
+  },
+  {
+    "id": "145",
+    "ukrainian": "співати",
+    "english": "sing",
+    "phrases": [
+      "My dad always sings in the shower, and he's terrible!",
+      "Do you know the words? Come on, sing with us!",
+      "We sang \"Happy Birthday\" to our teacher this morning.",
+      "She was too shy to sing in front of the class.",
+      "I can hear someone singing in the flat upstairs.",
+      "My grandma used to sing to me when I was little."
+    ]
+  },
+  {
+    "id": "619",
+    "ukrainian": "починати",
+    "english": "start",
+    "alternatives": [
+      "begin"
+    ],
+    "phrases": [
+      "When does the film start?",
+      "Let's start!",
+      "It started to snow this morning.",
+      "Who's going to start?",
+      "She started crying, so I hugged her.",
+      "I'm starting a new school in September."
+    ]
+  },
+  {
+    "id": "620",
+    "ukrainian": "закінчувати",
+    "english": "finish",
+    "alternatives": [
+      "end"
+    ],
+    "phrases": [
+      "Have you finished?",
+      "Wait, I haven't finished my juice!",
+      "School finishes early today.",
+      "I finished the whole puzzle in one evening.",
+      "Who finished first?",
+      "Finish your homework, and then you can play."
+    ]
+  },
+  {
+    "id": "313",
+    "ukrainian": "завтра",
+    "english": "tomorrow",
+    "phrases": [
+      "See you tomorrow!",
+      "Can we do it tomorrow? I'm really tired.",
+      "I have a dentist appointment tomorrow.",
+      "What are you doing tomorrow after school?",
+      "Tomorrow is Saturday, so I can sleep late!",
+      "Is it going to rain tomorrow?"
+    ]
+  },
+  {
+    "id": "312",
+    "ukrainian": "вчора",
+    "english": "yesterday",
+    "phrases": [
+      "I called you yesterday, but you didn't answer.",
+      "It was much warmer yesterday.",
+      "What did you do yesterday?",
+      "Yesterday I found a wallet on the street.",
+      "We only got back from our trip yesterday.",
+      "I was ill yesterday, so I stayed in bed."
+    ]
+  },
+  {
+    "id": "804",
+    "ukrainian": "коли",
+    "english": "when",
+    "phrases": [
+      "When does it start?",
+      "When I was little, I was scared of clowns.",
+      "Tell me when you're ready.",
+      "Do you know when the shop closes?",
+      "I was asleep when you called.",
+      "When are we going to eat?"
+    ]
+  },
+  {
+    "id": "23",
+    "ukrainian": "молодий",
+    "english": "young",
+    "phrases": [
+      "My aunt is only twenty, so she's very young.",
+      "My mom was very young when she met my dad.",
+      "The young man helped my grandmother carry her bag.",
+      "You're too young to drive a car.",
+      "Many young people like this music.",
+      "A young dog is called a puppy."
+    ]
+  },
+  {
+    "id": "476",
+    "ukrainian": "після (потім, згодом, по завершенні)",
+    "english": "after",
+    "phrases": [
+      "What shall we do after lunch?",
+      "After you!",
+      "I was really tired after the match.",
+      "We can watch a film after dinner.",
+      "The dog ran after the ball.",
+      "It's ten minutes after nine."
+    ]
+  }
+]

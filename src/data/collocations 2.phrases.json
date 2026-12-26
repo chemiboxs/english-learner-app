@@ -1,0 +1,359 @@
+[
+  {
+    "id": "2325",
+    "ukrainian": "поставити запитання",
+    "english": "ask a question",
+    "phrases": [
+      "Can I ask a question?",
+      "Don't be shy, ask a question!",
+      "She asked a question, but nobody answered.",
+      "Raise your hand if you want to ask a question.",
+      "That's a good time to ask a question.",
+      "May I ask a silly question?"
+    ]
+  },
+  {
+    "id": "2324",
+    "ukrainian": "відповісти на запитання",
+    "english": "answer a question",
+    "phrases": [
+      "Can you answer a question for me?",
+      "Nobody could answer the question.",
+      "Answer the question, please.",
+      "He always answers a question with another question!",
+      "I didn't know how to answer the question.",
+      "You get one point when you answer a question."
+    ]
+  },
+  {
+    "id": "2412",
+    "ukrainian": "підняти руку",
+    "english": "raise your hand",
+    "alternatives": [
+      "put your hand up",
+      "put up your hand"
+    ],
+    "phrases": [
+      "Raise your hand if you want to go first.",
+      "Don't shout. Raise your hand!",
+      "I raised my hand, but the teacher didn't see me.",
+      "Raise your hand if you like ice cream!",
+      "You have to raise your hand in class.",
+      "Who wants to play? Raise your hand!"
+    ]
+  },
+  {
+    "id": "2207",
+    "ukrainian": "бути уважним, звертати увагу",
+    "english": "pay attention",
+    "phrases": [
+      "Pay attention, this is important!",
+      "Please pay attention in class.",
+      "I wasn't paying attention. What did she say?",
+      "Don't pay attention to him, he's just joking.",
+      "You have to pay attention when you cross the street.",
+      "The dog never pays attention to me!"
+    ]
+  },
+  {
+    "id": "2197",
+    "ukrainian": "сісти, зайняти місце",
+    "english": "take a seat",
+    "alternatives": [
+      "have a seat"
+    ],
+    "phrases": [
+      "Please take a seat.",
+      "Come in and take a seat.",
+      "Take a seat, the movie is starting!",
+      "He took a seat next to the window.",
+      "You can take a seat anywhere you like.",
+      "Take a seat, the doctor will see you soon."
+    ]
+  },
+  {
+    "id": "2198",
+    "ukrainian": "робити нотатки, записувати",
+    "english": "take notes",
+    "alternatives": [
+      "make notes"
+    ],
+    "phrases": [
+      "Did you take notes?",
+      "You should take notes during the lesson.",
+      "I didn't take notes, can I see yours?",
+      "She takes notes in a pink notebook.",
+      "Listen carefully and take notes.",
+      "The detective took notes and asked more questions."
+    ]
+  },
+  {
+    "id": "2413",
+    "ukrainian": "писати тест (перевірку знань)",
+    "english": "take a test",
+    "alternatives": [
+      "do a test"
+    ],
+    "phrases": [
+      "We have to take a test tomorrow.",
+      "I was sick, so I'll take the test on Friday.",
+      "Are you ready to take a test?",
+      "I took a test in English today.",
+      "You can't use your phone when you take a test.",
+      "Nobody likes to take a test on Monday!"
+    ]
+  },
+  {
+    "id": "2414",
+    "ukrainian": "успішно скласти тест",
+    "english": "pass a test",
+    "phrases": [
+      "If you study, you'll pass the test.",
+      "I passed the test!",
+      "It feels great to pass a test!",
+      "You need ten points to pass the test.",
+      "She didn't pass her driving test.",
+      "I never thought I'd pass a test in math!"
+    ]
+  },
+  {
+    "id": "2415",
+    "ukrainian": "провалити тест",
+    "english": "fail a test",
+    "phrases": [
+      "I don't want to fail the test.",
+      "He failed the test because he didn't study.",
+      "Everyone can fail a test sometimes.",
+      "It's not the end of the world if you fail a test.",
+      "Did you really fail the test?",
+      "I failed a test, but I can take it again."
+    ]
+  },
+  {
+    "id": "2416",
+    "ukrainian": "отримати гарну оцінку",
+    "english": "get a good grade",
+    "british": [
+      "get a good mark"
+    ],
+    "phrases": [
+      "I got a good grade in science!",
+      "Did you get a good grade?",
+      "You have to work hard to get a good grade.",
+      "She always gets good grades.",
+      "I want to get a good grade on this project.",
+      "Mom was happy when I got a good grade."
+    ]
+  },
+  {
+    "id": "2417",
+    "ukrainian": "старанно вчитися",
+    "english": "study hard",
+    "alternatives": [
+      "work hard"
+    ],
+    "phrases": [
+      "You have to study hard for this test.",
+      "She studied hard and got the best grade.",
+      "If you study hard, you can do it.",
+      "I'll study hard next week, I promise!",
+      "My sister wants to be a doctor, so she studies hard.",
+      "We studied hard all weekend."
+    ]
+  },
+  {
+    "id": "2183",
+    "ukrainian": "старатися з усіх сил, робити все можливе",
+    "english": "do your best",
+    "alternatives": [
+      "try your best"
+    ],
+    "phrases": [
+      "Just do your best!",
+      "I'll do my best.",
+      "You did your best, and that's what matters.",
+      "Do your best and don't worry.",
+      "We lost, but we did our best.",
+      "Always do your best, even when it's hard."
+    ]
+  },
+  {
+    "id": "2172",
+    "ukrainian": "зробити помилку",
+    "english": "make a mistake",
+    "phrases": [
+      "Everybody makes mistakes.",
+      "Sorry, I made a mistake.",
+      "Don't be afraid to make a mistake.",
+      "If you make a mistake, just try again.",
+      "Did I make a mistake here?",
+      "You only made one mistake!"
+    ]
+  },
+  {
+    "id": "2174",
+    "ukrainian": "робити успіхи, просуватися вперед",
+    "english": "make progress",
+    "phrases": [
+      "You're making great progress!",
+      "I practice every day, but I don't make progress.",
+      "It takes time to make progress.",
+      "Your English is much better. You've made progress!",
+      "We can't make progress if nobody helps.",
+      "How do you make progress so fast?"
+    ]
+  },
+  {
+    "id": "2418",
+    "ukrainian": "мати сенс, бути логічним",
+    "english": "make sense",
+    "phrases": [
+      "That doesn't make sense!",
+      "Does this sentence make sense?",
+      "Now it makes sense!",
+      "Your story doesn't make any sense.",
+      "It makes sense to take an umbrella.",
+      "Read it again and see if it makes sense."
+    ]
+  },
+  {
+    "id": "2180",
+    "ukrainian": "переконатися, впевнитися",
+    "english": "make sure",
+    "phrases": [
+      "Make sure the door is locked.",
+      "Make sure you bring a jacket.",
+      "I checked twice to make sure.",
+      "Can you make sure the cat is inside?",
+      "Make sure nobody sees you!",
+      "I just wanted to make sure you're okay."
+    ]
+  },
+  {
+    "id": "2339",
+    "ukrainian": "читати книжку",
+    "english": "read a book",
+    "phrases": [
+      "I read a book on the train.",
+      "Do you want to read a book with me?",
+      "Turn off the TV and read a book.",
+      "She's reading a book about dragons.",
+      "Dad reads a book to us every night.",
+      "It's raining, so I'll stay home and read a book."
+    ]
+  },
+  {
+    "id": "2333",
+    "ukrainian": "говорити англійською",
+    "english": "speak English",
+    "phrases": [
+      "Do you speak English?",
+      "I speak English a little.",
+      "We only speak English in this class.",
+      "Can your parents speak English?",
+      "She speaks English really well.",
+      "I want to speak English like you."
+    ]
+  },
+  {
+    "id": "2347",
+    "ukrainian": "вивчати мову",
+    "english": "learn a language",
+    "phrases": [
+      "It takes time to learn a language.",
+      "Songs can help you learn a language.",
+      "I want to learn a new language.",
+      "What's the best way to learn a language?",
+      "My grandma is learning a language at seventy!",
+      "You can learn a language by watching cartoons."
+    ]
+  },
+  {
+    "id": "2321",
+    "ukrainian": "розв'язати проблему",
+    "english": "solve a problem",
+    "alternatives": [
+      "fix a problem"
+    ],
+    "phrases": [
+      "We need to solve this problem.",
+      "Two heads can solve a problem better than one.",
+      "I know how to solve the problem!",
+      "Crying won't solve the problem.",
+      "She solved the problem in one minute.",
+      "Can you help me solve a problem?"
+    ]
+  },
+  {
+    "id": "2419",
+    "ukrainian": "знайти рішення, вихід",
+    "english": "find a solution",
+    "phrases": [
+      "Don't worry, we'll find a solution.",
+      "Let's find a solution together.",
+      "We have to find a solution before Friday.",
+      "Nobody could find a solution.",
+      "We've found a solution!",
+      "If you stay calm, you'll find a solution."
+    ]
+  },
+  {
+    "id": "2420",
+    "ukrainian": "дотримуватися правил",
+    "english": "follow the rules",
+    "phrases": [
+      "You have to follow the rules.",
+      "If you don't follow the rules, you can't play.",
+      "Everyone should follow the rules.",
+      "Why do we have to follow the rules?",
+      "He never follows the rules!",
+      "It's a fair game if we all follow the rules."
+    ]
+  },
+  {
+    "id": "2253",
+    "ukrainian": "порушувати правила",
+    "english": "break the rules",
+    "phrases": [
+      "Don't break the rules!",
+      "What happens if I break the rules?",
+      "He got in trouble because he broke the rules.",
+      "You can't break the rules just because you're losing.",
+      "We're not going to break the rules, are we?",
+      "She never breaks the rules."
+    ]
+  },
+  {
+    "id": "2421",
+    "ukrainian": "виконувати інструкції",
+    "english": "follow instructions",
+    "alternatives": [
+      "follow the instructions",
+      "follow directions"
+    ],
+    "phrases": [
+      "Just follow the instructions.",
+      "It's easy if you follow instructions.",
+      "I followed the instructions, but it still doesn't work.",
+      "Follow the instructions on the box.",
+      "My robot can follow instructions!",
+      "Dad never follows instructions, and then we have extra pieces."
+    ]
+  },
+  {
+    "id": "2301",
+    "ukrainian": "гарна ідея",
+    "english": "good idea",
+    "alternatives": [
+      "great idea"
+    ],
+    "phrases": [
+      "That's a good idea!",
+      "It's a good idea to take a map.",
+      "I have a good idea!",
+      "Swimming in the rain is not a good idea.",
+      "Whose good idea was this?",
+      "Pizza for breakfast? Good idea!"
+    ]
+  }
+]

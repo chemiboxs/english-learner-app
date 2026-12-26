@@ -1,0 +1,695 @@
+[
+  {
+    "id": "638",
+    "ukrainian": "гаманець",
+    "english": "wallet",
+    "phrases": [
+      "I've lost my wallet!",
+      "There's nothing in my wallet except a bus ticket.",
+      "Somebody stole his wallet on the train.",
+      "I found a wallet and gave it to the police.",
+      "He left his wallet at home, so I paid.",
+      "She keeps a photo of us in her wallet."
+    ]
+  },
+  {
+    "id": "639",
+    "ukrainian": "жіноча сумочка",
+    "english": "purse",
+    "british": [
+      "handbag"
+    ],
+    "phrases": [
+      "What do you have in that purse?",
+      "My grandma always has candy in her purse.",
+      "She left her purse in the taxi.",
+      "I can't find anything in this purse!",
+      "Her purse matches her shoes.",
+      "Mom has everything in her purse, even a hammer!"
+    ]
+  },
+  {
+    "id": "640",
+    "ukrainian": "монета",
+    "english": "coin",
+    "phrases": [
+      "Do you have a coin for the machine?",
+      "I found an old coin in the garden.",
+      "Throw a coin in the fountain and make a wish.",
+      "The coin rolled under the sofa.",
+      "Let's toss a coin to decide.",
+      "My pockets are full of coins."
+    ]
+  },
+  {
+    "id": "972",
+    "ukrainian": "ціна",
+    "english": "price",
+    "alternatives": [
+      "cost"
+    ],
+    "phrases": [
+      "What's the price of this one?",
+      "That's a good price!",
+      "The price has gone up again.",
+      "Two for the price of one!",
+      "I liked it until I saw the price.",
+      "Is that the full price?"
+    ]
+  },
+  {
+    "id": "1274",
+    "ukrainian": "товари",
+    "english": "goods",
+    "phrases": [
+      "The truck brings goods to the store.",
+      "They sell goods from all over the world.",
+      "The market is full of fresh goods.",
+      "These goods are very cheap.",
+      "The ship was carrying goods to Africa.",
+      "You can buy sports goods here."
+    ]
+  },
+  {
+    "id": "1165",
+    "ukrainian": "сміття",
+    "english": "trash",
+    "alternatives": [
+      "garbage"
+    ],
+    "british": [
+      "rubbish"
+    ],
+    "phrases": [
+      "Can you take out the trash, please?",
+      "Our dog got into the trash again!",
+      "Don't leave your trash on the beach.",
+      "I threw it in the trash by mistake.",
+      "Whose turn is it to take out the trash?",
+      "We picked up two bags of trash in the park."
+    ]
+  },
+  {
+    "id": "942",
+    "ukrainian": "ножиці",
+    "english": "scissors",
+    "phrases": [
+      "Can I borrow your scissors?",
+      "These scissors don't cut anything!",
+      "Cut along the line with scissors.",
+      "My sister cut her own hair with scissors!",
+      "I need some scissors to open this.",
+      "Rock, paper, scissors!"
+    ]
+  },
+  {
+    "id": "626",
+    "ukrainian": "наповнювати",
+    "english": "fill",
+    "phrases": [
+      "Can you fill my bottle, please?",
+      "Fill the pan with water.",
+      "You have to fill in this form.",
+      "We filled a hundred balloons with water!",
+      "Her eyes filled with tears.",
+      "Smoke filled the kitchen."
+    ]
+  },
+  {
+    "id": "1095",
+    "ukrainian": "валіза",
+    "english": "suitcase",
+    "phrases": [
+      "My suitcase is too heavy.",
+      "Have you packed your suitcase yet?",
+      "They lost our suitcase at the airport.",
+      "The cat is asleep in my suitcase!",
+      "I can't close this suitcase.",
+      "Whose blue suitcase is that?"
+    ]
+  },
+  {
+    "id": "750",
+    "ukrainian": "паспорт",
+    "english": "passport",
+    "phrases": [
+      "I look terrible in my passport photo!",
+      "Have you got your passport?",
+      "Mom keeps all our passports in one bag.",
+      "You can't get on the plane without a passport.",
+      "He left his passport at the hotel.",
+      "I got a stamp in my passport."
+    ]
+  },
+  {
+    "id": "662",
+    "ukrainian": "шолом",
+    "english": "helmet",
+    "phrases": [
+      "Put your helmet on first!",
+      "This helmet is too tight.",
+      "My helmet saved me when I fell.",
+      "You can't ride here without a helmet.",
+      "I put stickers all over my helmet.",
+      "He hung his helmet on the bike."
+    ]
+  },
+  {
+    "id": "735",
+    "ukrainian": "килим",
+    "english": "carpet",
+    "alternatives": [
+      "rug"
+    ],
+    "phrases": [
+      "I spilled juice on the carpet.",
+      "The cat was sick on the carpet.",
+      "Take your shoes off. The carpet's new!",
+      "Aladdin has a flying carpet.",
+      "We were sitting on the carpet, playing cards.",
+      "They hid the key under the carpet."
+    ]
+  },
+  {
+    "id": "710",
+    "ukrainian": "штора",
+    "english": "curtain",
+    "phrases": [
+      "Open the curtains! It's a lovely day.",
+      "The cat is hiding behind the curtain.",
+      "I can see your feet under the curtain!",
+      "These curtains don't keep the light out.",
+      "Close the curtains. The sun's in my eyes.",
+      "The curtain went up, and the show began."
+    ]
+  },
+  {
+    "id": "738",
+    "ukrainian": "шухляда",
+    "english": "drawer",
+    "phrases": [
+      "It's in the top drawer.",
+      "This drawer won't open.",
+      "I found my old diary in a drawer.",
+      "The drawer is stuck again.",
+      "The cat likes sleeping in my sock drawer.",
+      "Look in the drawer under the phone."
+    ]
+  },
+  {
+    "id": "748",
+    "ukrainian": "духовка",
+    "english": "oven",
+    "phrases": [
+      "The oven's hot. Don't touch it!",
+      "Is the oven on?",
+      "Take the pizza out of the oven!",
+      "Leave it in the oven for half an hour.",
+      "I forgot about the cookies in the oven.",
+      "Something in the oven smells great."
+    ]
+  },
+  {
+    "id": "725",
+    "ukrainian": "раковина (для миття)",
+    "english": "sink",
+    "british": [
+      "basin",
+      "washbasin"
+    ],
+    "phrases": [
+      "Leave the plates in the sink.",
+      "There's a spider in the sink!",
+      "My ring fell down the sink.",
+      "The kitchen sink is full of dishes.",
+      "The cat likes to sleep in the sink.",
+      "The water won't go down the sink."
+    ]
+  },
+  {
+    "id": "888",
+    "ukrainian": "диван",
+    "english": "couch",
+    "alternatives": [
+      "sofa"
+    ],
+    "british": [
+      "settee"
+    ],
+    "phrases": [
+      "I spent the whole day on the couch.",
+      "The dog isn't allowed on the couch.",
+      "You can sleep on the couch.",
+      "I found two euros under the couch.",
+      "There's room for three on the couch.",
+      "Get off the couch and do something!"
+    ]
+  },
+  {
+    "id": "627",
+    "ukrainian": "стеля",
+    "english": "ceiling",
+    "phrases": [
+      "There's a spider on the ceiling!",
+      "The balloon went up to the ceiling.",
+      "I lay in bed and looked at the ceiling.",
+      "There's a big lamp hanging from the ceiling.",
+      "Water was coming through the ceiling.",
+      "I stuck little stars on my ceiling."
+    ]
+  },
+  {
+    "id": "501",
+    "ukrainian": "щось",
+    "english": "something",
+    "phrases": [
+      "There's something in my eye!",
+      "Can I tell you something?",
+      "I'm bored. Let's do something fun!",
+      "Something is moving behind the curtain.",
+      "Something strange happened on the way home.",
+      "I saw something move under the bed."
+    ]
+  },
+  {
+    "id": "905",
+    "ukrainian": "кросівки",
+    "english": "sneakers",
+    "british": [
+      "trainers"
+    ],
+    "phrases": [
+      "I need new sneakers for PE.",
+      "My sneakers are soaking wet!",
+      "Those are cool sneakers! Are they new?",
+      "There's a stone in my sneaker.",
+      "Leave your muddy sneakers outside.",
+      "You can't run in those sneakers."
+    ]
+  },
+  {
+    "id": "454",
+    "ukrainian": "ворота",
+    "english": "gate",
+    "phrases": [
+      "Close the gate, or the dog will run away.",
+      "I'll meet you at the school gate.",
+      "Our flight leaves from gate twelve.",
+      "The gate was locked, so we climbed over it.",
+      "Somebody left the gate open.",
+      "The dog ran to the gate."
+    ]
+  },
+  {
+    "id": "739",
+    "ukrainian": "ліфт",
+    "english": "elevator",
+    "british": [
+      "lift"
+    ],
+    "phrases": [
+      "The elevator's broken again.",
+      "We got stuck in the elevator!",
+      "I always take the stairs because I hate elevators.",
+      "Hold the elevator, please!",
+      "The dog's scared of the elevator.",
+      "Press the button to call the elevator."
+    ]
+  },
+  {
+    "id": "941",
+    "ukrainian": "карта (гральна); картка",
+    "english": "card",
+    "phrases": [
+      "Do you want to play cards?",
+      "Everyone in the class signed the card.",
+      "I made Mom a birthday card.",
+      "Pick a card, any card!",
+      "I got a Christmas card from my friend.",
+      "I've lost my library card."
+    ]
+  },
+  {
+    "id": "633",
+    "ukrainian": "замок (на дверях)",
+    "english": "lock",
+    "phrases": [
+      "Did you lock the door?",
+      "The key is stuck in the lock.",
+      "Someone has broken the lock!",
+      "My diary has a little lock on it.",
+      "I need a new lock for my bike.",
+      "I locked myself out of the house!"
+    ]
+  },
+  {
+    "id": "757",
+    "ukrainian": "використовувати",
+    "english": "use",
+    "phrases": [
+      "Can I use your phone?",
+      "I don't know how to use this machine.",
+      "Are you using this chair?",
+      "You can use my pen if you want.",
+      "We used an old box to make a robot.",
+      "Who used all the hot water?"
+    ]
+  },
+  {
+    "id": "636",
+    "ukrainian": "кухоль",
+    "english": "mug",
+    "phrases": [
+      "I made you a mug of hot chocolate.",
+      "That's my mug! It's got my name on it.",
+      "My mug has a cat on it.",
+      "Oops, I broke your favorite mug.",
+      "There are five dirty mugs in your room!",
+      "She held the warm mug in both hands."
+    ]
+  },
+  {
+    "id": "745",
+    "ukrainian": "драбина",
+    "english": "ladder",
+    "phrases": [
+      "Hold the ladder for me!",
+      "I'm scared of going up ladders.",
+      "He fell off a ladder and broke his arm.",
+      "We need a longer ladder.",
+      "There's a ladder up to my bed.",
+      "Don't walk under the ladder. It's bad luck!"
+    ]
+  },
+  {
+    "id": "541",
+    "ukrainian": "ремінь",
+    "english": "belt",
+    "phrases": [
+      "My pants are falling down. I need a belt!",
+      "He forgot his belt and had to hold his pants up.",
+      "I got a black belt in karate!",
+      "This belt is too big for me.",
+      "Can you make another hole in my belt?",
+      "You have to take off your belt at the airport."
+    ]
+  },
+  {
+    "id": "747",
+    "ukrainian": "намисто",
+    "english": "necklace",
+    "phrases": [
+      "My necklace broke in the middle of the party.",
+      "I made this necklace out of shells.",
+      "That's a pretty necklace! Is it new?",
+      "Can you help me with my necklace?",
+      "She never takes off that necklace.",
+      "This was my grandma's favorite necklace."
+    ]
+  },
+  {
+    "id": "892",
+    "ukrainian": "кільце; дзвонити",
+    "english": "ring",
+    "phrases": [
+      "That's a beautiful ring!",
+      "The phone's ringing!",
+      "I can't get this ring off my finger.",
+      "The bell rang, and we all ran outside.",
+      "She lost her ring in the sea.",
+      "I'll ring you tonight."
+    ]
+  },
+  {
+    "id": "121",
+    "ukrainian": "годинник (наручний)",
+    "english": "watch",
+    "alternatives": [
+      "wristwatch"
+    ],
+    "phrases": [
+      "I got a new watch for my birthday.",
+      "My watch says it's half past three.",
+      "He looked at his watch because he was in a hurry.",
+      "My grandfather has an old gold watch.",
+      "I take off my watch before I swim.",
+      "My watch is five minutes slow, so I nearly missed the bus."
+    ]
+  },
+  {
+    "id": "661",
+    "ukrainian": "ґудзик",
+    "english": "button",
+    "phrases": [
+      "I've lost a button.",
+      "You've done your buttons up wrong!",
+      "Can you sew this button back on?",
+      "My sister swallowed a button once.",
+      "The button came off my coat.",
+      "The snowman had buttons for eyes."
+    ]
+  },
+  {
+    "id": "616",
+    "ukrainian": "витрачати",
+    "english": "spend",
+    "phrases": [
+      "I spent all my money on candy.",
+      "We spent the summer by the sea.",
+      "Don't spend it all at once!",
+      "He spends hours playing that game.",
+      "How much did you spend?",
+      "I like spending time with my cousins."
+    ]
+  },
+  {
+    "id": "319",
+    "ukrainian": "продавати",
+    "english": "sell",
+    "phrases": [
+      "Do you sell stamps here?",
+      "We sold our old car last week.",
+      "I'm going to sell my old toys.",
+      "They sell the best donuts in town.",
+      "Sorry, we don't sell those anymore.",
+      "She sells her paintings on the internet."
+    ]
+  },
+  {
+    "id": "773",
+    "ukrainian": "позичати; брати в борг",
+    "english": "borrow",
+    "phrases": [
+      "Can I borrow your umbrella? It's raining.",
+      "I need to borrow a book from the library for my homework.",
+      "She borrowed my jacket because she was cold outside.",
+      "Can I borrow your bike after you finish riding it?",
+      "He often borrows things from his friends but always gives them back.",
+      "I borrowed some money from my dad to buy a birthday present."
+    ]
+  },
+  {
+    "id": "423",
+    "ukrainian": "ремонтувати",
+    "english": "fix",
+    "alternatives": [
+      "repair"
+    ],
+    "british": [
+      "mend"
+    ],
+    "phrases": [
+      "Can you fix my bike? The chain came off.",
+      "Dad fixed it with some tape.",
+      "I broke it, so I'll fix it.",
+      "The man is coming to fix the shower today.",
+      "She's trying to fix the computer.",
+      "It's too old to fix. We need a new one."
+    ]
+  },
+  {
+    "id": "718",
+    "ukrainian": "стукати",
+    "english": "knock",
+    "phrases": [
+      "Did someone knock?",
+      "You could knock first!",
+      "I knocked, but nobody opened the door.",
+      "Somebody was knocking on the window.",
+      "There was a loud knock at the door.",
+      "Knock, knock! Who's there?"
+    ]
+  },
+  {
+    "id": "686",
+    "ukrainian": "перевіряти",
+    "english": "check",
+    "phrases": [
+      "Check your answers before you finish.",
+      "Can you check if the door's locked?",
+      "I checked twice, and it wasn't there.",
+      "Let me check the time.",
+      "The man checked our tickets.",
+      "Check under your bed!"
+    ]
+  },
+  {
+    "id": "302",
+    "ukrainian": "важкий (за вагою)",
+    "english": "heavy",
+    "phrases": [
+      "This bag is too heavy for me. Can you help?",
+      "How heavy is a baby elephant?",
+      "The door was so heavy that I couldn't open it.",
+      "My backpack feels heavy after school.",
+      "There was heavy rain all night.",
+      "Don't put the heavy books on top of the eggs!"
+    ]
+  },
+  {
+    "id": "936",
+    "ukrainian": "круглий; навколо; обертатися",
+    "english": "round",
+    "phrases": [
+      "The table was round, so we could all see each other.",
+      "A football is round, but a rugby ball isn't.",
+      "She has little round glasses.",
+      "The moon was big and round last night.",
+      "The baby has a cute round face.",
+      "We need a round piece of paper for the clock."
+    ]
+  },
+  {
+    "id": "791",
+    "ukrainian": "зберігати; залишати собі",
+    "english": "keep",
+    "phrases": [
+      "Can I keep it?",
+      "Keep going! You're nearly there.",
+      "I keep all my old birthday cards.",
+      "Sorry to keep you waiting.",
+      "Keep this door closed, please.",
+      "He keeps asking me the same question."
+    ]
+  },
+  {
+    "id": "1126",
+    "ukrainian": "усе",
+    "english": "everything",
+    "phrases": [
+      "Everything is ready for the party.",
+      "You can't have everything!",
+      "Tell me everything!",
+      "I forgot everything I learned.",
+      "Everything in this store is so expensive.",
+      "Is everything all right?"
+    ]
+  },
+  {
+    "id": "1127",
+    "ukrainian": "що-небудь; будь-що",
+    "english": "anything",
+    "phrases": [
+      "Do you want anything from the store?",
+      "I can't see anything!",
+      "Did you say anything?",
+      "There isn't anything in the box.",
+      "Our dog eats anything.",
+      "Is there anything good on TV?"
+    ]
+  },
+  {
+    "id": "503",
+    "ukrainian": "нічого",
+    "english": "nothing",
+    "phrases": [
+      "There's nothing good on TV.",
+      "What are you doing? Nothing!",
+      "I have nothing to wear!",
+      "It's nothing. It doesn't hurt.",
+      "There was nothing left to eat.",
+      "I know nothing about cars."
+    ]
+  },
+  {
+    "id": "1129",
+    "ukrainian": "інший (не цей)",
+    "english": "other",
+    "phrases": [
+      "Where's my other glove?",
+      "The other kids are outside.",
+      "It's on the other side of the street.",
+      "Do you have any other questions?",
+      "One twin is shy, and the other is loud.",
+      "I like this one, but the other one's cheaper."
+    ]
+  },
+  {
+    "id": "973",
+    "ukrainian": "власний; володіти",
+    "english": "own",
+    "phrases": [
+      "I've got my own room now.",
+      "Get your own ice cream!",
+      "She made her own dress.",
+      "Who owns this dog?",
+      "I saw it with my own eyes!",
+      "My uncle owns a small hotel."
+    ]
+  },
+  {
+    "id": "664",
+    "ukrainian": "покупець; клієнт",
+    "english": "customer",
+    "alternatives": [
+      "client"
+    ],
+    "phrases": [
+      "The shop was full of customers.",
+      "A customer left her umbrella here.",
+      "The customer wanted her money back.",
+      "He's one of our best customers.",
+      "Sorry, the bathroom is for customers only.",
+      "There were no customers all morning."
+    ]
+  },
+  {
+    "id": "514",
+    "ukrainian": "безкоштовний (не треба платити)",
+    "english": "free",
+    "phrases": [
+      "The museum is free on Sundays.",
+      "Is it free, or do we have to pay?",
+      "Buy one, get one free!",
+      "We got free ice cream at the party.",
+      "Is there free wifi here?",
+      "You can download the game for free."
+    ]
+  },
+  {
+    "id": "124",
+    "ukrainian": "крісло",
+    "english": "armchair",
+    "phrases": [
+      "Grandpa fell asleep in his armchair in front of the TV.",
+      "That's Dad's armchair. Nobody else is allowed to sit there!",
+      "The dog has jumped into the armchair again.",
+      "I found some coins down the side of the armchair.",
+      "She was sitting in an armchair by the fire with a book.",
+      "The armchair was so soft that I didn't want to get up."
+    ]
+  },
+  {
+    "id": "453",
+    "ukrainian": "дах",
+    "english": "roof",
+    "phrases": [
+      "Our ball is stuck on the roof.",
+      "I love the sound of rain on the roof.",
+      "There's a hole in the roof, so the rain gets in.",
+      "The cat got onto the roof and couldn't get down.",
+      "The snow slid off the roof with a loud noise.",
+      "You can see the sea from our roof."
+    ]
+  }
+]

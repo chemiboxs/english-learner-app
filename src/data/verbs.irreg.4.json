@@ -1,0 +1,548 @@
+[
+  {
+    "id": "4036",
+    "ukrainian": "лежати",
+    "base": "lie",
+    "past": "lay",
+    "participle": "lain",
+    "examples": {
+      "base": [
+        "I like to lie on the grass.",
+        "Don't lie on the cold floor."
+      ],
+      "past": [
+        "The cat lay on my bed.",
+        "We lay on the beach all day."
+      ],
+      "participle": [
+        "He has lain in bed all morning.",
+        "The ship has lain under the sea for years."
+      ]
+    }
+  },
+  {
+    "id": "4037",
+    "ukrainian": "вести, очолювати",
+    "base": "lead",
+    "past": "led",
+    "participle": "led",
+    "examples": {
+      "base": [
+        "You lead, and we'll follow.",
+        "This path can lead us home."
+      ],
+      "past": [
+        "She led us through the forest.",
+        "He led the team last year."
+      ],
+      "participle": [
+        "This road has led us to the lake.",
+        "She has led the club for a year."
+      ]
+    }
+  },
+  {
+    "id": "4030",
+    "ukrainian": "ставити, встановлювати",
+    "base": "set",
+    "past": "set",
+    "participle": "set",
+    "examples": {
+      "base": [
+        "Set the timer for ten minutes.",
+        "Can you set the clock?"
+      ],
+      "past": [
+        "I set my alarm for six yesterday.",
+        "She set the plates on the table."
+      ],
+      "participle": [
+        "Have you set the table?",
+        "He has set a new record."
+      ]
+    }
+  },
+  {
+    "id": "4075",
+    "ukrainian": "позичати (комусь)",
+    "base": "lend",
+    "past": "lent",
+    "participle": "lent",
+    "examples": {
+      "base": [
+        "Can you lend me a pen?",
+        "I never lend my bike to anyone."
+      ],
+      "past": [
+        "She lent me her umbrella.",
+        "I lent him five dollars."
+      ],
+      "participle": [
+        "I have lent my book to Tom.",
+        "He has lent us his tent."
+      ]
+    }
+  },
+  {
+    "id": "4077",
+    "ukrainian": "стріляти; бити по воротах",
+    "base": "shoot",
+    "past": "shot",
+    "participle": "shot",
+    "examples": {
+      "base": [
+        "Don't shoot!",
+        "Shoot the ball!"
+      ],
+      "past": [
+        "He shot an arrow at the tree.",
+        "She shot and scored a goal."
+      ],
+      "participle": [
+        "I have never shot a bow.",
+        "They have shot the ball over the fence."
+      ]
+    }
+  },
+  {
+    "id": "4078",
+    "ukrainian": "приклеювати; застрягати",
+    "base": "stick",
+    "past": "stuck",
+    "participle": "stuck",
+    "examples": {
+      "base": [
+        "Stick the picture on the wall.",
+        "These stamps don't stick."
+      ],
+      "past": [
+        "I stuck a star on my notebook.",
+        "The key stuck in the lock."
+      ],
+      "participle": [
+        "Who has stuck gum on my chair?",
+        "I have stuck all the photos in the album."
+      ]
+    }
+  },
+  {
+    "id": "4079",
+    "ukrainian": "копати",
+    "base": "dig",
+    "past": "dug",
+    "participle": "dug",
+    "examples": {
+      "base": [
+        "Dogs love to dig.",
+        "Let's dig a hole in the sand."
+      ],
+      "past": [
+        "The pirates dug for treasure.",
+        "We dug a big hole."
+      ],
+      "participle": [
+        "The dog has dug up the garden!",
+        "They have dug a tunnel."
+      ]
+    }
+  },
+  {
+    "id": "4080",
+    "ukrainian": "вішати; висіти",
+    "base": "hang",
+    "past": "hung",
+    "participle": "hung",
+    "examples": {
+      "base": [
+        "Hang your coat here.",
+        "Bats hang from the ceiling."
+      ],
+      "past": [
+        "We hung a picture on the wall.",
+        "A big clock hung over the door."
+      ],
+      "participle": [
+        "Have you hung up your jacket?",
+        "I have hung the lights on the tree."
+      ]
+    }
+  },
+  {
+    "id": "4081",
+    "ukrainian": "запалювати",
+    "base": "light",
+    "past": "lit",
+    "participle": "lit",
+    "examples": {
+      "base": [
+        "Can I light the candles?",
+        "Let's light a fire."
+      ],
+      "past": [
+        "Dad lit the fire.",
+        "She lit ten candles."
+      ],
+      "participle": [
+        "Who has lit the lamp?",
+        "We have lit all the candles."
+      ]
+    }
+  },
+  {
+    "id": "4082",
+    "ukrainian": "горіти; спалити",
+    "base": "burn",
+    "past": "burned / burnt",
+    "participle": "burned / burnt",
+    "examples": {
+      "base": [
+        "Dry leaves burn fast.",
+        "Be careful, don't burn your hand."
+      ],
+      "past": [
+        "I burned the toast.",
+        "The candle burned all night."
+      ],
+      "participle": [
+        "Oh no, I have burned the cookies!",
+        "The fire has burned out."
+      ]
+    }
+  },
+  {
+    "id": "4083",
+    "ukrainian": "мріяти; бачити сон",
+    "base": "dream",
+    "past": "dreamed / dreamt",
+    "participle": "dreamed / dreamt",
+    "examples": {
+      "base": [
+        "I often dream about flying.",
+        "Dream big!"
+      ],
+      "past": [
+        "I dreamed about a talking cat.",
+        "She dreamed of a pony."
+      ],
+      "participle": [
+        "I have always dreamed of this day.",
+        "Have you ever dreamed about me?"
+      ]
+    }
+  },
+  {
+    "id": "4087",
+    "ukrainian": "підмітати",
+    "base": "sweep",
+    "past": "swept",
+    "participle": "swept",
+    "examples": {
+      "base": [
+        "Sweep the floor, please.",
+        "I sweep the kitchen every day."
+      ],
+      "past": [
+        "He swept the leaves off the path.",
+        "She swept the floor and sang."
+      ],
+      "participle": [
+        "Have you swept your room?",
+        "I have already swept the stairs."
+      ]
+    }
+  },
+  {
+    "id": "4088",
+    "ukrainian": "мати справу; роздавати (карти)",
+    "base": "deal",
+    "past": "dealt",
+    "participle": "dealt",
+    "examples": {
+      "base": [
+        "I can deal with it.",
+        "Whose turn is it to deal the cards?"
+      ],
+      "past": [
+        "She dealt with the problem quickly.",
+        "He dealt five cards to everyone."
+      ],
+      "participle": [
+        "I have dealt with worse things.",
+        "Have you dealt the cards yet?"
+      ]
+    }
+  },
+  {
+    "id": "4090",
+    "ukrainian": "сяяти, світити",
+    "base": "shine",
+    "past": "shone",
+    "participle": "shone",
+    "examples": {
+      "base": [
+        "The stars shine at night.",
+        "Shine the light over here."
+      ],
+      "past": [
+        "The sun shone all day.",
+        "Her eyes shone with joy."
+      ],
+      "participle": [
+        "The sun has shone all week.",
+        "The moon has shone all night."
+      ]
+    }
+  },
+  {
+    "id": "4091",
+    "ukrainian": "ковзати, з'їжджати",
+    "base": "slide",
+    "past": "slid",
+    "participle": "slid",
+    "examples": {
+      "base": [
+        "Let's slide down the hill!",
+        "Penguins slide on the ice."
+      ],
+      "past": [
+        "We slid down the hill on a sled.",
+        "He slid on the wet floor."
+      ],
+      "participle": [
+        "The book has slid under the bed.",
+        "I have never slid down such a big hill."
+      ]
+    }
+  },
+  {
+    "id": "4092",
+    "ukrainian": "намазувати; поширювати(ся)",
+    "base": "spread",
+    "past": "spread",
+    "participle": "spread",
+    "examples": {
+      "base": [
+        "Spread some jam on the bread.",
+        "Bad news can spread fast."
+      ],
+      "past": [
+        "She spread a blanket on the grass.",
+        "The fire spread quickly."
+      ],
+      "participle": [
+        "I have spread butter on your toast.",
+        "The story has spread all over school."
+      ]
+    }
+  },
+  {
+    "id": "4095",
+    "ukrainian": "замерзати; заморожувати",
+    "base": "freeze",
+    "past": "froze",
+    "participle": "frozen",
+    "examples": {
+      "base": [
+        "Water can freeze outside tonight.",
+        "Freeze! Don't move!"
+      ],
+      "past": [
+        "The lake froze last winter.",
+        "We froze at the bus stop."
+      ],
+      "participle": [
+        "The pond has frozen, let's skate!",
+        "My fingers have frozen!"
+      ]
+    }
+  },
+  {
+    "id": "4098",
+    "ukrainian": "підніматися, сходити (про сонце)",
+    "base": "rise",
+    "past": "rose",
+    "participle": "risen",
+    "examples": {
+      "base": [
+        "The sun will rise at six.",
+        "Hot air balloons rise slowly."
+      ],
+      "past": [
+        "The moon rose over the sea.",
+        "The water rose after the rain."
+      ],
+      "participle": [
+        "The sun has already risen.",
+        "The dough has risen, let's bake!"
+      ]
+    }
+  },
+  {
+    "id": "4099",
+    "ukrainian": "рвати",
+    "base": "tear",
+    "past": "tore",
+    "participle": "torn",
+    "examples": {
+      "base": [
+        "Don't tear the paper!",
+        "This bag can tear easily."
+      ],
+      "past": [
+        "I tore my jeans on the fence.",
+        "She tore the letter in half."
+      ],
+      "participle": [
+        "You have torn your sleeve.",
+        "The puppy has torn my homework!"
+      ]
+    }
+  },
+  {
+    "id": "4101",
+    "ukrainian": "пробачати",
+    "base": "forgive",
+    "past": "forgave",
+    "participle": "forgiven",
+    "examples": {
+      "base": [
+        "Will you ever forgive me?",
+        "I can't forgive him yet."
+      ],
+      "past": [
+        "She forgave her brother.",
+        "I forgave you a long time ago."
+      ],
+      "participle": [
+        "Have you forgiven me?",
+        "He has never forgiven us."
+      ]
+    }
+  },
+  {
+    "id": "4102",
+    "ukrainian": "перемагати (когось); бити",
+    "base": "beat",
+    "past": "beat",
+    "participle": "beaten",
+    "examples": {
+      "base": [
+        "You can't beat me at chess!",
+        "Beat the eggs with a fork."
+      ],
+      "past": [
+        "We beat the other team last week.",
+        "She beat me in the race yesterday."
+      ],
+      "participle": [
+        "Nobody has beaten him yet.",
+        "I have finally beaten this game!"
+      ]
+    }
+  },
+  {
+    "id": "4103",
+    "ukrainian": "зачиняти",
+    "base": "shut",
+    "past": "shut",
+    "participle": "shut",
+    "examples": {
+      "base": [
+        "Shut the door, please.",
+        "Shut your eyes and make a wish."
+      ],
+      "past": [
+        "He shut the window and went to bed.",
+        "She shut the book when I came in."
+      ],
+      "participle": [
+        "Who has shut the gate?",
+        "I have shut all the windows."
+      ]
+    }
+  },
+  {
+    "id": "4104",
+    "ukrainian": "кинути, припинити (робити щось)",
+    "base": "quit",
+    "past": "quit",
+    "participle": "quit",
+    "examples": {
+      "base": [
+        "Don't quit now!",
+        "I want to quit the game."
+      ],
+      "past": [
+        "He quit the team last month.",
+        "She quit her job yesterday."
+      ],
+      "participle": [
+        "My uncle has quit smoking.",
+        "Two players have quit already."
+      ]
+    }
+  },
+  {
+    "id": "4105",
+    "ukrainian": "тонути, йти на дно",
+    "base": "sink",
+    "past": "sank",
+    "participle": "sunk",
+    "examples": {
+      "base": [
+        "Stones sink in water.",
+        "Will this boat sink?"
+      ],
+      "past": [
+        "The Titanic sank in 1912.",
+        "My toy ship sank in the bath."
+      ],
+      "participle": [
+        "The ship has sunk!",
+        "My sandals have sunk to the bottom of the lake."
+      ]
+    }
+  },
+  {
+    "id": "4106",
+    "ukrainian": "гнути, згинати(ся)",
+    "base": "bend",
+    "past": "bent",
+    "participle": "bent",
+    "examples": {
+      "base": [
+        "Bend your knees and jump.",
+        "Don't bend the pages!"
+      ],
+      "past": [
+        "He bent the spoon.",
+        "She bent down to pet the dog."
+      ],
+      "participle": [
+        "Who has bent my fork?",
+        "The wind has bent the little tree."
+      ]
+    }
+  },
+  {
+    "id": "4086",
+    "ukrainian": "проливати, розливати",
+    "base": "spill",
+    "past": "spilled / spilt",
+    "participle": "spilled / spilt",
+    "examples": {
+      "base": [
+        "Don't spill your juice!",
+        "Be careful, you'll spill the paint."
+      ],
+      "past": [
+        "I spilled milk on my homework.",
+        "She spilled the soup on the cat."
+      ],
+      "participle": [
+        "Who has spilled water on the floor?",
+        "I have spilled tea on my new pants."
+      ]
+    }
+  }
+]

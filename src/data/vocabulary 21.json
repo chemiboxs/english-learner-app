@@ -1,0 +1,669 @@
+[
+  {
+    "id": "570",
+    "ukrainian": "отримувати",
+    "english": "receive",
+    "alternatives": [
+      "get"
+    ],
+    "phrases": [
+      "I received a letter from my school.",
+      "Did you receive my message?",
+      "She received first prize for her painting.",
+      "We received a strange package this morning.",
+      "He received a medal for saving the boy.",
+      "You'll receive an email with your ticket."
+    ]
+  },
+  {
+    "id": "557",
+    "ukrainian": "ділитися",
+    "english": "share",
+    "phrases": [
+      "Let's share this pizza.",
+      "I share a room with my sister.",
+      "We only have one book, so we'll have to share.",
+      "My brother never shares his snacks.",
+      "Can you share the photos with me?",
+      "Thanks for sharing your umbrella with me."
+    ]
+  },
+  {
+    "id": "824",
+    "ukrainian": "плоский; квартира (у британській англійській)",
+    "english": "flat",
+    "phrases": [
+      "The world isn't flat!",
+      "My ball's gone flat.",
+      "We live in a flat above a bakery.",
+      "You need a flat place for the tent.",
+      "They've bought a new flat.",
+      "There's no lift in our block of flats."
+    ]
+  },
+  {
+    "id": "1054",
+    "ukrainian": "ставати (кимось, якимось)",
+    "english": "become",
+    "phrases": [
+      "They became best friends at camp.",
+      "She wants to become a vet.",
+      "It's becoming a problem.",
+      "The caterpillar became a butterfly.",
+      "He became famous when he was only ten.",
+      "How do you become an astronaut?"
+    ]
+  },
+  {
+    "id": "976",
+    "ukrainian": "статися; трапитися",
+    "english": "happen",
+    "phrases": [
+      "What happened?",
+      "It happens to everyone.",
+      "What happens if I press this?",
+      "What will happen if we're late?",
+      "It all happened so fast!",
+      "What's happening over there?"
+    ]
+  },
+  {
+    "id": "599",
+    "ukrainian": "з'являтися",
+    "english": "appear",
+    "phrases": [
+      "A man suddenly appeared at the window.",
+      "The moon appeared from behind a cloud.",
+      "A message appeared on my screen.",
+      "He always appears when dinner's ready!",
+      "A rabbit appeared out of the hat.",
+      "Red spots appeared all over my arm."
+    ]
+  },
+  {
+    "id": "600",
+    "ukrainian": "зникати",
+    "english": "disappear",
+    "phrases": [
+      "My keys have disappeared again!",
+      "The cat disappeared under the bed.",
+      "The magician made the coin disappear.",
+      "Where did he go? He just disappeared!",
+      "The cookies disappeared in five minutes.",
+      "The ship disappeared into the fog."
+    ]
+  },
+  {
+    "id": "597",
+    "ukrainian": "захищати",
+    "english": "protect",
+    "phrases": [
+      "This hat will protect you from the sun.",
+      "Our dog thinks he has to protect us.",
+      "A helmet protects your head if you fall.",
+      "The mother bear was protecting her babies.",
+      "I bought a case to protect my phone.",
+      "We need to protect the forests."
+    ]
+  },
+  {
+    "id": "977",
+    "ukrainian": "довіряти; довіра",
+    "english": "trust",
+    "phrases": [
+      "I trust my best friend because she always tells me the truth.",
+      "I don't trust that dog.",
+      "You can trust her with your secret.",
+      "My parents trust me to take care of our dog when they're away.",
+      "Never trust a fox!",
+      "It takes time to win someone's trust."
+    ]
+  },
+  {
+    "id": "793",
+    "ukrainian": "приймати (допомогу, оплату)",
+    "english": "accept",
+    "phrases": [
+      "Do you accept cards?",
+      "I said sorry, and she accepted it.",
+      "He didn't accept my help.",
+      "They only accept cash here.",
+      "I accept that I was wrong.",
+      "She was accepted into the school choir."
+    ]
+  },
+  {
+    "id": "967",
+    "ukrainian": "уникати; оминати",
+    "english": "avoid",
+    "phrases": [
+      "We left early to avoid the traffic.",
+      "We should avoid talking loudly while the baby is sleeping.",
+      "I try to avoid sitting next to my brother.",
+      "The driver braked hard to avoid the dog.",
+      "Avoid the red berries. They're poisonous.",
+      "You can't avoid the dentist forever!"
+    ]
+  },
+  {
+    "id": "954",
+    "ukrainian": "належати; бути чиїмось",
+    "english": "belong",
+    "phrases": [
+      "Who does this belong to?",
+      "These books belong to the school, so we must leave them here.",
+      "It doesn't belong to me.",
+      "I found a phone on the desk, but I don't know who it belongs to.",
+      "Put it back where it belongs.",
+      "I really feel that I belong here."
+    ]
+  },
+  {
+    "id": "955",
+    "ukrainian": "лежати; бути розташованим",
+    "english": "lie",
+    "phrases": [
+      "I'm going to lie down for a bit.",
+      "The dog was lying across the door.",
+      "Lie still and close your eyes.",
+      "We lay on the grass and talked.",
+      "Don't lie in the sun too long.",
+      "I could lie here all day."
+    ]
+  },
+  {
+    "id": "756",
+    "ukrainian": "красти",
+    "english": "steal",
+    "phrases": [
+      "Someone stole my bike!",
+      "A bird stole my sandwich.",
+      "Who stole the cookies?",
+      "The thief stole a painting from the museum.",
+      "My sister keeps stealing my socks.",
+      "He was caught stealing candy."
+    ]
+  },
+  {
+    "id": "696",
+    "ukrainian": "битися; боротися",
+    "english": "fight",
+    "phrases": [
+      "My brother and I fight all the time.",
+      "Stop fighting, you two!",
+      "Two cats were fighting outside my window.",
+      "They fought over the last cookie.",
+      "I hate fighting with my friends.",
+      "The knight fought a dragon."
+    ]
+  },
+  {
+    "id": "700",
+    "ukrainian": "вбивати",
+    "english": "kill",
+    "phrases": [
+      "Don't kill it! It's only a spider.",
+      "My mom will kill me if I'm late!",
+      "The cold killed all our flowers.",
+      "The hero kills the dragon at the end.",
+      "These shoes are killing me!",
+      "Some plants can kill you if you eat them."
+    ]
+  },
+  {
+    "id": "965",
+    "ukrainian": "означати; мати на увазі",
+    "english": "mean",
+    "phrases": [
+      "What does \"ASAP\" mean?",
+      "What do you mean?",
+      "This sign means that the road is closed.",
+      "Do you mean this one?",
+      "That means we've won!",
+      "I know what you mean."
+    ]
+  },
+  {
+    "id": "993",
+    "ukrainian": "дія; діяти",
+    "english": "act",
+    "phrases": [
+      "Stop acting like a baby!",
+      "He's acting really strangely today.",
+      "Can you act in our school play?",
+      "We have to act now!",
+      "It was a very brave act.",
+      "Act normal! She's coming."
+    ]
+  },
+  {
+    "id": "966",
+    "ukrainian": "звук; звучати",
+    "english": "sound",
+    "phrases": [
+      "What's that sound?",
+      "That sounds great!",
+      "The sound of the rain helped me sleep.",
+      "There's no sound on my computer.",
+      "I love the sound of the sea.",
+      "The baby didn't make a sound."
+    ]
+  },
+  {
+    "id": "968",
+    "ukrainian": "натискати; клацати",
+    "english": "click",
+    "phrases": [
+      "Just click here.",
+      "Click on the picture to make it bigger.",
+      "I clicked on it, but nothing happened.",
+      "Don't click on that link!",
+      "You have to click twice.",
+      "Oops, I clicked the wrong button."
+    ]
+  },
+  {
+    "id": "1149",
+    "ukrainian": "завантажувати (з інтернету)",
+    "english": "download",
+    "phrases": [
+      "I'm downloading a new game.",
+      "You can download it for free.",
+      "It takes ages to download.",
+      "Did you download the photos?",
+      "Don't download anything without asking me.",
+      "I downloaded some movies for the flight."
+    ]
+  },
+  {
+    "id": "1148",
+    "ukrainian": "переробляти (сміття)",
+    "english": "recycle",
+    "phrases": [
+      "We recycle paper and glass.",
+      "Can you recycle this bottle?",
+      "Don't throw it away. Recycle it!",
+      "Our school recycles old batteries.",
+      "This bag is made from recycled plastic.",
+      "Do you recycle at home?"
+    ]
+  },
+  {
+    "id": "983",
+    "ukrainian": "виділяти; підкреслювати; виділення",
+    "english": "highlight",
+    "phrases": [
+      "The highlight of the trip was the boat ride.",
+      "Highlight the words you don't know.",
+      "I highlighted everything, so it doesn't help!",
+      "What was the highlight of your day?",
+      "We watched the highlights of the match.",
+      "The best parts are highlighted in yellow."
+    ]
+  },
+  {
+    "id": "840",
+    "ukrainian": "навчати; викладати",
+    "english": "teach",
+    "phrases": [
+      "Can you teach me how to do that?",
+      "My dad taught me to swim.",
+      "Who teaches you math?",
+      "You can't teach an old dog new tricks!",
+      "She teaches at my school.",
+      "I'm teaching my dog to sit."
+    ]
+  },
+  {
+    "id": "321",
+    "ukrainian": "шукати",
+    "english": "search",
+    "alternatives": [
+      "look for",
+      "seek"
+    ],
+    "phrases": [
+      "I searched my whole room, but I couldn't find it.",
+      "I searched online for a pancake recipe.",
+      "The police searched the house.",
+      "We searched for the cat all evening.",
+      "Search under the bed. It might be there.",
+      "I'm still searching for the right words."
+    ]
+  },
+  {
+    "id": "590",
+    "ukrainian": "дивовижний (неймовірний, вражаючий)",
+    "english": "amazing",
+    "phrases": [
+      "The fireworks were amazing!",
+      "It's amazing how fast he can run.",
+      "We had an amazing time in Spain.",
+      "The view from up here is amazing.",
+      "That's amazing! How did you do it?",
+      "She told us an amazing story."
+    ]
+  },
+  {
+    "id": "812",
+    "ukrainian": "хибний; неправдивий",
+    "english": "false",
+    "phrases": [
+      "True or false: spiders are insects?",
+      "It was a false alarm, so we went back in.",
+      "He gave them a false name.",
+      "My great-grandpa has false teeth.",
+      "The story on the internet was false.",
+      "The correct answer is \"false\"."
+    ]
+  },
+  {
+    "id": "980",
+    "ukrainian": "справжній; реальний",
+    "english": "real",
+    "phrases": [
+      "Is that a real snake?",
+      "What's his real name?",
+      "Unicorns aren't real.",
+      "These flowers look real, but they're plastic.",
+      "It's a real problem.",
+      "She's a real friend."
+    ]
+  },
+  {
+    "id": "906",
+    "ukrainian": "божевільний; шалений",
+    "english": "crazy",
+    "phrases": [
+      "Are you crazy? It's freezing!",
+      "That noise is driving me crazy.",
+      "That's a crazy idea, but I like it!",
+      "My brother is crazy about football.",
+      "We've had a crazy day.",
+      "The dog goes crazy when he sees a ball."
+    ]
+  },
+  {
+    "id": "670",
+    "ukrainian": "багатий",
+    "english": "rich",
+    "phrases": [
+      "What would you do if you were rich?",
+      "He got rich by selling old cars.",
+      "I don't want to be rich. I want to be happy.",
+      "She married a rich old man.",
+      "They're rich, but they live in a small house.",
+      "You don't have to be rich to travel."
+    ]
+  },
+  {
+    "id": "671",
+    "ukrainian": "бідний",
+    "english": "poor",
+    "phrases": [
+      "His family was very poor.",
+      "Poor you! Does it hurt?",
+      "The poor dog was out in the rain all night.",
+      "In the story, a poor boy finds some magic beans.",
+      "They were poor, but they always had enough to eat.",
+      "They give food to poor families."
+    ]
+  },
+  {
+    "id": "909",
+    "ukrainian": "щасливий (якому щастить); удачливий",
+    "english": "lucky",
+    "phrases": [
+      "You're so lucky!",
+      "That was a lucky guess.",
+      "Seven is my lucky number.",
+      "You were lucky that nobody saw you.",
+      "He was lucky enough to find his lost phone.",
+      "I was lucky to get a ticket."
+    ]
+  },
+  {
+    "id": "908",
+    "ukrainian": "удача; везіння",
+    "english": "luck",
+    "phrases": [
+      "Good luck with your test!",
+      "Bad luck! Try again.",
+      "Wish me luck!",
+      "These are my lucky socks. They bring me luck.",
+      "With a bit of luck, we'll catch the last bus.",
+      "I never have any luck in games."
+    ]
+  },
+  {
+    "id": "1060",
+    "ukrainian": "засмучений",
+    "english": "upset",
+    "alternatives": [
+      "sad"
+    ],
+    "phrases": [
+      "Why are you so upset?",
+      "She was upset because nobody called her.",
+      "Don't be upset. We can fix it.",
+      "I get upset when people shout at me.",
+      "He was too upset to talk.",
+      "My sister is still upset with me."
+    ]
+  },
+  {
+    "id": "1061",
+    "ukrainian": "зніяковілий",
+    "english": "embarrassed",
+    "phrases": [
+      "I was so embarrassed that my face went red.",
+      "Don't be embarrassed. Everyone makes mistakes.",
+      "He was embarrassed about his new haircut.",
+      "I'm too embarrassed to sing in front of people.",
+      "She felt embarrassed when everyone looked at her.",
+      "My dad's dancing makes me embarrassed!"
+    ]
+  },
+  {
+    "id": "1154",
+    "ukrainian": "роздратований",
+    "english": "annoyed",
+    "phrases": [
+      "Mom was annoyed because I was late.",
+      "Are you annoyed with me?",
+      "He gets annoyed when he loses.",
+      "I'm annoyed that they didn't invite us.",
+      "She sounded annoyed on the phone.",
+      "The cat looks annoyed!"
+    ]
+  },
+  {
+    "id": "1007",
+    "ukrainian": "розчарований",
+    "english": "disappointed",
+    "phrases": [
+      "I was so disappointed when they canceled the trip.",
+      "Don't be disappointed. There's always next year.",
+      "You won't be disappointed!",
+      "He looked disappointed when he opened his present.",
+      "We were disappointed with the hotel.",
+      "My coach was disappointed in us."
+    ]
+  },
+  {
+    "id": "975",
+    "ukrainian": "війна",
+    "english": "war",
+    "phrases": [
+      "My great-grandpa fought in the war.",
+      "The war ended a long time ago.",
+      "They left their country because of the war.",
+      "We're learning about the war in history.",
+      "Everyone wants the war to end.",
+      "Many families had to move during the war."
+    ]
+  },
+  {
+    "id": "981",
+    "ukrainian": "герой",
+    "english": "hero",
+    "phrases": [
+      "You're my hero!",
+      "Who's your favorite hero?",
+      "The firefighter became a local hero after saving two people.",
+      "The dog was the hero of the day.",
+      "I don't like the hero of this film.",
+      "She came home a hero."
+    ]
+  },
+  {
+    "id": "809",
+    "ukrainian": "боягуз",
+    "english": "coward",
+    "phrases": [
+      "Don't call me a coward!",
+      "I'm not a coward. I just don't like spiders.",
+      "The lion in the story is a coward.",
+      "Come on, jump! Don't be a coward!",
+      "He felt like a coward because he ran away.",
+      "Only a coward hits someone smaller."
+    ]
+  },
+  {
+    "id": "408",
+    "ukrainian": "небезпека",
+    "english": "danger",
+    "phrases": [
+      "The sign says \"Danger! Keep out!\"",
+      "The dog knew that we were in danger.",
+      "You're out of danger now.",
+      "He put his own life in danger to save her.",
+      "The children didn't see the danger.",
+      "There's no danger if you stay on the path."
+    ]
+  },
+  {
+    "id": "354",
+    "ukrainian": "перемога",
+    "english": "victory",
+    "phrases": [
+      "It was our first victory this season.",
+      "The fans were singing after the victory.",
+      "The goalkeeper was the hero of our victory.",
+      "We celebrated our victory with pizza.",
+      "They needed one more point for victory.",
+      "It was an easy victory for our team."
+    ]
+  },
+  {
+    "id": "515",
+    "ukrainian": "свобода",
+    "english": "freedom",
+    "phrases": [
+      "They gave the bird its freedom.",
+      "People fought for their freedom.",
+      "I love the freedom of the summer holidays.",
+      "My bike gives me a lot of freedom.",
+      "My parents give me a lot of freedom.",
+      "They finally won their freedom."
+    ]
+  },
+  {
+    "id": "913",
+    "ukrainian": "біль; страждання",
+    "english": "pain",
+    "phrases": [
+      "I've got a pain in my side from running.",
+      "Are you in pain?",
+      "The pain is getting better.",
+      "This medicine will help with the pain.",
+      "My brother can be a real pain!",
+      "I felt a sharp pain in my foot."
+    ]
+  },
+  {
+    "id": "933",
+    "ukrainian": "магія; диво",
+    "english": "magic",
+    "phrases": [
+      "Do you believe in magic?",
+      "He showed us a magic trick.",
+      "Say the magic word!",
+      "It disappeared like magic.",
+      "She has a magic mirror that can talk.",
+      "The magic only works until midnight."
+    ]
+  },
+  {
+    "id": "856",
+    "ukrainian": "колір",
+    "english": "color",
+    "british": [
+      "colour"
+    ],
+    "phrases": [
+      "What's your favorite color?",
+      "What color are your eyes?",
+      "I like the color, but it's too big.",
+      "The leaves are changing color.",
+      "Do you have it in a different color?",
+      "My hair is the same color as my mom's."
+    ]
+  },
+  {
+    "id": "996",
+    "ukrainian": "форма (обрис); фігура; формувати",
+    "english": "shape",
+    "phrases": [
+      "What shape is it?",
+      "The cake is in the shape of a heart.",
+      "The clouds keep changing shape.",
+      "My dad wants to get in shape.",
+      "We cut the cookies into different shapes.",
+      "The pool has a funny shape."
+    ]
+  },
+  {
+    "id": "924",
+    "ukrainian": "плюс; додатково",
+    "english": "plus",
+    "phrases": [
+      "What's seven plus eight?",
+      "It's ten euros, plus two for the drinks.",
+      "There are six of us, plus the dog.",
+      "It's cheap, and another plus is that it's near the beach.",
+      "You need to be ten plus to go on this ride.",
+      "I'm tired, plus I've got homework to do."
+    ]
+  },
+  {
+    "id": "990",
+    "ukrainian": "і так далі",
+    "english": "etc",
+    "alternatives": [
+      "et cetera",
+      "and so on"
+    ],
+    "phrases": [
+      "Bring a hat, a towel, sun cream, etc.",
+      "We need paper, scissors, glue, etc.",
+      "They sell pens, books, cards, etc.",
+      "I like fruit: apples, pears, grapes, etc.",
+      "Write your name, age, address, etc.",
+      "We saw lions, tigers, bears, etc. at the zoo."
+    ]
+  },
+  {
+    "id": "1134",
+    "ukrainian": "би",
+    "english": "would",
+    "phrases": [
+      "I would love a dog.",
+      "Would you like to come with us?",
+      "What would you do?",
+      "I would help you, but I'm busy.",
+      "I would never lie to you.",
+      "She said she would call me."
+    ]
+  }
+]

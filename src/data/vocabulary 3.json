@@ -1,0 +1,661 @@
+[
+  {
+    "id": "92",
+    "ukrainian": "їжа",
+    "english": "food",
+    "phrases": [
+      "There's plenty of food, so take as much as you like.",
+      "We took some food and a blanket and went to the park.",
+      "The food was cold, so Dad asked the waiter to change it.",
+      "Pizza is my favorite food in the whole world.",
+      "My dog eats its food very quickly.",
+      "The food at this restaurant is delicious."
+    ]
+  },
+  {
+    "id": "97",
+    "ukrainian": "яблуко",
+    "english": "apple",
+    "phrases": [
+      "I eat an apple every day after lunch.",
+      "There's a red apple on the table.",
+      "This apple is sweet and juicy.",
+      "My mom put an apple in my lunch box.",
+      "Can you cut this apple in half for me, please?",
+      "I took a bite of the apple and found a worm!"
+    ]
+  },
+  {
+    "id": "160",
+    "ukrainian": "банан",
+    "english": "banana",
+    "phrases": [
+      "This banana is too green to eat. Leave it for a few days.",
+      "My grandma puts old bananas in her cakes.",
+      "Don't throw your banana skin on the floor!",
+      "I always eat a banana before football practice.",
+      "Do you want a banana? They're really sweet.",
+      "I had a banana and some yogurt for breakfast."
+    ]
+  },
+  {
+    "id": "172",
+    "ukrainian": "хліб",
+    "english": "bread",
+    "phrases": [
+      "I ate so much bread that I didn't want my dinner.",
+      "The smell of fresh bread made me hungry.",
+      "My grandma still bakes her own bread every week.",
+      "I put cheese on a slice of bread for lunch.",
+      "This bread is really hard. How old is it?",
+      "Could you get a loaf of bread on your way home?"
+    ]
+  },
+  {
+    "id": "170",
+    "ukrainian": "молоко",
+    "english": "milk",
+    "phrases": [
+      "We've run out of milk. Can you get some on your way home?",
+      "The milk smells bad. When did you buy it?",
+      "My brother always drinks milk straight from the bottle.",
+      "I drink a glass of warm milk before bed.",
+      "Would you like some milk in your tea?",
+      "I spilled milk all over my homework."
+    ]
+  },
+  {
+    "id": "96",
+    "ukrainian": "вода",
+    "english": "water",
+    "phrases": [
+      "I drink a glass of water after sport.",
+      "Can I have a glass of water, please? I'm so thirsty.",
+      "I take a bottle of water to school every day.",
+      "Fish live in water.",
+      "The water in the lake is very cold.",
+      "Plants need water and light to grow."
+    ]
+  },
+  {
+    "id": "171",
+    "ukrainian": "яйце",
+    "english": "egg",
+    "phrases": [
+      "I'd like two boiled eggs and some toast, please.",
+      "I dropped an egg, and it broke on my foot.",
+      "Can you teach me how to fry an egg?",
+      "There were three blue eggs in the nest.",
+      "We painted eggs at Easter and put them in a basket.",
+      "You need two eggs to make these pancakes."
+    ]
+  },
+  {
+    "id": "173",
+    "ukrainian": "сир",
+    "english": "cheese",
+    "phrases": [
+      "Do you want some cheese on your pasta?",
+      "I'll have a cheese sandwich and a juice, please.",
+      "My favorite pizza has lots of melted cheese.",
+      "This cheese smells awful, but it tastes amazing.",
+      "We need to buy some cheese for the pizza.",
+      "The mouse took the cheese and ran away."
+    ]
+  },
+  {
+    "id": "297",
+    "ukrainian": "торт",
+    "english": "cake",
+    "phrases": [
+      "Can I have another piece of cake?",
+      "Who ate the last piece of cake?",
+      "We made a cake, but it burned.",
+      "There were ten candles on my cake.",
+      "I'm too full for cake.",
+      "The dog ate half of the birthday cake!"
+    ]
+  },
+  {
+    "id": "533",
+    "ukrainian": "суп",
+    "english": "soup",
+    "phrases": [
+      "What kind of soup is it?",
+      "Wait! The soup is still too hot.",
+      "You forgot to put salt in the soup.",
+      "My grandma makes soup when I'm ill.",
+      "There's a hair in my soup!",
+      "I'm not very hungry. I'll just have some soup."
+    ]
+  },
+  {
+    "id": "174",
+    "ukrainian": "чай",
+    "english": "tea",
+    "phrases": [
+      "My tea is too hot. I'll wait a few minutes.",
+      "Would you like a cup of tea?",
+      "I made Mom a cup of tea because she had a headache.",
+      "I don't like tea without sugar.",
+      "We sat in the kitchen drinking tea and playing cards.",
+      "Your tea is getting cold!"
+    ]
+  },
+  {
+    "id": "175",
+    "ukrainian": "сік",
+    "english": "juice",
+    "phrases": [
+      "Can I have an orange juice with no ice, please?",
+      "I spilled juice on my new pants.",
+      "My sister drank all the juice and put the empty box back.",
+      "Mom poured some juice into my glass.",
+      "There's some apple juice in the fridge if you're thirsty.",
+      "We made our own juice from the oranges."
+    ]
+  },
+  {
+    "id": "334",
+    "ukrainian": "морозиво",
+    "english": "ice cream",
+    "phrases": [
+      "My ice cream is melting!",
+      "Let's get some ice cream on the way home.",
+      "What flavor of ice cream do you want?",
+      "The dog ate my ice cream when I put it down.",
+      "I'd like two scoops of ice cream, please.",
+      "There's always room for ice cream!"
+    ]
+  },
+  {
+    "id": "131",
+    "ukrainian": "обличчя",
+    "english": "face",
+    "phrases": [
+      "She has a round face and blue eyes.",
+      "He had a big smile on his face.",
+      "The baby has chocolate all over her face.",
+      "You've got something on your face. No, the other side!",
+      "I dried my face with a clean towel.",
+      "I'll never forget his face when he opened the present."
+    ]
+  },
+  {
+    "id": "132",
+    "ukrainian": "очі",
+    "english": "eyes",
+    "phrases": [
+      "Close your eyes and hold out your hands.",
+      "She has green eyes, just like her grandmother.",
+      "My eyes hurt when I look at the screen for too long.",
+      "I was so tired that I couldn't keep my eyes open.",
+      "There were tears in his eyes when he said goodbye.",
+      "My eyes are red because I've been swimming."
+    ]
+  },
+  {
+    "id": "135",
+    "ukrainian": "вуха",
+    "english": "ears",
+    "phrases": [
+      "It was freezing, and my ears were really cold.",
+      "The music was so loud that I had to cover my ears.",
+      "My grandma had her ears pierced when she was sixty!",
+      "A rabbit has long ears.",
+      "Can you wiggle your ears? My dad can!",
+      "I got water in my ears when I was swimming."
+    ]
+  },
+  {
+    "id": "134",
+    "ukrainian": "ніс",
+    "english": "nose",
+    "phrases": [
+      "My nose is red because it's cold outside.",
+      "A clown has a big red nose.",
+      "We smell things with our nose.",
+      "My dog has a wet black nose.",
+      "The ball hit me on the nose.",
+      "I have a cold and my nose is running."
+    ]
+  },
+  {
+    "id": "133",
+    "ukrainian": "рот",
+    "english": "mouth",
+    "phrases": [
+      "Open your mouth, please, and say \"ah\".",
+      "Don't talk with your mouth full.",
+      "The baby put the toy in his mouth.",
+      "She covered her mouth when she laughed.",
+      "My mouth was so dry that I couldn't speak.",
+      "The dog was carrying a ball in its mouth."
+    ]
+  },
+  {
+    "id": "138",
+    "ukrainian": "волосся",
+    "english": "hair",
+    "phrases": [
+      "She has long dark hair.",
+      "My hair is still wet. I can't go out yet!",
+      "My dad has short gray hair.",
+      "I need to brush my hair before we go out.",
+      "My sister had her hair cut last week.",
+      "She's had her hair cut really short, and it looks great."
+    ]
+  },
+  {
+    "id": "100",
+    "ukrainian": "рука (кисть)",
+    "english": "hand",
+    "phrases": [
+      "Give me your hand, and I'll help you up.",
+      "I write with my right hand.",
+      "Raise your hand if you know the answer.",
+      "The little girl was holding her mother's hand.",
+      "He has a pen in his hand.",
+      "She waved her hand and said goodbye."
+    ]
+  },
+  {
+    "id": "99",
+    "ukrainian": "нога",
+    "english": "leg",
+    "phrases": [
+      "I fell asleep on my leg, and now I can't feel it.",
+      "He broke his leg last winter and couldn't walk.",
+      "A flamingo can stand on one leg.",
+      "My leg hurts after the long walk.",
+      "The cat sat down next to my leg.",
+      "I hurt my leg when I fell off my bike."
+    ]
+  },
+  {
+    "id": "485",
+    "ukrainian": "голова",
+    "english": "head",
+    "phrases": [
+      "I hit my head on the door.",
+      "He shook his head and said nothing.",
+      "Mind your head! The ceiling's low.",
+      "What's that on your head?",
+      "Please keep your head up.",
+      "I can stand on my head!"
+    ]
+  },
+  {
+    "id": "136",
+    "ukrainian": "зуб",
+    "english": "tooth",
+    "phrases": [
+      "I put my tooth under the pillow for the tooth fairy.",
+      "My little sister lost her first tooth yesterday.",
+      "I have a bad tooth and it hurts.",
+      "The baby has only one tooth.",
+      "He broke a tooth when he fell off his bike.",
+      "One of my teeth is loose. Look, this tooth moves!"
+    ]
+  },
+  {
+    "id": "44",
+    "ukrainian": "голодний",
+    "english": "hungry",
+    "phrases": [
+      "I'm always hungry after school.",
+      "The hungry children ate all the sandwiches.",
+      "Are you hungry? Dinner is ready.",
+      "The baby is crying because he's hungry.",
+      "I was so hungry that I ate two bowls of soup.",
+      "We gave some food to a hungry dog."
+    ]
+  },
+  {
+    "id": "669",
+    "ukrainian": "спраглий",
+    "english": "thirsty",
+    "phrases": [
+      "I'm so thirsty! Is there any water?",
+      "These chips make me thirsty.",
+      "The dog must be thirsty.",
+      "Are you thirsty? Have some juice.",
+      "I woke up thirsty in the night.",
+      "We were hot, tired and thirsty."
+    ]
+  },
+  {
+    "id": "277",
+    "ukrainian": "гарячий; спекотний",
+    "english": "hot",
+    "phrases": [
+      "Be careful, the plate is hot!",
+      "It's so hot that I can't sleep.",
+      "I'd love a hot chocolate right now.",
+      "The soup is too hot. Blow on it.",
+      "It was the hottest day of the year.",
+      "There's no hot water for a shower."
+    ]
+  },
+  {
+    "id": "278",
+    "ukrainian": "холодний",
+    "english": "cold",
+    "phrases": [
+      "I'm cold. Can you close the window?",
+      "Your hands are so cold!",
+      "I've got a cold, so I'm staying at home.",
+      "Eat your dinner before it gets cold.",
+      "It was too cold to swim.",
+      "I'd like a cold drink, please."
+    ]
+  },
+  {
+    "id": "102",
+    "ukrainian": "щасливий (радісний)",
+    "english": "happy",
+    "phrases": [
+      "I'm so happy that you could come to my party!",
+      "I'm happy to help you with your homework.",
+      "You look happy today. What happened?",
+      "My parents weren't very happy when they saw my room.",
+      "The story has a happy ending, so don't worry.",
+      "My dog is always happy to see me when I get home."
+    ]
+  },
+  {
+    "id": "103",
+    "ukrainian": "сумний",
+    "english": "sad",
+    "phrases": [
+      "I cried at the end of the film because it was very sad.",
+      "Why are you so sad today?",
+      "She was sad because her best friend moved away.",
+      "He told us a sad story about a lost dog.",
+      "I feel sad when my friends can't come to play.",
+      "The little boy looked sad because he had lost his toy."
+    ]
+  },
+  {
+    "id": "357",
+    "ukrainian": "втомлений",
+    "english": "tired",
+    "phrases": [
+      "I'm so tired that I could sleep all day.",
+      "Aren't you tired of eating the same thing?",
+      "We were too tired to cook, so we ordered pizza.",
+      "The baby cries when she's tired.",
+      "You look tired. Did you sleep well?",
+      "My eyes are tired from reading."
+    ]
+  },
+  {
+    "id": "378",
+    "ukrainian": "давати",
+    "english": "give",
+    "phrases": [
+      "Can you give me a minute?",
+      "She gave me her old bike.",
+      "Give it back! It's mine.",
+      "My grandma gave me this ring.",
+      "Don't give your password to anyone.",
+      "I gave the dog a bath, and he hated it."
+    ]
+  },
+  {
+    "id": "379",
+    "ukrainian": "брати",
+    "english": "take",
+    "phrases": [
+      "Take your jacket with you. It's cold.",
+      "Can I take this chair?",
+      "It takes ten minutes to get there.",
+      "Who took my pen?",
+      "I'll take you to the station.",
+      "Don't forget to take your keys!"
+    ]
+  },
+  {
+    "id": "227",
+    "ukrainian": "робити; виготовляти",
+    "english": "make",
+    "alternatives": [
+      "do"
+    ],
+    "phrases": [
+      "I made a card for my friend's birthday.",
+      "My mom makes the best soup in the world.",
+      "Let's make a snowman before it melts!",
+      "That song always makes me cry.",
+      "I'm making a sandwich. Do you want one?",
+      "This noise is making me crazy!"
+    ]
+  },
+  {
+    "id": "318",
+    "ukrainian": "купувати",
+    "english": "buy",
+    "phrases": [
+      "Can you buy some bread on your way home?",
+      "I'm saving up to buy a skateboard.",
+      "We need to buy a present for Dad.",
+      "I don't know what to buy her.",
+      "Where did you buy those shoes?",
+      "My uncle bought us all ice cream."
+    ]
+  },
+  {
+    "id": "381",
+    "ukrainian": "готувати (їжу)",
+    "english": "cook",
+    "phrases": [
+      "Dad's cooking tonight, so it'll be pasta.",
+      "Can you cook?",
+      "I cooked dinner for the whole family!",
+      "I'd like to learn how to cook.",
+      "The rice isn't cooked yet.",
+      "My brother can only cook eggs."
+    ]
+  },
+  {
+    "id": "220",
+    "ukrainian": "допомога",
+    "english": "help",
+    "phrases": [
+      "Can you help me find my glasses?",
+      "Thanks for your help! I couldn't do it alone.",
+      "If you need any help, just ask.",
+      "He helped me carry the shopping upstairs.",
+      "Help! There's a spider in the bath!",
+      "Do you want some help with those bags?"
+    ]
+  },
+  {
+    "id": "38",
+    "ukrainian": "говорити",
+    "english": "speak",
+    "alternatives": [
+      "talk"
+    ],
+    "phrases": [
+      "Can you speak a little louder, please?",
+      "Please speak more slowly.",
+      "We speak Ukrainian at home.",
+      "May I speak to your mother, please?",
+      "My aunt can speak three languages.",
+      "I sometimes speak to my cousin on the phone."
+    ]
+  },
+  {
+    "id": "829",
+    "ukrainian": "отримувати; діставати",
+    "english": "get",
+    "phrases": [
+      "Can you get me a glass of water?",
+      "I get really tired after PE.",
+      "I got a bike for my birthday!",
+      "It's getting dark.",
+      "Did you get my message?",
+      "How do we get there?"
+    ]
+  },
+  {
+    "id": "492",
+    "ukrainian": "дуже (вельми, надзвичайно, украй)",
+    "english": "very",
+    "phrases": [
+      "I'm very tired. I'm going to bed.",
+      "Thank you very much!",
+      "It's not very far from here.",
+      "He's a very good swimmer.",
+      "I don't feel very well.",
+      "The questions weren't very difficult."
+    ]
+  },
+  {
+    "id": "494",
+    "ukrainian": "більше (додатково, у більшій кількості, більшою мірою)",
+    "english": "more",
+    "phrases": [
+      "Can I have some more, please?",
+      "Just five more minutes!",
+      "There's no more milk.",
+      "I like dogs more than cats.",
+      "One more time, please!",
+      "We need more time to finish this."
+    ]
+  },
+  {
+    "id": "499",
+    "ukrainian": "деякий (якийсь, певний)",
+    "english": "some",
+    "phrases": [
+      "Do you want some?",
+      "There's some pizza left in the fridge.",
+      "I need some help.",
+      "Some of my friends are coming over.",
+      "Let's get some fresh air.",
+      "Some people don't like chocolate!"
+    ]
+  },
+  {
+    "id": "496",
+    "ukrainian": "багато (людей, речей)",
+    "english": "many",
+    "phrases": [
+      "How many cookies did you eat?",
+      "There are too many people here.",
+      "I've told you so many times!",
+      "I don't have many friends in this town.",
+      "How many people are coming to the party?",
+      "How many apples do you need?"
+    ]
+  },
+  {
+    "id": "314",
+    "ukrainian": "зараз",
+    "english": "now",
+    "phrases": [
+      "Can we go now?",
+      "I'm busy now. Can I call you later?",
+      "What do we do now?",
+      "You can open your eyes now!",
+      "I used to hate olives, but now I love them.",
+      "It's now or never!"
+    ]
+  },
+  {
+    "id": "311",
+    "ukrainian": "сьогодні",
+    "english": "today",
+    "phrases": [
+      "What day is it today?",
+      "I don't feel very well today.",
+      "Is there any homework for today?",
+      "Today was the best day ever!",
+      "It's my brother's birthday today.",
+      "I've got a lot to do today."
+    ]
+  },
+  {
+    "id": "808",
+    "ukrainian": "як",
+    "english": "how",
+    "phrases": [
+      "How was your day?",
+      "How does this work?",
+      "How old is your dog?",
+      "How did you do that?",
+      "How much is this?",
+      "How do you get to the beach from here?"
+    ]
+  },
+  {
+    "id": "388",
+    "ukrainian": "для",
+    "english": "for",
+    "phrases": [
+      "This letter is for you.",
+      "What's this button for?",
+      "Thanks for helping me!",
+      "I'm looking for my glasses. Have you seen them?",
+      "We stayed there for a week.",
+      "I'm meeting my friend for lunch."
+    ]
+  },
+  {
+    "id": "386",
+    "ukrainian": "від; з (звідки?)",
+    "english": "from",
+    "phrases": [
+      "I got a postcard from my cousin in Italy.",
+      "Where are you from?",
+      "It's a present from all of us.",
+      "We walked from the station to the hotel.",
+      "School is from nine to three.",
+      "I borrowed it from my sister."
+    ]
+  },
+  {
+    "id": "329",
+    "ukrainian": "сніданок",
+    "english": "breakfast",
+    "phrases": [
+      "What did you have for breakfast?",
+      "I had pancakes for breakfast this morning.",
+      "I'm starving because I didn't have breakfast.",
+      "Dad always makes breakfast on Sundays.",
+      "Breakfast is my favorite meal of the day.",
+      "We had breakfast on the balcony."
+    ]
+  },
+  {
+    "id": "330",
+    "ukrainian": "обід",
+    "english": "lunch",
+    "phrases": [
+      "What's for lunch?",
+      "I forgot my lunch, so my friend shared hers.",
+      "Let's have lunch outside today.",
+      "Lunch is ready in the kitchen.",
+      "We had a quick lunch and went back to the beach.",
+      "See you after lunch!"
+    ]
+  },
+  {
+    "id": "331",
+    "ukrainian": "вечеря",
+    "english": "dinner",
+    "alternatives": [
+      "supper"
+    ],
+    "phrases": [
+      "Dinner's ready! Come and sit down.",
+      "You can't have ice cream before dinner.",
+      "We're having pasta for dinner tonight.",
+      "Can my friend stay for dinner?",
+      "I fell asleep right after dinner.",
+      "It's your turn to make dinner."
+    ]
+  }
+]

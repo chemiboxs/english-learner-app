@@ -1,0 +1,373 @@
+[
+  {
+    "id": "2215",
+    "ukrainian": "застудитися",
+    "english": "catch a cold",
+    "alternatives": [
+      "get a cold"
+    ],
+    "phrases": [
+      "Put on a hat, or you'll catch a cold.",
+      "I caught a cold last week.",
+      "You'll catch a cold in those wet shoes.",
+      "Everyone in my class caught a cold.",
+      "Can a dog catch a cold?",
+      "I don't want to catch a cold before my birthday."
+    ]
+  },
+  {
+    "id": "2442",
+    "ukrainian": "мати головний біль",
+    "english": "have a headache",
+    "phrases": [
+      "I have a headache.",
+      "Turn the music down, Dad has a headache.",
+      "Do you have a headache?",
+      "She had a headache and went home.",
+      "If you have a headache, drink some water.",
+      "I always have a headache after the bus trip."
+    ]
+  },
+  {
+    "id": "2443",
+    "ukrainian": "мати високу температуру (від хвороби)",
+    "english": "have a fever",
+    "british": [
+      "have a temperature"
+    ],
+    "phrases": [
+      "I think you have a fever.",
+      "She has a fever, so she can't go to school.",
+      "Do I have a fever, Mom?",
+      "When you have a fever, you have to rest.",
+      "He had a fever all night.",
+      "Your head is hot. You must have a fever."
+    ]
+  },
+  {
+    "id": "2444",
+    "ukrainian": "погано почуватися; нудити",
+    "english": "feel sick",
+    "phrases": [
+      "I feel sick. Can I go home?",
+      "Do you feel sick?",
+      "I always feel sick on boats.",
+      "He ate too much candy and felt sick.",
+      "If you feel sick, tell the teacher.",
+      "She didn't feel sick yesterday."
+    ]
+  },
+  {
+    "id": "2445",
+    "ukrainian": "піти до лікаря",
+    "english": "see a doctor",
+    "alternatives": [
+      "go to the doctor",
+      "go to a doctor"
+    ],
+    "phrases": [
+      "That looks bad. You should see a doctor.",
+      "I don't want to see a doctor!",
+      "Did you see a doctor about your foot?",
+      "If it still hurts tomorrow, we'll see a doctor.",
+      "He saw a doctor and feels better now.",
+      "My cat needs to see a doctor."
+    ]
+  },
+  {
+    "id": "2446",
+    "ukrainian": "приймати ліки",
+    "english": "take medicine",
+    "alternatives": [
+      "take your medicine",
+      "take the medicine"
+    ],
+    "phrases": [
+      "You have to take your medicine.",
+      "Do I have to take medicine every day?",
+      "Did you take your medicine?",
+      "I hate to take medicine, it tastes awful!",
+      "Take the medicine twice a day.",
+      "The dog won't take his medicine."
+    ]
+  },
+  {
+    "id": "2226",
+    "ukrainian": "одужувати; ставати кращим",
+    "english": "get better",
+    "phrases": [
+      "I hope you get better soon!",
+      "My English is getting better.",
+      "You'll get better if you rest.",
+      "He got better after a few days.",
+      "Things will get better, you'll see.",
+      "Stay in bed until you get better."
+    ]
+  },
+  {
+    "id": "2227",
+    "ukrainian": "погіршуватися",
+    "english": "get worse",
+    "phrases": [
+      "The weather is getting worse.",
+      "My cold got worse.",
+      "Don't touch it, or it will get worse.",
+      "Things can't get worse, can they?",
+      "If it gets worse, call the doctor.",
+      "My handwriting gets worse when I'm in a hurry."
+    ]
+  },
+  {
+    "id": "2447",
+    "ukrainian": "поранитися, травмуватися",
+    "english": "get hurt",
+    "phrases": [
+      "Be careful, you could get hurt!",
+      "Did anybody get hurt?",
+      "Stop that before someone gets hurt!",
+      "He got hurt in the football game.",
+      "Luckily, nobody got hurt.",
+      "I don't want you to get hurt."
+    ]
+  },
+  {
+    "id": "2190",
+    "ukrainian": "відпочити",
+    "english": "get some rest",
+    "alternatives": [
+      "have a rest",
+      "take a rest",
+      "rest"
+    ],
+    "phrases": [
+      "You look tired. Get some rest.",
+      "Go home and get some rest.",
+      "I need to get some rest before the game.",
+      "Did you get some rest?",
+      "Let's stop here and get some rest.",
+      "The doctor told me to get some rest."
+    ]
+  },
+  {
+    "id": "2185",
+    "ukrainian": "позайматися спортом, порухатися",
+    "english": "get some exercise",
+    "alternatives": [
+      "do exercise",
+      "do some exercise",
+      "exercise"
+    ],
+    "phrases": [
+      "You need to get some exercise.",
+      "Let's go outside and get some exercise.",
+      "I get some exercise every morning.",
+      "Our fat cat needs to get some exercise.",
+      "Walk to school and get some exercise.",
+      "Dad runs in the park to get some exercise."
+    ]
+  },
+  {
+    "id": "2220",
+    "ukrainian": "схуднути",
+    "english": "lose weight",
+    "phrases": [
+      "My dad wants to lose weight.",
+      "The vet says our dog has to lose weight.",
+      "He lost weight after he stopped eating sweets.",
+      "You don't need to lose weight!",
+      "She lost weight when she was sick.",
+      "It isn't easy to lose weight."
+    ]
+  },
+  {
+    "id": "2448",
+    "ukrainian": "залишатися здоровим",
+    "english": "stay healthy",
+    "alternatives": [
+      "keep healthy",
+      "keep fit"
+    ],
+    "phrases": [
+      "Eat fruit to stay healthy.",
+      "What do you do to stay healthy?",
+      "You need sleep to stay healthy.",
+      "Grandma swims to stay healthy.",
+      "If you want to stay healthy, wash your hands.",
+      "We ride bikes to stay healthy."
+    ]
+  },
+  {
+    "id": "2449",
+    "ukrainian": "глибоко вдихнути",
+    "english": "take a deep breath",
+    "phrases": [
+      "Take a deep breath and relax.",
+      "I took a deep breath and jumped.",
+      "Take a deep breath, and then tell me what happened.",
+      "She took a deep breath and opened the letter.",
+      "Before you get angry, take a deep breath.",
+      "Take a deep breath. Can you smell the cookies?"
+    ]
+  },
+  {
+    "id": "2258",
+    "ukrainian": "затримати подих",
+    "english": "hold your breath",
+    "phrases": [
+      "Hold your breath and count to ten.",
+      "How long can you hold your breath?",
+      "I held my breath under the water.",
+      "Hold your breath, it smells terrible in here!",
+      "Everybody held their breath when he jumped.",
+      "You can't hold your breath forever."
+    ]
+  },
+  {
+    "id": "2212",
+    "ukrainian": "зберігати спокій",
+    "english": "stay calm",
+    "alternatives": [
+      "keep calm",
+      "stay cool",
+      "keep your cool"
+    ],
+    "phrases": [
+      "Stay calm and don't run.",
+      "It's hard to stay calm before a test.",
+      "Everybody stay calm! It's just a spider.",
+      "She stayed calm and called for help.",
+      "Try to stay calm.",
+      "How can you stay calm at a time like this?"
+    ]
+  },
+  {
+    "id": "2450",
+    "ukrainian": "розсердитися",
+    "english": "get angry",
+    "alternatives": [
+      "get mad"
+    ],
+    "phrases": [
+      "Please don't get angry.",
+      "Mom got angry because I was late.",
+      "He never gets angry.",
+      "Why did you get angry with me?",
+      "Don't get angry, it was an accident.",
+      "My brother gets angry when he loses."
+    ]
+  },
+  {
+    "id": "2451",
+    "ukrainian": "злякатися",
+    "english": "get scared",
+    "phrases": [
+      "I got scared and ran away.",
+      "Do you get scared in the dark?",
+      "Hold my hand if you get scared.",
+      "The cat gets scared when it hears thunder.",
+      "I never get scared... well, almost never.",
+      "The little boy got scared of the clown."
+    ]
+  },
+  {
+    "id": "2452",
+    "ukrainian": "занудьгувати",
+    "english": "get bored",
+    "phrases": [
+      "I get bored on long trips.",
+      "Bring a book in case you get bored.",
+      "He gets bored very easily.",
+      "Do you ever get bored at home?",
+      "We got bored and went outside.",
+      "I never get bored with this game."
+    ]
+  },
+  {
+    "id": "2453",
+    "ukrainian": "нервувати, хвилюватися",
+    "english": "feel nervous",
+    "alternatives": [
+      "be nervous"
+    ],
+    "phrases": [
+      "I feel nervous before every test.",
+      "Do you feel nervous?",
+      "It's normal to feel nervous on the first day.",
+      "She felt nervous before the concert.",
+      "I always feel nervous at the dentist's.",
+      "You don't have to feel nervous."
+    ]
+  },
+  {
+    "id": "2454",
+    "ukrainian": "почуватися винним",
+    "english": "feel guilty",
+    "phrases": [
+      "I feel guilty about lying to her.",
+      "Don't feel guilty, it wasn't your fault.",
+      "He felt guilty because he broke the vase.",
+      "Do you feel guilty now?",
+      "I ate the last cookie, and I don't feel guilty!",
+      "She felt guilty and told the truth."
+    ]
+  },
+  {
+    "id": "2455",
+    "ukrainian": "бачити поганий сон",
+    "english": "have a bad dream",
+    "alternatives": [
+      "have a nightmare"
+    ],
+    "phrases": [
+      "I had a bad dream last night.",
+      "Did you have a bad dream?",
+      "When I have a bad dream, I call my mom.",
+      "It's okay, you just had a bad dream.",
+      "She had a bad dream about a giant bee.",
+      "I hope I don't have a bad dream tonight."
+    ]
+  },
+  {
+    "id": "2456",
+    "ukrainian": "мати невдалий день",
+    "english": "have a bad day",
+    "phrases": [
+      "I'm having a bad day.",
+      "Did you have a bad day at school?",
+      "Everybody can have a bad day.",
+      "She had a bad day, so be nice to her.",
+      "When I have a bad day, I hug my dog.",
+      "Sorry I shouted. I had a bad day."
+    ]
+  },
+  {
+    "id": "2200",
+    "ukrainian": "дбати про, піклуватися про",
+    "english": "take care of",
+    "alternatives": [
+      "look after",
+      "care for"
+    ],
+    "phrases": [
+      "Can you take care of my cat?",
+      "I have to take care of my little brother.",
+      "Take care of yourself!",
+      "Who takes care of the plants?",
+      "She took care of me when I was sick.",
+      "If you want a dog, you have to take care of it."
+    ]
+  },
+  {
+    "id": "2457",
+    "ukrainian": "звикнути до",
+    "english": "get used to",
+    "phrases": [
+      "You'll get used to it.",
+      "I can't get used to my new glasses.",
+      "It took me a week to get used to the new school.",
+      "Did you get used to the cold?",
+      "I got used to getting up early.",
+      "The cat has to get used to the new house."
+    ]
+  }
+]

@@ -1,0 +1,143 @@
+@import '@fontsource-variable/nunito';
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/*
+ * Color themes. Soft backgrounds and no pure white or black: the app is used for an hour or two at a time.
+ * To add a theme, copy a block and add its name to THEMES in src/settings.ts.
+ */
+:root {
+  color-scheme: light;
+  --page: 227 233 230;
+  --surface: 242 245 243;
+  --field: 249 250 249;
+  --ink: 43 53 50;
+  --muted: 83 96 89;
+  --accent: 44 98 93;
+  --on-accent: 245 249 248;
+  --bar: 44 98 93;
+  --on-bar: 245 249 248;
+  --line: 198 208 204;
+  --edge: 116 130 125;
+  --ok: 220 234 223;
+  --ok-ink: 35 89 58;
+  --warn: 241 229 211;
+  --warn-ink: 116 69 16;
+  --danger: 142 59 50;
+  --scrim: 30 40 37;
+  --scrim-opacity: 0.4;
+}
+
+:root[data-theme='lavender'] {
+  --page: 230 228 237;
+  --surface: 244 243 248;
+  --field: 250 249 252;
+  --ink: 49 46 60;
+  --muted: 90 86 108;
+  --accent: 89 74 145;
+  --on-accent: 248 247 252;
+  --bar: 89 74 145;
+  --on-bar: 248 247 252;
+  --line: 204 200 216;
+  --edge: 127 121 145;
+  --scrim: 38 34 50;
+}
+
+/* Dark, but not black, with softened text: less glare in a dim room */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --page: 27 33 32;
+  --surface: 36 44 42;
+  --field: 31 38 37;
+  --ink: 210 218 214;
+  --muted: 159 171 166;
+  --accent: 143 196 188;
+  --on-accent: 21 32 30;
+  --bar: 44 78 73;
+  --on-bar: 210 218 214;
+  --line: 56 66 63;
+  --edge: 116 130 125;
+  --ok: 34 53 43;
+  --ok-ink: 166 212 181;
+  --warn: 58 48 35;
+  --warn-ink: 228 192 143;
+  --danger: 229 167 159;
+  --scrim: 8 12 11;
+  --scrim-opacity: 0.6;
+}
+
+html {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+#root {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overflow-anchor: none;
+}
+
+body {
+  @apply bg-page font-sans font-medium text-ink;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scrollbar-color: rgb(var(--edge) / 0.6) transparent;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid rgb(var(--accent) / 0.55);
+    outline-offset: 2px;
+  }
+}
+
+input::placeholder {
+  color: rgb(var(--muted));
+  opacity: 1;
+}
+
+@layer components {
+  /* The usual outline is hardly visible on the colored bar */
+  .bar :focus-visible {
+    outline-color: rgb(var(--on-bar) / 0.8);
+  }
+
+  /* dvh is the height that is really visible on phones, without the browser bars */
+  .dialog-panel {
+    max-height: calc(90dvh - 16px);
+  }
+
+  .side-panel {
+    height: 100dvh;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  /* Rows outside the screen are not drawn: the list of all words has more than a thousand of them */
+  .list-row {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 53px;
+  }
+
+  .text-button {
+    @apply h-11 whitespace-nowrap rounded-[10px] px-3 font-bold text-accent hover:bg-accent/10 disabled:cursor-not-allowed disabled:text-muted disabled:opacity-60;
+  }
+
+  .icon-button {
+    @apply grid h-11 w-11 shrink-0 place-items-center rounded-full hover:bg-accent/10 disabled:cursor-not-allowed disabled:opacity-40;
+  }
+}

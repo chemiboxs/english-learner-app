@@ -1,0 +1,372 @@
+[
+  {
+    "id": "2191",
+    "ukrainian": "веселитися, весело проводити час",
+    "english": "have fun",
+    "phrases": [
+      "Have fun at the party!",
+      "We had so much fun at the zoo.",
+      "Did you have fun today?",
+      "You don't need money to have fun.",
+      "Let's go outside and have fun!",
+      "I always have fun with my cousins."
+    ]
+  },
+  {
+    "id": "2192",
+    "ukrainian": "добре провести час",
+    "english": "have a good time",
+    "alternatives": [
+      "have a great time"
+    ],
+    "phrases": [
+      "Did you have a good time?",
+      "We had a really good time at the beach.",
+      "Have a good time at camp!",
+      "I hope you have a good time.",
+      "Everybody had a good time at the party.",
+      "You can't have a good time if you're worried."
+    ]
+  },
+  {
+    "id": "2431",
+    "ukrainian": "влаштувати вечірку",
+    "english": "have a party",
+    "alternatives": [
+      "throw a party"
+    ],
+    "phrases": [
+      "Let's have a party!",
+      "I'm having a party on Saturday.",
+      "We had a party in the garden.",
+      "Can I have a party for my birthday?",
+      "They're having a party next door.",
+      "We can't have a party without music!"
+    ]
+  },
+  {
+    "id": "2432",
+    "ukrainian": "загадати бажання",
+    "english": "make a wish",
+    "phrases": [
+      "Close your eyes and make a wish.",
+      "Look, a falling star! Make a wish!",
+      "Did you make a wish?",
+      "Make a wish and blow out the candles.",
+      "I made a wish, but I can't tell you.",
+      "You can only make one wish."
+    ]
+  },
+  {
+    "id": "2433",
+    "ukrainian": "робити щось по черзі",
+    "english": "take turns",
+    "phrases": [
+      "Let's take turns.",
+      "There's only one bike, so we take turns.",
+      "Take turns, everybody will get a chance.",
+      "We took turns reading the story.",
+      "Why can't you two take turns?",
+      "Mom and Dad take turns cooking dinner."
+    ]
+  },
+  {
+    "id": "2434",
+    "ukrainian": "грати в гру",
+    "english": "play a game",
+    "phrases": [
+      "Let's play a game!",
+      "Do you want to play a game with me?",
+      "We played a game in the car.",
+      "I'm bored. Can we play a game?",
+      "It takes four people to play this game.",
+      "Grandma likes to play a game of cards."
+    ]
+  },
+  {
+    "id": "2266",
+    "ukrainian": "виграти гру",
+    "english": "win a game",
+    "alternatives": [
+      "win the game"
+    ],
+    "phrases": [
+      "Hooray, we won the game!",
+      "You can't win every game.",
+      "I never win a game against my sister.",
+      "It feels great to win a game!",
+      "Our team won the game by one point.",
+      "You have to score three points to win the game."
+    ]
+  },
+  {
+    "id": "2435",
+    "ukrainian": "програти гру",
+    "english": "lose a game",
+    "alternatives": [
+      "lose the game"
+    ],
+    "phrases": [
+      "Nobody likes to lose a game.",
+      "We lost the game, but we had fun.",
+      "Don't cry if you lose a game.",
+      "Our team never loses a game at home.",
+      "If you lose the game, you wash the dishes!",
+      "They lost the game in the last minute."
+    ]
+  },
+  {
+    "id": "2267",
+    "ukrainian": "виграти приз",
+    "english": "win a prize",
+    "phrases": [
+      "I won a prize!",
+      "You can win a prize if you answer the question.",
+      "She won first prize for her picture.",
+      "Everybody wants to win a prize.",
+      "My dog won a prize for the funniest costume.",
+      "How do I win a prize?"
+    ]
+  },
+  {
+    "id": "2436",
+    "ukrainian": "побити рекорд",
+    "english": "break a record",
+    "alternatives": [
+      "break the record"
+    ],
+    "phrases": [
+      "He broke the school record.",
+      "She wants to break a record.",
+      "I ran so fast that I broke my own record!",
+      "Nobody can break his record.",
+      "Do you think she'll break the world record?",
+      "You have to train hard to break a record."
+    ]
+  },
+  {
+    "id": "2343",
+    "ukrainian": "дивитися фільм",
+    "english": "watch a movie",
+    "british": [
+      "watch a film"
+    ],
+    "phrases": [
+      "Let's watch a movie tonight!",
+      "We watched a movie about pirates.",
+      "Do you want to watch a movie or play?",
+      "I can't sleep when I watch a scary movie.",
+      "It's movie night, so we can watch a movie in bed!",
+      "We ate popcorn and watched a movie."
+    ]
+  },
+  {
+    "id": "2202",
+    "ukrainian": "фотографувати, зробити фото",
+    "english": "take a photo",
+    "alternatives": [
+      "take a picture"
+    ],
+    "phrases": [
+      "Could you take a photo of my family?",
+      "Don't move! I'm taking a photo.",
+      "I took a photo of a squirrel.",
+      "Don't take a photo now, my hair is a mess!",
+      "You can't take photos in this museum.",
+      "Stand here and I'll take a photo."
+    ]
+  },
+  {
+    "id": "2437",
+    "ukrainian": "їздити на велосипеді",
+    "english": "ride a bike",
+    "alternatives": [
+      "ride a bicycle"
+    ],
+    "phrases": [
+      "Can you ride a bike?",
+      "My dad taught me to ride a bike.",
+      "She rides her bike to school.",
+      "Wear a helmet when you ride a bike.",
+      "He rode his bike into a tree!",
+      "It's fun to ride a bike in the park."
+    ]
+  },
+  {
+    "id": "2232",
+    "ukrainian": "піти поплавати, ходити плавати",
+    "english": "go swimming",
+    "alternatives": [
+      "go for a swim"
+    ],
+    "phrases": [
+      "Let's go swimming!",
+      "We go swimming every Saturday.",
+      "It's too cold to go swimming.",
+      "Can we go swimming in the lake?",
+      "We went swimming and saw a turtle.",
+      "You shouldn't go swimming alone."
+    ]
+  },
+  {
+    "id": "2234",
+    "ukrainian": "піти в похід з наметами",
+    "english": "go camping",
+    "phrases": [
+      "We go camping every summer.",
+      "I love to go camping with my dad.",
+      "Let's go camping by the river.",
+      "We went camping, and it rained all night.",
+      "I want to go camping under the stars.",
+      "Take a flashlight when you go camping."
+    ]
+  },
+  {
+    "id": "2235",
+    "ukrainian": "піти на риболовлю",
+    "english": "go fishing",
+    "phrases": [
+      "Grandpa and I go fishing on Sundays.",
+      "Do you want to go fishing?",
+      "We went fishing, but we only caught an old boot.",
+      "You have to be quiet when you go fishing.",
+      "Let's go fishing tomorrow morning.",
+      "My uncle gets up at five to go fishing."
+    ]
+  },
+  {
+    "id": "2438",
+    "ukrainian": "поїхати у відпустку, на канікули",
+    "english": "go on vacation",
+    "british": [
+      "go on holiday"
+    ],
+    "phrases": [
+      "Did you go on vacation this year?",
+      "We go on vacation in July.",
+      "I can't wait to go on vacation!",
+      "They went on vacation to Italy.",
+      "Who feeds the cat when you go on vacation?",
+      "Let's go on vacation to the mountains."
+    ]
+  },
+  {
+    "id": "2439",
+    "ukrainian": "поїхати в подорож",
+    "english": "take a trip",
+    "alternatives": [
+      "go on a trip"
+    ],
+    "phrases": [
+      "Let's take a trip to the sea.",
+      "We took a trip to London last year.",
+      "I want to take a trip around the world.",
+      "Our class is taking a trip to the museum.",
+      "They took a trip on a boat.",
+      "Let's take a trip this weekend."
+    ]
+  },
+  {
+    "id": "2440",
+    "ukrainian": "зібрати сумку",
+    "english": "pack a bag",
+    "alternatives": [
+      "pack your bag",
+      "pack your bags"
+    ],
+    "phrases": [
+      "Pack a bag, we're leaving in an hour.",
+      "Did you pack your bag for school?",
+      "He packed a bag and left.",
+      "I packed my bag last night.",
+      "Help me pack a bag for the beach.",
+      "She packed her bags with ten books and no socks."
+    ]
+  },
+  {
+    "id": "2213",
+    "ukrainian": "сісти на автобус",
+    "english": "catch a bus",
+    "alternatives": [
+      "take a bus",
+      "catch the bus",
+      "take the bus"
+    ],
+    "phrases": [
+      "We can catch a bus to the center.",
+      "I have to run to catch the bus.",
+      "Where can I catch a bus to the zoo?",
+      "It's too far to walk, so let's catch a bus.",
+      "We caught the last bus home.",
+      "She gets up at six to catch the bus."
+    ]
+  },
+  {
+    "id": "2441",
+    "ukrainian": "запізнитися на автобус",
+    "english": "miss the bus",
+    "alternatives": [
+      "miss a bus"
+    ],
+    "phrases": [
+      "Hurry up, or we'll miss the bus!",
+      "I missed the bus this morning.",
+      "If you miss the bus, call me.",
+      "We missed the bus and had to walk.",
+      "He always misses the bus on Mondays.",
+      "I don't want to miss the bus again."
+    ]
+  },
+  {
+    "id": "2225",
+    "ukrainian": "заблукати",
+    "english": "get lost",
+    "phrases": [
+      "Take a map so you don't get lost.",
+      "We got lost in the forest.",
+      "It's easy to get lost in this city.",
+      "Stay with me, or you'll get lost.",
+      "I got lost on my first day at school.",
+      "How did you get lost in a supermarket?"
+    ]
+  },
+  {
+    "id": "2271",
+    "ukrainian": "великий затор, багато машин на дорозі",
+    "english": "heavy traffic",
+    "phrases": [
+      "We were late because of heavy traffic.",
+      "There's always heavy traffic on Fridays.",
+      "I hate sitting in heavy traffic.",
+      "The heavy traffic made us miss the plane.",
+      "Let's leave early, before the heavy traffic starts.",
+      "We were stuck in heavy traffic for an hour."
+    ]
+  },
+  {
+    "id": "2272",
+    "ukrainian": "сильний дощ, злива",
+    "english": "heavy rain",
+    "phrases": [
+      "We couldn't play because of the heavy rain.",
+      "Heavy rain is coming tonight.",
+      "We got wet in the heavy rain.",
+      "The heavy rain lasted all night.",
+      "You can't see anything in this heavy rain.",
+      "After the heavy rain, the road was a river."
+    ]
+  },
+  {
+    "id": "2280",
+    "ukrainian": "сильний вітер",
+    "english": "strong wind",
+    "phrases": [
+      "The strong wind broke our umbrella.",
+      "A strong wind blew my hat away.",
+      "You can't fly a kite in such a strong wind.",
+      "There's a strong wind today, so wear a jacket.",
+      "The strong wind knocked down a tree.",
+      "The tent flew away in the strong wind."
+    ]
+  }
+]

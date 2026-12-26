@@ -1,0 +1,699 @@
+[
+  {
+    "id": "263",
+    "ukrainian": "футбол",
+    "english": "football",
+    "alternatives": [
+      "soccer"
+    ],
+    "phrases": [
+      "My brother never stops talking about football.",
+      "I'm not very good at football, but I love it.",
+      "We couldn't play football because the field was too wet.",
+      "My dad gets really excited when he watches football.",
+      "My brother hurt his knee playing football.",
+      "Which football team do you support?"
+    ]
+  },
+  {
+    "id": "264",
+    "ukrainian": "баскетбол",
+    "english": "basketball",
+    "phrases": [
+      "You don't have to be tall to play basketball.",
+      "We lost the basketball game by one point.",
+      "He practices basketball in front of his garage every night.",
+      "I got a real basketball for my birthday.",
+      "My sister is the best basketball player in her school.",
+      "Can we play basketball instead of football today?"
+    ]
+  },
+  {
+    "id": "265",
+    "ukrainian": "волейбол",
+    "english": "volleyball",
+    "phrases": [
+      "We need one more person for volleyball.",
+      "The volleyball hit me right in the face.",
+      "My mom used to play volleyball at school.",
+      "Our volleyball team won every game this year.",
+      "They were playing volleyball on the beach all day.",
+      "My arms were red after volleyball."
+    ]
+  },
+  {
+    "id": "266",
+    "ukrainian": "теніс",
+    "english": "tennis",
+    "phrases": [
+      "Do you want to play tennis on Saturday?",
+      "I lost my tennis ball over the fence again.",
+      "She's been playing tennis since she was five.",
+      "The final tennis match lasted almost five hours.",
+      "My friend wants to learn how to play tennis.",
+      "I prefer table tennis because it's faster."
+    ]
+  },
+  {
+    "id": "949",
+    "ukrainian": "шахи",
+    "english": "chess",
+    "phrases": [
+      "Do you want a game of chess?",
+      "My grandpa always beats me at chess.",
+      "I don't know how to play chess.",
+      "We played a game of chess after dinner.",
+      "We play chess online.",
+      "A game of chess can last for hours."
+    ]
+  },
+  {
+    "id": "948",
+    "ukrainian": "команда; група",
+    "english": "team",
+    "phrases": [
+      "There are eleven players in a football team.",
+      "I'm on the school basketball team.",
+      "Our team is losing!",
+      "We make a great team.",
+      "The best team didn't win.",
+      "Nobody picked me for their team."
+    ]
+  },
+  {
+    "id": "731",
+    "ukrainian": "вигравати",
+    "english": "win",
+    "phrases": [
+      "Who won?",
+      "We won three to one!",
+      "I never win anything.",
+      "You can't always win.",
+      "She won a trip to Paris!",
+      "I let my little sister win."
+    ]
+  },
+  {
+    "id": "719",
+    "ukrainian": "губити",
+    "english": "lose",
+    "phrases": [
+      "I've lost my keys again.",
+      "Don't lose this ticket!",
+      "We lost the match, but we played well.",
+      "I lose something every day.",
+      "She lost her voice after the concert.",
+      "I hate losing!"
+    ]
+  },
+  {
+    "id": "1163",
+    "ukrainian": "перегони",
+    "english": "race",
+    "phrases": [
+      "I'll give you a race to that tree!",
+      "Who won the race?",
+      "She fell in the middle of the race.",
+      "The race starts at ten.",
+      "We watched a car race on TV.",
+      "He came last in the race, but he finished."
+    ]
+  },
+  {
+    "id": "1160",
+    "ukrainian": "приз; нагорода",
+    "english": "prize",
+    "alternatives": [
+      "award"
+    ],
+    "phrases": [
+      "What's the prize?",
+      "She won a prize for her drawing.",
+      "First prize is a new bike!",
+      "There are prizes for everyone.",
+      "I've never won a prize before.",
+      "The prize was a huge box of chocolates."
+    ]
+  },
+  {
+    "id": "889",
+    "ukrainian": "тренер; автобус далекого сполучення",
+    "english": "coach",
+    "alternatives": [
+      "trainer"
+    ],
+    "phrases": [
+      "Our coach shouts a lot, but he's nice.",
+      "The coach told us to run faster.",
+      "My mom is the coach of our team.",
+      "The coach leaves at eight, so don't be late.",
+      "We went to Prague by coach.",
+      "I was sick on the coach."
+    ]
+  },
+  {
+    "id": "355",
+    "ukrainian": "правило",
+    "english": "rule",
+    "phrases": [
+      "What are the rules of this game?",
+      "That's against the rules!",
+      "The teacher explained a new grammar rule.",
+      "The first rule is: no phones at the table.",
+      "He broke the rules, so he's out.",
+      "There aren't many rules at our house."
+    ]
+  },
+  {
+    "id": "743",
+    "ukrainian": "спортзал",
+    "english": "gym",
+    "phrases": [
+      "We have PE in the gym when it rains.",
+      "My mom goes to the gym before work.",
+      "The gym smells of old socks!",
+      "The school party is in the gym.",
+      "I left my sneakers in the gym.",
+      "It was so hot in the gym today."
+    ]
+  },
+  {
+    "id": "143",
+    "ukrainian": "музика",
+    "english": "music",
+    "phrases": [
+      "Turn the music down, please! I'm trying to sleep.",
+      "What kind of music do you like?",
+      "I can't do my homework without music.",
+      "The music was so good that everyone started dancing.",
+      "Our music teacher can play five instruments.",
+      "I always listen to music when I'm on the bus."
+    ]
+  },
+  {
+    "id": "144",
+    "ukrainian": "пісня",
+    "english": "song",
+    "phrases": [
+      "This is my favorite song.",
+      "I can't get that song out of my head!",
+      "She sang a beautiful song at the concert.",
+      "Do you know the words of this song?",
+      "I heard this song on the radio.",
+      "He wrote a song about his home town."
+    ]
+  },
+  {
+    "id": "1272",
+    "ukrainian": "колядка, різдвяна пісня",
+    "english": "carol",
+    "alternatives": [
+      "Christmas carol"
+    ],
+    "phrases": [
+      "Let's sing a carol!",
+      "Which carol do you like best?",
+      "We sang a carol for our neighbors.",
+      "I know this carol by heart.",
+      "The children sang a Christmas carol.",
+      "Grandma taught me an old carol."
+    ]
+  },
+  {
+    "id": "844",
+    "ukrainian": "гітара",
+    "english": "guitar",
+    "phrases": [
+      "Can you play the guitar?",
+      "I've been learning the guitar for a year.",
+      "I broke a string on my guitar.",
+      "My dad plays the guitar in a band.",
+      "She got a guitar for Christmas.",
+      "My fingers hurt from playing the guitar."
+    ]
+  },
+  {
+    "id": "929",
+    "ukrainian": "концерт",
+    "english": "concert",
+    "phrases": [
+      "The concert was amazing!",
+      "We've got tickets for the concert on Friday.",
+      "My ears hurt after the concert.",
+      "I'm singing in the school concert.",
+      "It was my first ever concert.",
+      "They canceled the concert because of the rain."
+    ]
+  },
+  {
+    "id": "846",
+    "ukrainian": "фільм",
+    "english": "movie",
+    "british": [
+      "film"
+    ],
+    "phrases": [
+      "The movie was so funny that I cried.",
+      "What's the movie about?",
+      "I've seen that movie three times.",
+      "It's the best movie I've ever seen.",
+      "I fell asleep during the movie.",
+      "Is it a scary movie?"
+    ]
+  },
+  {
+    "id": "928",
+    "ukrainian": "мультфільм",
+    "english": "cartoon",
+    "phrases": [
+      "This cartoon makes me laugh every time.",
+      "I watched cartoons all morning.",
+      "Even my dad loves this cartoon.",
+      "This cartoon is about a talking dog.",
+      "Cartoons aren't just for kids!",
+      "I watch cartoons in English."
+    ]
+  },
+  {
+    "id": "931",
+    "ukrainian": "театр",
+    "english": "theater",
+    "british": [
+      "theatre"
+    ],
+    "phrases": [
+      "We went to the theater with our class.",
+      "The theater was almost full.",
+      "My aunt is an actor at this theater.",
+      "Please turn off your phones in the theater.",
+      "I'd rather go to the theater than the cinema.",
+      "The lights in the theater went down."
+    ]
+  },
+  {
+    "id": "845",
+    "ukrainian": "музичний гурт",
+    "english": "band",
+    "alternatives": [
+      "group"
+    ],
+    "phrases": [
+      "My cousin sings in a band.",
+      "He plays guitar in a local band.",
+      "The band played for three hours.",
+      "They need a drummer for their band.",
+      "I've never heard of that band.",
+      "The school band played at the party."
+    ]
+  },
+  {
+    "id": "510",
+    "ukrainian": "пірнати",
+    "english": "dive",
+    "phrases": [
+      "You can't dive here. It isn't deep enough.",
+      "I'm learning to dive this summer.",
+      "He dived in with all his clothes on!",
+      "Whales can dive for more than an hour.",
+      "She dived into the lake to get my ring.",
+      "We went diving and saw a turtle."
+    ]
+  },
+  {
+    "id": "847",
+    "ukrainian": "картина; фотографія; зображення",
+    "english": "picture",
+    "alternatives": [
+      "photo",
+      "painting",
+      "image"
+    ],
+    "phrases": [
+      "Can you take a picture of us?",
+      "Who's that in the picture?",
+      "I drew a picture of our cat.",
+      "That's a great picture of you!",
+      "This book has no pictures!",
+      "I hung the picture above my bed."
+    ]
+  },
+  {
+    "id": "947",
+    "ukrainian": "хобі; захоплення",
+    "english": "hobby",
+    "phrases": [
+      "Do you have any hobbies?",
+      "My dad has a strange hobby. He collects spoons!",
+      "It started as a hobby, but now it's his job.",
+      "My new hobby is baking.",
+      "It's an expensive hobby.",
+      "Having a hobby is a good way to relax."
+    ]
+  },
+  {
+    "id": "292",
+    "ukrainian": "лялька",
+    "english": "doll",
+    "phrases": [
+      "My sister talks to her dolls when she thinks nobody's listening.",
+      "One of the doll's arms has come off.",
+      "She won't go anywhere without her doll.",
+      "My grandma still has her old doll.",
+      "That doll in the horror film was so scary!",
+      "We made little dolls out of socks."
+    ]
+  },
+  {
+    "id": "293",
+    "ukrainian": "робот",
+    "english": "robot",
+    "phrases": [
+      "I wish I had a robot to do my homework!",
+      "We built a robot out of old boxes.",
+      "The robot can follow you around the room.",
+      "I gave my robot a funny name.",
+      "In the film, the robot wants to be human.",
+      "This robot cleans the floor while we're at school."
+    ]
+  },
+  {
+    "id": "956",
+    "ukrainian": "повітряна кулька",
+    "english": "balloon",
+    "phrases": [
+      "My balloon burst!",
+      "The little boy let go of his balloon and cried.",
+      "We need to blow up twenty balloons.",
+      "There's a balloon stuck in that tree.",
+      "The cat's scared of the balloons.",
+      "We threw water balloons at each other."
+    ]
+  },
+  {
+    "id": "146",
+    "ukrainian": "дитячий майданчик",
+    "english": "playground",
+    "phrases": [
+      "My little sister cried when we had to leave the playground.",
+      "They're building a new playground near our house.",
+      "I fell off the swing in the playground and hurt my arm.",
+      "We always meet at the playground after lunch.",
+      "It rained all morning, so the playground was empty.",
+      "There's a new slide in the playground."
+    ]
+  },
+  {
+    "id": "294",
+    "ukrainian": "подарунок",
+    "english": "gift",
+    "alternatives": [
+      "present"
+    ],
+    "phrases": [
+      "I still need to buy a gift for my mom.",
+      "Thank you for the gift! I love it.",
+      "The best gift I ever got was my dog.",
+      "She made all her gifts by hand this year.",
+      "Can I open my gift now?",
+      "This watch was a gift from my grandpa."
+    ]
+  },
+  {
+    "id": "298",
+    "ukrainian": "свічка",
+    "english": "candle",
+    "phrases": [
+      "Blow out the candles and make a wish!",
+      "The lights went out, so we lit some candles.",
+      "This candle smells like vanilla.",
+      "Don't touch the candle. It's hot!",
+      "You forgot to blow out the candle.",
+      "There are three candles on the cake."
+    ]
+  },
+  {
+    "id": "1137",
+    "ukrainian": "вдаряти",
+    "english": "hit",
+    "phrases": [
+      "The ball hit me in the face.",
+      "Don't hit your brother!",
+      "I hit my head on the shelf.",
+      "A tree fell and hit our car.",
+      "She hit the ball really hard.",
+      "Oh no, I hit the wrong key!"
+    ]
+  },
+  {
+    "id": "1147",
+    "ukrainian": "тренуватися (щоб навчитися)",
+    "english": "practice",
+    "british": [
+      "practise"
+    ],
+    "phrases": [
+      "You need to practice every day.",
+      "I'm practicing for the concert.",
+      "We practice in the gym after school.",
+      "She practiced the song until it was perfect.",
+      "I practice my English with my cousin.",
+      "The band practices in our garage every weekend."
+    ]
+  },
+  {
+    "id": "625",
+    "ukrainian": "приєднуватися",
+    "english": "join",
+    "phrases": [
+      "Can I join you?",
+      "Come and join us!",
+      "My sister wants to join a dance class.",
+      "Do you want to join our game?",
+      "She joined the class in the middle of the year.",
+      "More than a thousand people have joined our club."
+    ]
+  },
+  {
+    "id": "623",
+    "ukrainian": "збирати",
+    "english": "collect",
+    "alternatives": [
+      "gather"
+    ],
+    "phrases": [
+      "Do you collect anything?",
+      "My cousin collects stamps from all over the world.",
+      "We collected shells on the beach.",
+      "Dad collects me from school at four.",
+      "The teacher collected our phones.",
+      "We're collecting money for the animal shelter."
+    ]
+  },
+  {
+    "id": "82",
+    "ukrainian": "кращий",
+    "english": "better",
+    "phrases": [
+      "My English is better than it was last year.",
+      "This book is better than the film.",
+      "It's better to ask for help than to sit there and worry.",
+      "I was ill last week, but I'm much better now.",
+      "You'll feel better if you get some sleep.",
+      "I like this song better than the other one."
+    ]
+  },
+  {
+    "id": "83",
+    "ukrainian": "найкращий",
+    "english": "best",
+    "phrases": [
+      "It's best to go early, before the line gets too long.",
+      "She's the best student in our class.",
+      "This is the best cake I have ever eaten.",
+      "Today was the best day of my vacation.",
+      "I did my best, but the other team was too strong.",
+      "Anna is my best friend."
+    ]
+  },
+  {
+    "id": "1156",
+    "ukrainian": "ідеальний",
+    "english": "perfect",
+    "phrases": [
+      "That's perfect! Thank you!",
+      "It was a perfect day for the beach.",
+      "We need a perfect plan.",
+      "These shoes are a perfect fit.",
+      "Your English doesn't have to be perfect.",
+      "I've found the perfect present for her."
+    ]
+  },
+  {
+    "id": "593",
+    "ukrainian": "популярний (який подобається багатьом людям)",
+    "english": "popular",
+    "phrases": [
+      "This is the most popular game at our school.",
+      "That café is popular, so get there early.",
+      "Why is this song so popular?",
+      "Football is popular all over the world.",
+      "He's popular because he's funny and kind.",
+      "What's the most popular name in your country?"
+    ]
+  },
+  {
+    "id": "672",
+    "ukrainian": "відомий",
+    "english": "famous",
+    "alternatives": [
+      "well-known"
+    ],
+    "phrases": [
+      "One day I'm going to be famous!",
+      "Is he famous? I've never heard of him.",
+      "This town is famous for its chocolate.",
+      "I sat next to a famous singer on the plane!",
+      "It's the most famous painting in the world.",
+      "Would you like to be famous?"
+    ]
+  },
+  {
+    "id": "811",
+    "ukrainian": "правдивий (не вигаданий)",
+    "english": "true",
+    "phrases": [
+      "Is it true that you met him?",
+      "That's not true!",
+      "The film is based on a true story.",
+      "It's too good to be true.",
+      "A true friend is always there for you.",
+      "I hope your dream comes true."
+    ]
+  },
+  {
+    "id": "1035",
+    "ukrainian": "чудовий; приголомшливий",
+    "english": "awesome",
+    "british": [
+      "brilliant"
+    ],
+    "phrases": [
+      "That's awesome!",
+      "Your new bike looks awesome!",
+      "We had an awesome time at camp.",
+      "You did an awesome job!",
+      "The view from the top was awesome.",
+      "Your sister's awesome!"
+    ]
+  },
+  {
+    "id": "818",
+    "ukrainian": "тільки; лише",
+    "english": "only",
+    "alternatives": [
+      "just"
+    ],
+    "phrases": [
+      "There was only one cookie in the box.",
+      "I was only joking.",
+      "It's only five minutes from here.",
+      "She's the only girl on the team.",
+      "Only two people knew the answer.",
+      "It's only a game!"
+    ]
+  },
+  {
+    "id": "594",
+    "ukrainian": "щойно (зовсім недавно)",
+    "english": "just",
+    "phrases": [
+      "I've just woken up.",
+      "We've just had lunch.",
+      "I just saw your brother at the shop.",
+      "The train has just left!",
+      "She just told me the good news.",
+      "I've just washed the floor, so don't walk on it."
+    ]
+  },
+  {
+    "id": "391",
+    "ukrainian": "можливо",
+    "english": "maybe",
+    "alternatives": [
+      "perhaps"
+    ],
+    "phrases": [
+      "Maybe we'll go swimming tomorrow.",
+      "Maybe she didn't get your message.",
+      "Are you coming? Maybe. I'm not sure.",
+      "Maybe it's better if we wait.",
+      "Maybe next time!",
+      "It costs maybe ten or fifteen euros."
+    ]
+  },
+  {
+    "id": "1123",
+    "ukrainian": "один раз; одного разу",
+    "english": "once",
+    "phrases": [
+      "I've only been there once.",
+      "We go swimming once a week.",
+      "I once found a snake in my shoe!",
+      "Can I try it just once?",
+      "Once upon a time, there was a little bear.",
+      "My dad once met the president."
+    ]
+  },
+  {
+    "id": "1124",
+    "ukrainian": "двічі",
+    "english": "twice",
+    "phrases": [
+      "I've read this book twice.",
+      "Brush your teeth twice a day.",
+      "Think twice before you say yes.",
+      "We've already played this game twice.",
+      "It's twice as big as mine.",
+      "He called me twice last night."
+    ]
+  },
+  {
+    "id": "569",
+    "ukrainian": "запрошувати",
+    "english": "invite",
+    "phrases": [
+      "How many people did you invite?",
+      "They didn't invite me, and I was really sad.",
+      "Can I invite a friend for dinner?",
+      "She invited the whole class to her party.",
+      "Thanks for inviting us!",
+      "We've been invited to a wedding."
+    ]
+  },
+  {
+    "id": "930",
+    "ukrainian": "клуб",
+    "english": "club",
+    "phrases": [
+      "Are you in any clubs at school?",
+      "She goes to a book club every week.",
+      "Our club meets every Thursday.",
+      "We've started a secret club!",
+      "My brother plays for a football club.",
+      "They danced at the club all night."
+    ]
+  },
+  {
+    "id": "1128",
+    "ukrainian": "ще один",
+    "english": "another",
+    "phrases": [
+      "Can I have another cookie?",
+      "Let's try another way.",
+      "We need another chair.",
+      "I'll do it another day.",
+      "This one's broken. Do you have another?",
+      "It'll take another ten minutes."
+    ]
+  }
+]

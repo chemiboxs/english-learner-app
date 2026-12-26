@@ -1,0 +1,689 @@
+[
+  {
+    "id": "1223",
+    "ukrainian": "пристрій",
+    "english": "device",
+    "phrases": [
+      "You can play it on any device.",
+      "What device are you using?",
+      "Turn off every device before bed.",
+      "This little device can find your keys.",
+      "My dad fixes broken devices.",
+      "Connect your device to the TV."
+    ]
+  },
+  {
+    "id": "1224",
+    "ukrainian": "застосунок",
+    "english": "app",
+    "alternatives": [
+      "application"
+    ],
+    "phrases": [
+      "What's your favorite app?",
+      "This app helps me learn English.",
+      "I deleted that app, it was boring.",
+      "Open the app and tap the star.",
+      "Is this app free?",
+      "There's an app for everything!"
+    ]
+  },
+  {
+    "id": "1225",
+    "ukrainian": "значок (на екрані)",
+    "english": "icon",
+    "phrases": [
+      "Tap the green icon.",
+      "The icon looks like a little house.",
+      "I can't find the icon for my game.",
+      "What does this icon mean?",
+      "Put the icon on the first screen.",
+      "Each app has its own icon."
+    ]
+  },
+  {
+    "id": "1226",
+    "ukrainian": "торкнутися, натиснути (на екран)",
+    "english": "tap",
+    "phrases": [
+      "Tap the screen to start.",
+      "Tap here to see the picture.",
+      "Just tap the red button.",
+      "Don't tap so hard, you'll break it!",
+      "Tap twice to jump.",
+      "If you tap this, the music stops."
+    ]
+  },
+  {
+    "id": "1227",
+    "ukrainian": "провести пальцем (по екрану)",
+    "english": "swipe",
+    "phrases": [
+      "Swipe left to see the next photo.",
+      "Swipe up to open it.",
+      "My grandma doesn't know how to swipe.",
+      "Swipe down to close the game.",
+      "You have to swipe fast to cut the fruit.",
+      "Don't swipe yet, I'm still looking!"
+    ]
+  },
+  {
+    "id": "1228",
+    "ukrainian": "прокручувати (сторінку)",
+    "english": "scroll",
+    "phrases": [
+      "Scroll down to find the answer.",
+      "Scroll up, I missed something.",
+      "I had to scroll for a long time.",
+      "Don't scroll so fast, I'm reading!",
+      "If you scroll down, you'll see the map.",
+      "He can scroll on his phone for hours."
+    ]
+  },
+  {
+    "id": "1229",
+    "ukrainian": "перетягувати (по екрану, по землі)",
+    "english": "drag",
+    "phrases": [
+      "Drag the picture to the left.",
+      "Drag the word into the box.",
+      "I had to drag my sister out of the store.",
+      "Drag this file to the folder.",
+      "The bag was so heavy that I had to drag it.",
+      "Use one finger to drag the car."
+    ]
+  },
+  {
+    "id": "1230",
+    "ukrainian": "встановити (програму)",
+    "english": "install",
+    "phrases": [
+      "Can I install this game?",
+      "Ask your mom before you install anything.",
+      "It takes a minute to install.",
+      "Dad helped me install the app.",
+      "I can't install it, my phone is full.",
+      "Install it and play with us!"
+    ]
+  },
+  {
+    "id": "1231",
+    "ukrainian": "оновити (програму, дані)",
+    "english": "update",
+    "phrases": [
+      "You need to update the game.",
+      "My phone wants to update again.",
+      "Update the app, and it will work.",
+      "Don't update it now, we're playing!",
+      "I forgot to update my computer.",
+      "They update the news every hour."
+    ]
+  },
+  {
+    "id": "1232",
+    "ukrainian": "покращити, перейти на кращу версію",
+    "english": "upgrade",
+    "phrases": [
+      "I want to upgrade my sword.",
+      "You need fifty coins to upgrade your car.",
+      "Dad wants to upgrade his old computer.",
+      "Upgrade your shield before the fight.",
+      "Let's upgrade our house in the game.",
+      "It's expensive to upgrade everything."
+    ]
+  },
+  {
+    "id": "1233",
+    "ukrainian": "завантажити (в інтернет)",
+    "english": "upload",
+    "phrases": [
+      "Can I upload this video?",
+      "Upload your picture here.",
+      "Don't upload photos of me!",
+      "It takes too long to upload.",
+      "She wants to upload her song.",
+      "I'll upload my homework tonight."
+    ]
+  },
+  {
+    "id": "1234",
+    "ukrainian": "видалити, стерти",
+    "english": "delete",
+    "alternatives": [
+      "erase"
+    ],
+    "phrases": [
+      "Don't delete my game!",
+      "I want to delete this photo, I look silly.",
+      "Did you delete my message?",
+      "Delete the last word.",
+      "If you delete it, it's gone.",
+      "Oops, I didn't mean to delete that."
+    ]
+  },
+  {
+    "id": "1235",
+    "ukrainian": "прибрати, забрати (звідкись)",
+    "english": "remove",
+    "alternatives": [
+      "take away"
+    ],
+    "phrases": [
+      "Please remove your bag from the chair.",
+      "Can you remove this sticker?",
+      "They had to remove the old tree.",
+      "Remove the lid and look inside.",
+      "How do I remove a player from the team?",
+      "Mom used salt to remove the spot."
+    ]
+  },
+  {
+    "id": "1236",
+    "ukrainian": "скасувати",
+    "english": "cancel",
+    "alternatives": [
+      "call off"
+    ],
+    "phrases": [
+      "We had to cancel the trip.",
+      "Press the red button to cancel.",
+      "Please don't cancel the party!",
+      "I want to cancel my order.",
+      "They may cancel the game because of the rain.",
+      "Did you cancel it by mistake?"
+    ]
+  },
+  {
+    "id": "1237",
+    "ukrainian": "підтвердити",
+    "english": "confirm",
+    "phrases": [
+      "Please confirm your password.",
+      "Tap here to confirm.",
+      "You have to confirm your email first.",
+      "Mom called the hotel to confirm.",
+      "Can you confirm that you're coming?",
+      "Click yes to confirm."
+    ]
+  },
+  {
+    "id": "1238",
+    "ukrainian": "вставити (скопійований текст)",
+    "english": "paste",
+    "phrases": [
+      "Copy the link and paste it here.",
+      "I can't paste the picture.",
+      "Where should I paste this text?",
+      "Click here to paste.",
+      "Just copy and paste!",
+      "Paste your answer in the box."
+    ]
+  },
+  {
+    "id": "1239",
+    "ukrainian": "прикріпити",
+    "english": "attach",
+    "phrases": [
+      "Don't forget to attach the photo.",
+      "I'll attach the file to my email.",
+      "Attach the rope to the tree.",
+      "How do I attach a picture?",
+      "He forgot to attach his homework.",
+      "Attach your name to the bag."
+    ]
+  },
+  {
+    "id": "1240",
+    "ukrainian": "розблокувати; відімкнути",
+    "english": "unlock",
+    "phrases": [
+      "I can't unlock my phone.",
+      "Use this key to unlock the door.",
+      "You unlock a new hero on level ten.",
+      "Unlock the gate, please.",
+      "My sister knows how to unlock my tablet!",
+      "Finish the quest to unlock the map."
+    ]
+  },
+  {
+    "id": "1241",
+    "ukrainian": "папка",
+    "english": "folder",
+    "phrases": [
+      "Put the photos in this folder.",
+      "I can't find the folder with my games.",
+      "Make a new folder for school.",
+      "The folder is empty!",
+      "What's in the secret folder?",
+      "I keep my drawings in a blue folder."
+    ]
+  },
+  {
+    "id": "1242",
+    "ukrainian": "документ",
+    "english": "document",
+    "phrases": [
+      "Save the document before you close it.",
+      "I lost my document and had to write it again.",
+      "Open the document and read page two.",
+      "Is this an important document?",
+      "Dad has to sign a document.",
+      "My document has ten pages."
+    ]
+  },
+  {
+    "id": "1243",
+    "ukrainian": "скріншот, знімок екрана",
+    "english": "screenshot",
+    "alternatives": [
+      "screen shot"
+    ],
+    "phrases": [
+      "Take a screenshot!",
+      "Send me a screenshot of your score.",
+      "I made a screenshot of the map.",
+      "This screenshot is so funny.",
+      "How do you take a screenshot on this phone?",
+      "I have a screenshot, so I can prove it!"
+    ]
+  },
+  {
+    "id": "1244",
+    "ukrainian": "селфі",
+    "english": "selfie",
+    "phrases": [
+      "Let's take a selfie!",
+      "I took a selfie with a llama.",
+      "Everyone looks funny in this selfie.",
+      "My grandma sent me a selfie.",
+      "Is that a selfie or did someone help you?",
+      "The monkey took a selfie with his phone."
+    ]
+  },
+  {
+    "id": "291",
+    "ukrainian": "камера",
+    "english": "camera",
+    "phrases": [
+      "Smile for the camera!",
+      "This phone has a really good camera.",
+      "I dropped my camera in the water.",
+      "Is your camera on? I can't see you.",
+      "I got my first camera when I was eight.",
+      "He never goes anywhere without his camera."
+    ]
+  },
+  {
+    "id": "1245",
+    "ukrainian": "записувати (звук, відео)",
+    "english": "record",
+    "phrases": [
+      "Let's record a video.",
+      "Can you record my song?",
+      "Press the red button to record.",
+      "I want to record how my cat snores.",
+      "Shh! We're starting to record.",
+      "We record a new show every week."
+    ]
+  },
+  {
+    "id": "1246",
+    "ukrainian": "мікрофон",
+    "english": "microphone",
+    "alternatives": [
+      "mic"
+    ],
+    "phrases": [
+      "Speak into the microphone.",
+      "Turn on your microphone, we can't hear you!",
+      "Is this microphone working?",
+      "She took the microphone and started to sing.",
+      "My microphone is broken.",
+      "Don't shout into the microphone!"
+    ]
+  },
+  {
+    "id": "1247",
+    "ukrainian": "колонка, динамік",
+    "english": "speaker",
+    "alternatives": [
+      "loudspeaker"
+    ],
+    "phrases": [
+      "The speaker is too loud.",
+      "We took a speaker to the beach.",
+      "There's no sound from the speaker.",
+      "I got a small pink speaker for my birthday.",
+      "Turn off the speaker, please.",
+      "Water got into the speaker."
+    ]
+  },
+  {
+    "id": "1248",
+    "ukrainian": "навушники",
+    "english": "headphones",
+    "alternatives": [
+      "earphones",
+      "earbuds"
+    ],
+    "phrases": [
+      "Put on your headphones.",
+      "I can't hear you, I have headphones on.",
+      "Whose headphones are these?",
+      "My headphones fell in the soup.",
+      "These headphones are too big for me.",
+      "Use headphones on the bus, please."
+    ]
+  },
+  {
+    "id": "1249",
+    "ukrainian": "кабель",
+    "english": "cable",
+    "phrases": [
+      "I need a longer cable.",
+      "The cat chewed the cable!",
+      "Where's the cable for my phone?",
+      "This cable doesn't fit.",
+      "Don't pull the cable.",
+      "There's a cable behind the desk."
+    ]
+  },
+  {
+    "id": "1250",
+    "ukrainian": "заряджати",
+    "english": "charge",
+    "phrases": [
+      "I need to charge my tablet.",
+      "Where can I charge this?",
+      "It takes an hour to charge.",
+      "Don't forget to charge the camera.",
+      "You can charge it in the car.",
+      "Did you charge your headphones?"
+    ]
+  },
+  {
+    "id": "1168",
+    "ukrainian": "батарейка; акумулятор",
+    "english": "battery",
+    "phrases": [
+      "My phone battery is dead.",
+      "This toy needs two batteries.",
+      "The battery lasts all day.",
+      "Did you charge the battery?",
+      "The clock stopped, so I changed the battery.",
+      "Don't throw old batteries in the trash."
+    ]
+  },
+  {
+    "id": "1251",
+    "ukrainian": "сигнал",
+    "english": "signal",
+    "phrases": [
+      "There's no signal in the forest.",
+      "I lost the signal.",
+      "The signal is weak here.",
+      "Climb the hill to get a signal.",
+      "Wait for my signal, then run!",
+      "Is the signal better by the window?"
+    ]
+  },
+  {
+    "id": "1252",
+    "ukrainian": "вайфай",
+    "english": "Wi-Fi",
+    "alternatives": [
+      "WiFi",
+      "wi fi"
+    ],
+    "phrases": [
+      "What's the Wi-Fi password?",
+      "The Wi-Fi is so slow today!",
+      "Is there free Wi-Fi here?",
+      "We had no Wi-Fi for a week.",
+      "Turn on the Wi-Fi.",
+      "Grandma's house has no Wi-Fi, but it has cookies."
+    ]
+  },
+  {
+    "id": "1253",
+    "ukrainian": "з'єднати, під'єднати",
+    "english": "connect",
+    "phrases": [
+      "I can't connect to the internet.",
+      "Connect the phone to the speaker.",
+      "Connect the dots and see the picture.",
+      "How do I connect my headphones?",
+      "A long bridge will connect the two islands.",
+      "Try to connect again."
+    ]
+  },
+  {
+    "id": "1254",
+    "ukrainian": "онлайн, в інтернеті",
+    "english": "online",
+    "phrases": [
+      "Are you online now?",
+      "We play online every evening.",
+      "I found the answer online.",
+      "Be careful when you talk to people online.",
+      "Mom buys our clothes online.",
+      "Is Max online? Let's call him."
+    ]
+  },
+  {
+    "id": "1255",
+    "ukrainian": "обліковий запис, акаунт",
+    "english": "account",
+    "phrases": [
+      "I made a new account.",
+      "Don't tell anyone the password to your account.",
+      "You need an account to play.",
+      "Somebody stole my account!",
+      "My brother uses my account.",
+      "Can I delete my account?"
+    ]
+  },
+  {
+    "id": "1256",
+    "ukrainian": "профіль",
+    "english": "profile",
+    "phrases": [
+      "Your profile picture is so cute!",
+      "I have a cat on my profile.",
+      "Don't write your address on your profile.",
+      "Can I see your profile?",
+      "She changed her profile again.",
+      "Click on his profile to see his games."
+    ]
+  },
+  {
+    "id": "1257",
+    "ukrainian": "ім'я користувача, нік",
+    "english": "username",
+    "alternatives": [
+      "user name",
+      "nickname"
+    ],
+    "phrases": [
+      "What's your username?",
+      "My username is Captain Potato.",
+      "Someone already has this username.",
+      "Choose a funny username.",
+      "Type your username and password.",
+      "I forgot my username again."
+    ]
+  },
+  {
+    "id": "1258",
+    "ukrainian": "посилання",
+    "english": "link",
+    "phrases": [
+      "Send me the link.",
+      "Don't open that link!",
+      "This link doesn't work.",
+      "Here's the link to the video.",
+      "The link is at the bottom of the page.",
+      "Can you share the link with me?"
+    ]
+  },
+  {
+    "id": "1259",
+    "ukrainian": "вебсайт",
+    "english": "website",
+    "alternatives": [
+      "site",
+      "web site"
+    ],
+    "phrases": [
+      "This website has free games.",
+      "What's the name of the website?",
+      "Our school has a new website.",
+      "Don't trust every website.",
+      "I made a website about snakes.",
+      "The website is down today."
+    ]
+  },
+  {
+    "id": "1260",
+    "ukrainian": "браузер",
+    "english": "browser",
+    "phrases": [
+      "Open your browser.",
+      "Which browser do you use?",
+      "My browser is very slow.",
+      "You can play it in the browser.",
+      "Close the browser and try again.",
+      "Type the address in the browser."
+    ]
+  },
+  {
+    "id": "1261",
+    "ukrainian": "налаштування",
+    "english": "settings",
+    "phrases": [
+      "Go to settings and change the language.",
+      "I can't find the settings.",
+      "Who changed my settings?",
+      "You can turn off the sound in settings.",
+      "Check your settings first.",
+      "Dad helped me with the settings."
+    ]
+  },
+  {
+    "id": "1262",
+    "ukrainian": "варіант (один із можливих)",
+    "english": "option",
+    "phrases": [
+      "Choose the best option.",
+      "What's the second option?",
+      "We only have one option.",
+      "There's an option to play with friends.",
+      "Staying home is not an option!",
+      "This option is too expensive."
+    ]
+  },
+  {
+    "id": "1263",
+    "ukrainian": "інструмент (для роботи)",
+    "english": "tool",
+    "phrases": [
+      "A hammer is a useful tool.",
+      "I need the right tool to fix it.",
+      "Which tool do you use to draw?",
+      "Dad keeps every tool in a box.",
+      "This tool makes the picture brighter.",
+      "That's not a toy, it's a tool!"
+    ]
+  },
+  {
+    "id": "1264",
+    "ukrainian": "сповіщення",
+    "english": "notification",
+    "phrases": [
+      "I got a notification from the game.",
+      "Turn off that notification, it's so loud!",
+      "What does this notification say?",
+      "I didn't see the notification.",
+      "A notification woke me up at night.",
+      "There's a new notification on your phone."
+    ]
+  },
+  {
+    "id": "1265",
+    "ukrainian": "контакт (у телефоні)",
+    "english": "contact",
+    "phrases": [
+      "Save my number as a new contact.",
+      "I deleted your contact by mistake.",
+      "Is Grandma's contact in your phone?",
+      "Add a photo to this contact.",
+      "I have only one contact with that name.",
+      "Send me his contact, please."
+    ]
+  },
+  {
+    "id": "1266",
+    "ukrainian": "календар",
+    "english": "calendar",
+    "phrases": [
+      "Mark the day on your calendar.",
+      "My birthday is in the calendar.",
+      "There's a kitten on our calendar.",
+      "Check the calendar, is it Friday?",
+      "Mom writes everything on the calendar.",
+      "Turn the page of the calendar, it's June!"
+    ]
+  },
+  {
+    "id": "1267",
+    "ukrainian": "вимкнути звук",
+    "english": "mute",
+    "phrases": [
+      "Mute your microphone, please.",
+      "Can you mute the TV?",
+      "I had to mute the game.",
+      "Press here to mute the sound.",
+      "Mute your phone during the movie.",
+      "I want to mute this noisy ad!"
+    ]
+  },
+  {
+    "id": "1268",
+    "ukrainian": "нотатка, записка",
+    "english": "note",
+    "phrases": [
+      "I left a note on the fridge.",
+      "Write a note so you don't forget.",
+      "Who wrote this note?",
+      "There was a note under my pillow.",
+      "I make a note on my phone every day.",
+      "She passed me a secret note."
+    ]
+  },
+  {
+    "id": "1269",
+    "ukrainian": "гучність",
+    "english": "volume",
+    "phrases": [
+      "Turn down the volume!",
+      "The volume is too high.",
+      "Can you turn the volume up a little?",
+      "Where's the volume button?",
+      "Check the volume, I can't hear anything.",
+      "At full volume, the whole house can hear it."
+    ]
+  },
+  {
+    "id": "1270",
+    "ukrainian": "місцезнаходження, розташування",
+    "english": "location",
+    "phrases": [
+      "Send me your location.",
+      "Our location is a secret.",
+      "The map shows your location.",
+      "Never share your location with strangers.",
+      "This is a great location for a picnic.",
+      "I can't see your location on the map."
+    ]
+  }
+]

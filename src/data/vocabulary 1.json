@@ -1,0 +1,672 @@
+[
+  {
+    "id": "6",
+    "ukrainian": "привіт",
+    "english": "hello",
+    "alternatives": [
+      "hi",
+      "hey"
+    ],
+    "phrases": [
+      "My little sister says hello to every dog she meets.",
+      "Hello, my name is Anna and I'm from Ukraine.",
+      "She waved and said hello to her friends.",
+      "Hello! How are you today?",
+      "Please say hello to your parents from me.",
+      "He said hello and sat down next to me."
+    ]
+  },
+  {
+    "id": "504",
+    "ukrainian": "так",
+    "english": "yes",
+    "phrases": [
+      "Yes, please! I'd love some.",
+      "Is that yes or no?",
+      "I asked my dad, and he said yes!",
+      "Yes, of course you can.",
+      "Yes, everything is ready.",
+      "Yes! We won!"
+    ]
+  },
+  {
+    "id": "505",
+    "ukrainian": "ні",
+    "english": "no",
+    "phrases": [
+      "No, thanks. I don't like olives.",
+      "No, that's not mine.",
+      "My parents said no.",
+      "Oh no! I left my bag on the bus!",
+      "There's no school tomorrow!",
+      "No, you can't have a snake."
+    ]
+  },
+  {
+    "id": "24",
+    "ukrainian": "я",
+    "english": "I",
+    "phrases": [
+      "I'm a student and I like English.",
+      "My brother and I go to the same school.",
+      "I have a small dog at home.",
+      "Can I sit here, please?",
+      "I think it'll rain today.",
+      "Yesterday I went to the park with my friends."
+    ]
+  },
+  {
+    "id": "25",
+    "ukrainian": "ти",
+    "english": "you",
+    "phrases": [
+      "You're the first person I've told about this.",
+      "Do you like ice cream?",
+      "Where do you live?",
+      "I'll help you with your homework.",
+      "Can you open the window, please?",
+      "Thank you for the lovely present."
+    ]
+  },
+  {
+    "id": "26",
+    "ukrainian": "він",
+    "english": "he",
+    "phrases": [
+      "He's my older brother.",
+      "He likes to play football after school.",
+      "Is he your teacher?",
+      "He has a new red bicycle.",
+      "My dad fell asleep on the sofa because he was so tired.",
+      "Does he know your phone number?"
+    ]
+  },
+  {
+    "id": "27",
+    "ukrainian": "вона",
+    "english": "she",
+    "phrases": [
+      "She's my little sister.",
+      "She likes to read books in the evening.",
+      "Is she at home now?",
+      "She has long brown hair.",
+      "My mom is a doctor, so she sometimes works at night.",
+      "Can she speak English?"
+    ]
+  },
+  {
+    "id": "28",
+    "ukrainian": "ми",
+    "english": "we",
+    "phrases": [
+      "We're good friends.",
+      "We usually walk to school together, but today we were late.",
+      "Can we play outside after lunch?",
+      "We live in a small town near the sea.",
+      "Yesterday we watched a funny film.",
+      "My sister and I were hungry, so we made some sandwiches."
+    ]
+  },
+  {
+    "id": "834",
+    "ukrainian": "твій; ваша; ваш; твоє",
+    "english": "your",
+    "phrases": [
+      "What's your name?",
+      "Is this your bag?",
+      "Take off your shoes, please.",
+      "How was your weekend?",
+      "I love your jacket!",
+      "It's your turn!"
+    ]
+  },
+  {
+    "id": "108",
+    "ukrainian": "і (та, також)",
+    "english": "and",
+    "phrases": [
+      "I have a cat and a dog, and they sleep in the same bed.",
+      "My mom and dad met when they were at school.",
+      "Can I have a burger and some chips, please?",
+      "She opened the door and went outside.",
+      "We drank tea and talked for hours.",
+      "It was cold and windy, so we went home."
+    ]
+  },
+  {
+    "id": "48",
+    "ukrainian": "один",
+    "english": "one",
+    "phrases": [
+      "I have one brother and two sisters.",
+      "There's only one cookie on the plate.",
+      "One of my friends lives in Poland.",
+      "My baby cousin is one year old.",
+      "Can I have one more apple, please?",
+      "The lesson starts at one o'clock."
+    ]
+  },
+  {
+    "id": "49",
+    "ukrainian": "два",
+    "english": "two",
+    "phrases": [
+      "We only have two tickets, but there are three of us.",
+      "My grandma has two cats, and they hate each other.",
+      "I had two sandwiches, and I'm still hungry.",
+      "It's two o'clock. Shouldn't we have lunch?",
+      "People have two eyes and two ears.",
+      "My little sister is two years old."
+    ]
+  },
+  {
+    "id": "50",
+    "ukrainian": "три",
+    "english": "three",
+    "phrases": [
+      "I've read this book three times because I love it.",
+      "One, two, three, go!",
+      "A triangle has three sides.",
+      "My little cousin is three years old.",
+      "There were three of us in the back of the car.",
+      "I've been waiting for you for three hours!"
+    ]
+  },
+  {
+    "id": "51",
+    "ukrainian": "чотири",
+    "english": "four",
+    "phrases": [
+      "There are four of us in my family, and we all love pizza.",
+      "School finishes at four o'clock, but I have football after that.",
+      "My little brother is only four, but he can already swim.",
+      "We need four people to play this game, so ask your sister.",
+      "A table usually has four legs.",
+      "I've been to the dentist four times this year!"
+    ]
+  },
+  {
+    "id": "52",
+    "ukrainian": "п'ять",
+    "english": "five",
+    "phrases": [
+      "Give me five minutes, and then I'll be ready to go.",
+      "There were five children in the car, and everyone was shouting.",
+      "I got five out of ten in the test, so I need to study.",
+      "My cousin is five, and she starts school in September.",
+      "High five! We finally won a game!",
+      "We've lived in this house for five years now."
+    ]
+  },
+  {
+    "id": "53",
+    "ukrainian": "шість",
+    "english": "six",
+    "phrases": [
+      "I have to get up at six tomorrow because we're going to the airport.",
+      "It takes six hours to drive to my grandparents' house.",
+      "My sister was six when she lost her first tooth.",
+      "You need a six to win. Roll the dice!",
+      "An insect has six legs, so a spider isn't an insect.",
+      "We bought six eggs, but two of them were broken."
+    ]
+  },
+  {
+    "id": "54",
+    "ukrainian": "сім",
+    "english": "seven",
+    "phrases": [
+      "There are seven days in a week, and I love Saturday most.",
+      "I wake up at seven, but I don't get up until half past.",
+      "My best friend has seven cousins, and they all live in one village.",
+      "It was so hot that I drank seven glasses of water.",
+      "There are seven colors in a rainbow. Can you name them?",
+      "I read all seven books in three months."
+    ]
+  },
+  {
+    "id": "55",
+    "ukrainian": "вісім",
+    "english": "eight",
+    "phrases": [
+      "My little brother goes to bed at eight, but I can stay up later.",
+      "I was eight when we moved to this town.",
+      "The film starts at eight, so let's meet at half past seven.",
+      "A spider has eight legs, and I don't like any of them!",
+      "We cut the pizza into eight slices and shared it.",
+      "There were only eight people at my party, but it was great."
+    ]
+  },
+  {
+    "id": "56",
+    "ukrainian": "дев'ять",
+    "english": "nine",
+    "phrases": [
+      "The shop doesn't open until nine, so we have to wait.",
+      "My brother is nine, but he's taller than me.",
+      "I got nine out of ten in the spelling test!",
+      "We were away for nine days, and it rained every day.",
+      "My bus leaves at nine, so I can't stay long.",
+      "There are nine players in my team, but we need eleven."
+    ]
+  },
+  {
+    "id": "57",
+    "ukrainian": "десять",
+    "english": "ten",
+    "phrases": [
+      "Close your eyes and count to ten while we hide.",
+      "I'll be there in ten minutes. Don't start without me!",
+      "My brother is ten, and he plays basketball every day.",
+      "I've got ten pounds, but the book costs twelve.",
+      "He got ten out of ten, and the teacher was really pleased.",
+      "I've told you ten times to tidy your room!"
+    ]
+  },
+  {
+    "id": "187",
+    "ukrainian": "мама",
+    "english": "mother",
+    "alternatives": [
+      "mom"
+    ],
+    "british": [
+      "mum",
+      "mummy"
+    ],
+    "phrases": [
+      "My mother gets angry when I leave my shoes in the hall.",
+      "My mother grew up in a small village by the sea.",
+      "I look like my mother, but I have my dad's nose.",
+      "Call your mother and tell her you'll be late.",
+      "My mother taught me how to make soup.",
+      "It's my mother's birthday tomorrow, so we're baking a cake."
+    ]
+  },
+  {
+    "id": "188",
+    "ukrainian": "тато",
+    "english": "father",
+    "alternatives": [
+      "dad"
+    ],
+    "phrases": [
+      "My father drops me off at school on his way to work.",
+      "My father used to play football when he was young.",
+      "My father can fix almost anything.",
+      "Her father is from Italy, so she speaks Italian.",
+      "My father tells the same joke every single time.",
+      "I beat my father at chess for the first time!"
+    ]
+  },
+  {
+    "id": "87",
+    "ukrainian": "брат",
+    "english": "brother",
+    "phrases": [
+      "My brother and I argue a lot, but we're good friends.",
+      "I have to share a room with my little brother.",
+      "My brother ate the last piece of cake, and he won't say sorry!",
+      "Do you have a brother or a sister, or are you an only child?",
+      "My brother is three years older than me, but I'm taller.",
+      "Her brother taught her how to ride a skateboard."
+    ]
+  },
+  {
+    "id": "88",
+    "ukrainian": "сестра",
+    "english": "sister",
+    "phrases": [
+      "My sister borrows my clothes and never gives them back.",
+      "I miss my sister now that she's at university.",
+      "My sister is only two, but she already knows a lot of words.",
+      "Is that your sister? You look just like her.",
+      "My sister was so angry that she didn't talk to me all day.",
+      "I'm teaching my little sister to play chess."
+    ]
+  },
+  {
+    "id": "141",
+    "ukrainian": "немовля",
+    "english": "baby",
+    "phrases": [
+      "The baby wouldn't stop crying on the plane.",
+      "My aunt had a baby last month.",
+      "The baby laughs every time she sees our dog.",
+      "The baby smiled at me and grabbed my finger.",
+      "My mom is holding the baby.",
+      "The baby took her first steps yesterday."
+    ]
+  },
+  {
+    "id": "204",
+    "ukrainian": "сім'я",
+    "english": "family",
+    "phrases": [
+      "There are five people in my family, and a very noisy dog.",
+      "Most of my family live in the same town.",
+      "My family has dinner together on Sundays.",
+      "The whole family came to watch me play.",
+      "Everyone in my family has brown eyes except me.",
+      "We took a big family photo at my grandma's birthday."
+    ]
+  },
+  {
+    "id": "208",
+    "ukrainian": "хлопчик",
+    "english": "boy",
+    "phrases": [
+      "The boy who sits next to me is from Poland.",
+      "Two boys were fighting over a ball.",
+      "A boy from my class won the race.",
+      "My dad was a naughty boy when he was little.",
+      "The boy ran so fast that nobody could catch him.",
+      "A little boy got lost at the beach today."
+    ]
+  },
+  {
+    "id": "209",
+    "ukrainian": "дівчинка",
+    "english": "girl",
+    "phrases": [
+      "There are more girls than boys in my class.",
+      "A girl from my school was on TV last night!",
+      "Do you know the girl with the red hair?",
+      "The girl in the story can talk to animals.",
+      "A little girl was jumping in the puddles.",
+      "The new girl doesn't know anybody, so let's say hello."
+    ]
+  },
+  {
+    "id": "12",
+    "ukrainian": "собака",
+    "english": "dog",
+    "phrases": [
+      "The dog was so happy to see me that it knocked me over.",
+      "Our dog barks when someone knocks on the door.",
+      "My little brother really wants a dog, but Mom says no.",
+      "Whose dog is that? It's running around on its own.",
+      "Our dog always hides when it hears thunder.",
+      "I walk the dog in the park every evening."
+    ]
+  },
+  {
+    "id": "14",
+    "ukrainian": "кіт",
+    "english": "cat",
+    "phrases": [
+      "My cat likes to sleep in the sun.",
+      "Our cat only comes to me when it wants food.",
+      "The cat jumped onto the table and knocked over my glass.",
+      "The cat is trying to catch a mouse.",
+      "The cat is asleep on my homework again!",
+      "My little brother feeds the cat before he goes to school."
+    ]
+  },
+  {
+    "id": "101",
+    "ukrainian": "риба",
+    "english": "fish",
+    "phrases": [
+      "There are lots of little fish in this river. Can you see them?",
+      "I'm not very good at fishing. I only caught one small fish.",
+      "My dad caught a big fish in the river.",
+      "We had fish and potatoes for dinner.",
+      "My brother feeds his fish every morning before school.",
+      "I like to watch the fish swim in the aquarium."
+    ]
+  },
+  {
+    "id": "153",
+    "ukrainian": "птах",
+    "english": "bird",
+    "phrases": [
+      "A bird flew into our classroom, and everyone screamed.",
+      "The bird is building a nest in the tree.",
+      "What kind of bird is that? I've never seen one before.",
+      "The bird had a broken wing, so we took it to a vet.",
+      "We put some food out for the birds in winter.",
+      "A little bird is singing outside my window."
+    ]
+  },
+  {
+    "id": "147",
+    "ukrainian": "червоний",
+    "english": "red",
+    "phrases": [
+      "His face went red when the teacher said his name.",
+      "Can I have the red one? It's my favorite color.",
+      "The traffic light is red. Wait!",
+      "My white T-shirt turned pink because I washed it with a red sock.",
+      "She was wearing a red dress, so we found her easily.",
+      "I like the red bike more than the blue one."
+    ]
+  },
+  {
+    "id": "285",
+    "ukrainian": "синій",
+    "english": "blue",
+    "phrases": [
+      "Your lips are blue! Get out of the water.",
+      "I've painted my bike bright blue.",
+      "The water here is so blue!",
+      "Our team wears blue shirts.",
+      "The baby has big blue eyes.",
+      "Mix blue and yellow to make green."
+    ]
+  },
+  {
+    "id": "286",
+    "ukrainian": "зелений",
+    "english": "green",
+    "phrases": [
+      "The light is green. We can go!",
+      "I like green apples more than red ones.",
+      "Don't eat that banana. It's still green.",
+      "My sister dyed her hair green.",
+      "The monster was green with three eyes.",
+      "My little brother won't eat anything green."
+    ]
+  },
+  {
+    "id": "287",
+    "ukrainian": "жовтий",
+    "english": "yellow",
+    "phrases": [
+      "The leaves are already turning yellow.",
+      "Just follow the yellow signs.",
+      "We couldn't miss the house because it was bright yellow.",
+      "He got a yellow card in the first half.",
+      "In New York, the taxis are yellow.",
+      "A little yellow bird was sitting on the fence."
+    ]
+  },
+  {
+    "id": "283",
+    "ukrainian": "чорний",
+    "english": "black",
+    "phrases": [
+      "A black cat crossed the road in front of us.",
+      "Do you have these shoes in black?",
+      "My grandparents had a black and white TV.",
+      "The sky went black, and the storm began.",
+      "He was dressed all in black, like a spy.",
+      "I drink my tea black."
+    ]
+  },
+  {
+    "id": "284",
+    "ukrainian": "білий",
+    "english": "white",
+    "phrases": [
+      "We woke up, and everything was white!",
+      "Don't wear white if you're eating spaghetti.",
+      "My grandpa has a long white beard.",
+      "She has a white flower in her hand.",
+      "He went white when he saw the spider.",
+      "Would you like white or brown bread?"
+    ]
+  },
+  {
+    "id": "228",
+    "ukrainian": "йти; їхати",
+    "english": "go",
+    "phrases": [
+      "Let's go! The film starts in ten minutes.",
+      "Where are you going with that big bag?",
+      "We're going to my cousin's house this weekend.",
+      "I went to bed late, and now I'm tired.",
+      "She goes to dance class on Tuesdays.",
+      "Can we go home now? I'm bored."
+    ]
+  },
+  {
+    "id": "29",
+    "ukrainian": "їсти",
+    "english": "eat",
+    "phrases": [
+      "I always eat an apple on the way home from school.",
+      "We usually eat dinner at seven o'clock.",
+      "It was such a nice day that we decided to eat outside.",
+      "What do you want to eat for lunch?",
+      "Rabbits like to eat carrots and grass.",
+      "My little sister doesn't eat meat."
+    ]
+  },
+  {
+    "id": "30",
+    "ukrainian": "пити",
+    "english": "drink",
+    "phrases": [
+      "I drink a glass of water every morning.",
+      "My parents drink coffee after breakfast.",
+      "Would you like something to drink?",
+      "You should drink more water when it's hot.",
+      "Don't drink that milk! It smells funny.",
+      "We drink warm tea when it's cold outside."
+    ]
+  },
+  {
+    "id": "35",
+    "ukrainian": "спати",
+    "english": "sleep",
+    "phrases": [
+      "I usually sleep eight hours a night.",
+      "The baby needs to sleep now, so please be quiet.",
+      "I couldn't sleep because of the noise.",
+      "I slept at my cousin's house on Friday night.",
+      "Did you sleep well last night?",
+      "Bears sleep for most of the winter."
+    ]
+  },
+  {
+    "id": "31",
+    "ukrainian": "бігти",
+    "english": "run",
+    "phrases": [
+      "Please don't run in the classroom.",
+      "I had to run because I was late for the bus.",
+      "I can't run any more. Let's stop for a minute.",
+      "My dog can run very fast.",
+      "I run in the park with my dad every Sunday.",
+      "We had to run home because it started to rain."
+    ]
+  },
+  {
+    "id": "229",
+    "ukrainian": "бачити",
+    "english": "see",
+    "phrases": [
+      "I can't see anything without my glasses.",
+      "Did you see that? He scored from the middle of the field!",
+      "I'll see you tomorrow at school.",
+      "She can see a beautiful rainbow after the rain.",
+      "Have you seen my other shoe?",
+      "We went to see my aunt in the hospital."
+    ]
+  },
+  {
+    "id": "41",
+    "ukrainian": "грати",
+    "english": "play",
+    "phrases": [
+      "Do you want to play a game while we wait?",
+      "I want to learn how to play chess.",
+      "It's raining, so we'll have to play inside.",
+      "My dad taught me how to play the guitar.",
+      "We played hide and seek until it got dark.",
+      "My brother plays the drums, and it's really loud."
+    ]
+  },
+  {
+    "id": "210",
+    "ukrainian": "любити",
+    "english": "love",
+    "phrases": [
+      "I love it when it snows!",
+      "My grandma loves her garden more than anything.",
+      "I love reading in bed when it's raining outside.",
+      "My brother loves spicy food, but I can't eat it.",
+      "You'll love this film. It's so funny!",
+      "I love you, Mom!"
+    ]
+  },
+  {
+    "id": "275",
+    "ukrainian": "великий",
+    "english": "big",
+    "alternatives": [
+      "large"
+    ],
+    "phrases": [
+      "This jacket is too big for me.",
+      "Wow, your dog is so big!",
+      "I made a big mistake on the test.",
+      "The box was so big that we couldn't get it through the door.",
+      "We have a big match on Saturday.",
+      "My big sister helps me with my homework."
+    ]
+  },
+  {
+    "id": "276",
+    "ukrainian": "маленький",
+    "english": "small",
+    "alternatives": [
+      "little"
+    ],
+    "phrases": [
+      "These shoes are too small. They hurt my toes.",
+      "The kitten was so small that it fit in my hand.",
+      "Can I have a small ice cream, please?",
+      "It's a small town, so everybody knows everybody.",
+      "There's just one small problem. I forgot the tickets.",
+      "I was too small to go on the big ride."
+    ]
+  },
+  {
+    "id": "81",
+    "ukrainian": "хороший",
+    "english": "good",
+    "phrases": [
+      "This soup is really good. Can I have some more?",
+      "It was a good film, but the ending was a bit sad.",
+      "You look tired. Did you have a good night?",
+      "My sister is very good at drawing animals.",
+      "I've got some good news. We won the competition!",
+      "Have a good time at the party, and don't come home late!"
+    ]
+  },
+  {
+    "id": "10",
+    "ukrainian": "поганий",
+    "english": "bad",
+    "phrases": [
+      "The weather was so bad that they canceled the match.",
+      "I feel bad because I forgot my best friend's birthday.",
+      "I had a bad dream last night and couldn't get back to sleep.",
+      "Too much sugar is bad for your teeth.",
+      "The film wasn't bad, but the book was much better.",
+      "Going out without a coat was a bad idea."
+    ]
+  }
+]

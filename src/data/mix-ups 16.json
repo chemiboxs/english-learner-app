@@ -1,0 +1,236 @@
+[
+  {
+    "id": "5134",
+    "tip": "Рука українською одна, а англійською дві! Hand — кисть із пальцями. Arm — від плеча до кисті.",
+    "words": [
+      {
+        "english": "hand",
+        "ukrainian": "рука (кисть)",
+        "phrases": [
+          "He is holding a pen in his hand.",
+          "There are five fingers on each hand.",
+          "She put a ring on her left hand.",
+          "The coin is in my other hand."
+        ]
+      },
+      {
+        "english": "arm",
+        "ukrainian": "рука (від плеча до кисті)",
+        "phrases": [
+          "He broke his arm and can't bend it at the elbow.",
+          "The sleeve is too short for my arm.",
+          "I have a bruise on my arm, near the shoulder.",
+          "The nurse gave me a shot in the arm."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5135",
+    "tip": "Foot — те, що у взутті (ступня). Leg — уся нога, разом із коліном.",
+    "words": [
+      {
+        "english": "leg",
+        "ukrainian": "нога (вся)",
+        "phrases": [
+          "I hurt my leg above the knee.",
+          "One leg of the table is broken.",
+          "My leg is too long for this little chair.",
+          "He has a cut on his leg, just below the knee."
+        ]
+      },
+      {
+        "english": "foot",
+        "ukrainian": "ступня",
+        "phrases": [
+          "This shoe is too small for my foot.",
+          "I stepped on glass and cut my foot.",
+          "There's a hole in my sock, and my foot is cold.",
+          "He kicked the ball with his left foot."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5136",
+    "tip": "Finger — палець на руці. Toe — палець на нозі.",
+    "words": [
+      {
+        "english": "finger",
+        "ukrainian": "палець (на руці)",
+        "phrases": [
+          "She has a ring on her finger.",
+          "I cut my finger with a knife.",
+          "Don't point your finger at people.",
+          "He pressed the button with his finger."
+        ]
+      },
+      {
+        "english": "toe",
+        "ukrainian": "палець (на нозі)",
+        "phrases": [
+          "There's a hole in my sock, and I can see my big toe.",
+          "He kicked a stone and hurt his toe.",
+          "My new shoes are too small, and my little toe hurts.",
+          "She put one toe in the cold sea."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5137",
+    "tip": "Watch — на руці, його носять. Clock — на стіні або на столі.",
+    "words": [
+      {
+        "english": "clock",
+        "ukrainian": "годинник (на стіні, столі)",
+        "phrases": [
+          "The clock on the wall is slow.",
+          "There is a big clock on the tower.",
+          "My grandpa has an old clock in the living room.",
+          "The kitchen clock is very loud."
+        ]
+      },
+      {
+        "english": "watch",
+        "ukrainian": "годинник (на руку)",
+        "phrases": [
+          "He wears a watch on his left arm.",
+          "I got a new watch, but it's too big for my wrist.",
+          "She looked at the watch on her wrist.",
+          "Take off your watch before you swim."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5138",
+    "tip": "House — будівля. Home — місце, де ти живеш: go home, at home (без the).",
+    "words": [
+      {
+        "english": "house",
+        "ukrainian": "будинок",
+        "phrases": [
+          "They are building a new house on our street.",
+          "The house on the corner is empty.",
+          "There is a big garden behind the house.",
+          "They painted the house yellow."
+        ]
+      },
+      {
+        "english": "home",
+        "ukrainian": "дім; удома; додому",
+        "phrases": [
+          "It's late, let's go home.",
+          "I stayed at home all day.",
+          "Mom comes home at six.",
+          "I left my phone at home."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5139",
+    "tip": "Tall — про людей, дерева, будинки. High — про гори, стелю, полиці; високо над землею.",
+    "words": [
+      {
+        "english": "high",
+        "ukrainian": "високий (гора, полиця); високо",
+        "phrases": [
+          "The plane is flying high in the sky.",
+          "Everest is a very high mountain.",
+          "The shelf is too high, I can't reach it.",
+          "How high can you jump?"
+        ]
+      },
+      {
+        "english": "tall",
+        "ukrainian": "високий (людина, дерево, будинок)",
+        "phrases": [
+          "My dad is tall, and I'm short.",
+          "How tall are you?",
+          "A giraffe is a tall animal.",
+          "The tall boy plays basketball."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5140",
+    "tip": "Shade — тінь, де прохолодно: in the shade. Shadow — темна фігура, що ходить за тобою.",
+    "words": [
+      {
+        "english": "shade",
+        "ukrainian": "тінь (де прохолодно)",
+        "phrases": [
+          "It's too hot in the sun, let's sit in the shade.",
+          "The dog is sleeping in the shade of a tree.",
+          "There is no shade on this beach.",
+          "We parked the car in the shade."
+        ]
+      },
+      {
+        "english": "shadow",
+        "ukrainian": "тінь (темна фігура)",
+        "phrases": [
+          "The baby is afraid of her own shadow.",
+          "I saw the shadow of a cat on the wall.",
+          "Look, your shadow is longer than you!",
+          "Peter Pan lost his shadow."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5141",
+    "tip": "Stairs — сходи в будинку. Ladder — драбина, яку можна перенести.",
+    "words": [
+      {
+        "english": "stairs",
+        "ukrainian": "сходи",
+        "phrases": [
+          "My room is at the top of the stairs.",
+          "Don't run down the stairs!",
+          "The elevator is broken, so we have to take the stairs.",
+          "Our house has wooden stairs to the second floor."
+        ]
+      },
+      {
+        "english": "ladder",
+        "ukrainian": "драбина",
+        "phrases": [
+          "Dad needs a ladder to fix the roof.",
+          "Bring the ladder from the garage.",
+          "He put a ladder against the tree.",
+          "The firefighter climbed up the ladder."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5142",
+    "tip": "Floor — підлога в кімнаті або поверх. Ground — земля надворі.",
+    "words": [
+      {
+        "english": "floor",
+        "ukrainian": "підлога; поверх",
+        "phrases": [
+          "The kitchen floor is clean.",
+          "We live on the third floor.",
+          "The baby is sitting on the bedroom floor.",
+          "Mom put a new carpet on the floor."
+        ]
+      },
+      {
+        "english": "ground",
+        "ukrainian": "земля (надворі)",
+        "phrases": [
+          "The ground is covered with snow.",
+          "An apple fell from the tree to the ground.",
+          "The plane is still on the ground.",
+          "Rabbits live in holes in the ground."
+        ]
+      }
+    ]
+  }
+]

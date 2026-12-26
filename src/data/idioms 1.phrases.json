@@ -1,0 +1,396 @@
+[
+  {
+    "id": "2021",
+    "ukrainian": "до речі",
+    "english": "by the way",
+    "phrases": [
+      "By the way, where's my book?",
+      "By the way, happy birthday!",
+      "This is Tom, by the way.",
+      "By the way, did you feed the fish?",
+      "I like your hat, by the way.",
+      "Oh, by the way, your mom called."
+    ]
+  },
+  {
+    "id": "2482",
+    "ukrainian": "звичайно, звісно",
+    "english": "of course",
+    "alternatives": [
+      "sure"
+    ],
+    "phrases": [
+      "Of course you can come!",
+      "\"Can you help me?\" \"Of course!\"",
+      "Of course I remember you.",
+      "Of course not!",
+      "He was late, of course.",
+      "\"Do you like pizza?\" \"Of course I do!\""
+    ]
+  },
+  {
+    "id": "2483",
+    "ukrainian": "нічого, забудь, не зважай",
+    "english": "never mind",
+    "alternatives": [
+      "forget it"
+    ],
+    "phrases": [
+      "Never mind, it's not important.",
+      "\"What did you say?\" \"Never mind.\"",
+      "Never mind, I found it!",
+      "Oh, never mind. I'll do it myself.",
+      "Never mind the rain, let's go!",
+      "You lost? Never mind, you'll win next time."
+    ]
+  },
+  {
+    "id": "2484",
+    "ukrainian": "нізащо; не може бути",
+    "english": "no way",
+    "phrases": [
+      "No way! I don't believe it!",
+      "\"Can I drive your car?\" \"No way!\"",
+      "There's no way I'm eating that.",
+      "No way! You met him?",
+      "There's no way we can win.",
+      "No way am I going in there!"
+    ]
+  },
+  {
+    "id": "2485",
+    "ukrainian": "успіхів, хай щастить",
+    "english": "good luck",
+    "phrases": [
+      "Good luck with your concert!",
+      "Good luck! You'll need it.",
+      "She wished me good luck.",
+      "Good luck tomorrow!",
+      "This hat brings me good luck.",
+      "We said good luck to the team."
+    ]
+  },
+  {
+    "id": "2164",
+    "ukrainian": "принаймні, щонайменше",
+    "english": "at least",
+    "phrases": [
+      "At least nobody got hurt.",
+      "You could at least say sorry.",
+      "I need at least two hours.",
+      "It's cold, but at least it's sunny.",
+      "She has at least ten cats.",
+      "At least try it!"
+    ]
+  },
+  {
+    "id": "2486",
+    "ukrainian": "спочатку, спершу",
+    "english": "at first",
+    "alternatives": [
+      "in the beginning"
+    ],
+    "phrases": [
+      "At first, I didn't like him.",
+      "I was scared at first.",
+      "At first it was easy, but then it got hard.",
+      "The water feels cold at first.",
+      "At first I thought it was a joke.",
+      "Nobody believed me at first."
+    ]
+  },
+  {
+    "id": "2025",
+    "ukrainian": "вчасно (точно за розкладом)",
+    "english": "on time",
+    "phrases": [
+      "Please be on time.",
+      "The bus is never on time.",
+      "We got there right on time.",
+      "Did you hand in your homework on time?",
+      "Lessons always start on time.",
+      "I ran all the way to be on time."
+    ]
+  },
+  {
+    "id": "2026",
+    "ukrainian": "встигнути вчасно, до того як буде пізно",
+    "english": "in time",
+    "alternatives": [
+      "just in time"
+    ],
+    "phrases": [
+      "We got to the station just in time.",
+      "Will you be home in time for dinner?",
+      "I caught the vase just in time!",
+      "He didn't stop in time.",
+      "If we run, we'll be in time for the bus.",
+      "The firefighters came in time."
+    ]
+  },
+  {
+    "id": "2159",
+    "ukrainian": "дорогою, по дорозі",
+    "english": "on the way",
+    "alternatives": [
+      "on my way",
+      "along the way"
+    ],
+    "phrases": [
+      "Let's buy some water on the way.",
+      "Wait for me, I'm on my way!",
+      "We stopped on the way to eat.",
+      "I lost my hat on the way to school.",
+      "Help is on the way.",
+      "We saw three foxes on the way home."
+    ]
+  },
+  {
+    "id": "2037",
+    "ukrainian": "навмисно",
+    "english": "on purpose",
+    "phrases": [
+      "You did that on purpose!",
+      "I didn't do it on purpose.",
+      "He lost the game on purpose.",
+      "She stepped on my foot on purpose.",
+      "Nobody would do that on purpose.",
+      "Did you break it on purpose?"
+    ]
+  },
+  {
+    "id": "2160",
+    "ukrainian": "помилково, випадково",
+    "english": "by mistake",
+    "alternatives": [
+      "by accident",
+      "accidentally"
+    ],
+    "phrases": [
+      "I took your bag by mistake.",
+      "She called me by mistake.",
+      "I put salt in my tea by mistake.",
+      "He opened the wrong door by mistake.",
+      "Sorry, I did it by mistake.",
+      "I deleted the game by mistake!"
+    ]
+  },
+  {
+    "id": "2163",
+    "ukrainian": "самостійно, без допомоги",
+    "english": "by yourself",
+    "alternatives": [
+      "on your own",
+      "alone",
+      "by myself"
+    ],
+    "phrases": [
+      "Did you make this by yourself?",
+      "I can do it by myself!",
+      "Don't go there by yourself.",
+      "She learned to swim by herself.",
+      "He lives by himself in a big house.",
+      "You can't lift it by yourself."
+    ]
+  },
+  {
+    "id": "2035",
+    "ukrainian": "напам'ять",
+    "english": "by heart",
+    "phrases": [
+      "I know this song by heart.",
+      "We have to learn the poem by heart.",
+      "Do you know her number by heart?",
+      "He learned the whole book by heart.",
+      "Say it by heart, don't look!",
+      "I know the way by heart."
+    ]
+  },
+  {
+    "id": "2023",
+    "ukrainian": "поспішати, поспіхом",
+    "english": "in a hurry",
+    "alternatives": [
+      "in a rush"
+    ],
+    "phrases": [
+      "Sorry, I'm in a hurry!",
+      "Why are you in such a hurry?",
+      "She left in a hurry.",
+      "Take your time, we're not in a hurry.",
+      "He's always in a hurry in the morning.",
+      "I got dressed in a hurry and forgot my socks."
+    ]
+  },
+  {
+    "id": "2487",
+    "ukrainian": "про всяк випадок",
+    "english": "just in case",
+    "alternatives": [
+      "in case"
+    ],
+    "phrases": [
+      "Take an umbrella, just in case.",
+      "I brought some extra cookies, just in case.",
+      "Write it down, just in case you forget.",
+      "Let's check again, just in case.",
+      "Keep my number, just in case.",
+      "I'll wait here, just in case."
+    ]
+  },
+  {
+    "id": "2488",
+    "ukrainian": "негайно, зараз же",
+    "english": "right away",
+    "alternatives": [
+      "immediately",
+      "at once",
+      "right now"
+    ],
+    "british": [
+      "straight away"
+    ],
+    "phrases": [
+      "Come here right away!",
+      "I'll do it right away.",
+      "She answered right away.",
+      "We need a doctor right away!",
+      "I knew right away that something was wrong.",
+      "You don't have to decide right away."
+    ]
+  },
+  {
+    "id": "2030",
+    "ukrainian": "раптом, ні з того ні з сього",
+    "english": "all of a sudden",
+    "alternatives": [
+      "suddenly"
+    ],
+    "phrases": [
+      "All of a sudden, the lights went out.",
+      "All of a sudden, it started to rain.",
+      "He stopped all of a sudden.",
+      "All of a sudden, I heard a noise.",
+      "We were laughing, and all of a sudden she cried.",
+      "The dog jumped up all of a sudden."
+    ]
+  },
+  {
+    "id": "2149",
+    "ukrainian": "час від часу, іноді",
+    "english": "from time to time",
+    "alternatives": [
+      "every now and then",
+      "now and then",
+      "now and again",
+      "sometimes"
+    ],
+    "phrases": [
+      "We see each other from time to time.",
+      "I eat fast food from time to time.",
+      "From time to time, a deer comes to our garden.",
+      "Everybody makes mistakes from time to time.",
+      "She calls me from time to time.",
+      "From time to time, I like to be alone."
+    ]
+  },
+  {
+    "id": "2031",
+    "ukrainian": "якомога швидше",
+    "english": "as soon as possible",
+    "alternatives": [
+      "ASAP"
+    ],
+    "phrases": [
+      "Call me as soon as possible.",
+      "We have to leave as soon as possible.",
+      "Please come as soon as possible!",
+      "I need it as soon as possible.",
+      "I'll be there as soon as possible.",
+      "We'll fix it as soon as possible."
+    ]
+  },
+  {
+    "id": "2022",
+    "ukrainian": "не поспішай",
+    "english": "take your time",
+    "alternatives": [
+      "don't rush",
+      "don't hurry"
+    ],
+    "phrases": [
+      "Take your time, there's no hurry.",
+      "Take your time and think about it.",
+      "You can take your time.",
+      "Don't rush. Take your time.",
+      "She took her time and did it right.",
+      "Take your time! The bus leaves in an hour."
+    ]
+  },
+  {
+    "id": "2134",
+    "ukrainian": "розслабся, не хвилюйся",
+    "english": "take it easy",
+    "alternatives": [
+      "relax",
+      "calm down"
+    ],
+    "phrases": [
+      "Take it easy, it's just a game!",
+      "Take it easy today, you were sick.",
+      "Hey, take it easy! I was only joking.",
+      "The doctor told him to take it easy.",
+      "Let's take it easy this weekend.",
+      "Bye! Take it easy!"
+    ]
+  },
+  {
+    "id": "2146",
+    "ukrainian": "нічого страшного, дрібниця",
+    "english": "not a big deal",
+    "alternatives": [
+      "no big deal"
+    ],
+    "phrases": [
+      "Don't worry, it's not a big deal.",
+      "So you lost one game. It's not a big deal.",
+      "It's just a scratch, not a big deal.",
+      "It's not a big deal, I have another one.",
+      "Why are you crying? It's not a big deal!",
+      "It's not a big deal if you're a little late."
+    ]
+  },
+  {
+    "id": "2019",
+    "ukrainian": "вирішувати тобі",
+    "english": "it's up to you",
+    "alternatives": [
+      "it's your choice",
+      "up to you"
+    ],
+    "phrases": [
+      "Red or blue? It's up to you.",
+      "We can stay or go, it's up to you.",
+      "It's up to you what we eat.",
+      "It's up to you! I like both.",
+      "I can't decide for you. It's up to you.",
+      "It's up to you if you want to tell her."
+    ]
+  },
+  {
+    "id": "2034",
+    "ukrainian": "не дивно, що",
+    "english": "no wonder",
+    "alternatives": [
+      "it's no wonder"
+    ],
+    "phrases": [
+      "No wonder you're tired!",
+      "No wonder it doesn't work, there's no battery.",
+      "You ate ten pancakes? No wonder you feel sick.",
+      "No wonder he's angry.",
+      "No wonder I couldn't find it, you were sitting on it!",
+      "It's no wonder she won, she practices every day."
+    ]
+  }
+]

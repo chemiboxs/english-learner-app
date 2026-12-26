@@ -1,0 +1,671 @@
+[
+  {
+    "id": "583",
+    "ukrainian": "знання",
+    "english": "knowledge",
+    "phrases": [
+      "Test your knowledge with this quiz!",
+      "His knowledge of dinosaurs is amazing.",
+      "You don't need any special knowledge to play.",
+      "I tried to use my knowledge of French.",
+      "My grandpa has a lot of knowledge about plants.",
+      "I don't have much knowledge of cars."
+    ]
+  },
+  {
+    "id": "588",
+    "ukrainian": "навичка (практичне вміння)",
+    "english": "skill",
+    "phrases": [
+      "You need a lot of skill to do that trick.",
+      "Cooking is a useful skill to have.",
+      "This game tests your memory skills.",
+      "I want to improve my football skills.",
+      "Skating is a skill that you never forget.",
+      "Which skills do you need for this job?"
+    ]
+  },
+  {
+    "id": "582",
+    "ukrainian": "звичка",
+    "english": "habit",
+    "phrases": [
+      "Biting your nails is a bad habit.",
+      "I'm in the habit of getting up early.",
+      "My brother has some really annoying habits.",
+      "It's hard to break a habit.",
+      "Reading before bed is a nice habit.",
+      "I eat when I'm bored. It's a habit."
+    ]
+  },
+  {
+    "id": "581",
+    "ukrainian": "досвід",
+    "english": "experience",
+    "phrases": [
+      "Flying in a balloon was an amazing experience.",
+      "Do you have any experience with horses?",
+      "It was a scary experience, but now we laugh about it.",
+      "She has years of experience as a teacher.",
+      "I know from experience that this doesn't work!",
+      "Tell us about your worst experience on vacation."
+    ]
+  },
+  {
+    "id": "781",
+    "ukrainian": "пам'ять",
+    "english": "memory",
+    "phrases": [
+      "I have a terrible memory for names.",
+      "That song brings back happy memories.",
+      "My first memory is of a big red ball.",
+      "This photo is a nice memory of our trip.",
+      "An elephant has a very good memory.",
+      "She knows the whole poem from memory."
+    ]
+  },
+  {
+    "id": "587",
+    "ukrainian": "результат",
+    "english": "result",
+    "phrases": [
+      "We get our test results tomorrow.",
+      "What was the result of the match?",
+      "I'm really happy with my results.",
+      "The results are on the school website.",
+      "It was a great result for our team.",
+      "I worked hard, but the result wasn't very good."
+    ]
+  },
+  {
+    "id": "586",
+    "ukrainian": "причина",
+    "english": "reason",
+    "phrases": [
+      "What's the reason for all this noise?",
+      "I don't know the reason, but he's angry.",
+      "She left early for some reason.",
+      "That's the reason I didn't call you.",
+      "There's no reason to be scared.",
+      "Give me one reason why I should help you!"
+    ]
+  },
+  {
+    "id": "785",
+    "ukrainian": "терпіння",
+    "english": "patience",
+    "phrases": [
+      "I'm losing my patience!",
+      "You need a lot of patience to train a puppy.",
+      "I don't have the patience for puzzles.",
+      "My grandma has the patience of an angel.",
+      "Have a little patience! We've only just started.",
+      "It took time and patience, but we did it."
+    ]
+  },
+  {
+    "id": "580",
+    "ukrainian": "рішення (вибір)",
+    "english": "decision",
+    "phrases": [
+      "It was a really hard decision.",
+      "We have to make a decision today.",
+      "Going home early was the right decision.",
+      "It's your decision. I can't help you.",
+      "Whose decision was that?",
+      "I'm happy with my decision."
+    ]
+  },
+  {
+    "id": "512",
+    "ukrainian": "початок",
+    "english": "beginning",
+    "alternatives": [
+      "start"
+    ],
+    "phrases": [
+      "I missed the beginning of the film.",
+      "Let's start again from the beginning.",
+      "At the beginning, I didn't like him at all.",
+      "School starts at the beginning of September.",
+      "It's boring at the beginning, but then it gets exciting.",
+      "This is only the beginning!"
+    ]
+  },
+  {
+    "id": "513",
+    "ukrainian": "кінець",
+    "english": "end",
+    "phrases": [
+      "What happens at the end of the film?",
+      "Don't tell me the end!",
+      "Their house is at the end of this street.",
+      "We were tired, but in the end we had fun.",
+      "I read the book to the end in one night.",
+      "The holidays are coming to an end."
+    ]
+  },
+  {
+    "id": "870",
+    "ukrainian": "проблема",
+    "english": "problem",
+    "alternatives": [
+      "issue"
+    ],
+    "phrases": [
+      "No problem!",
+      "What's the problem?",
+      "I've got a problem with my computer.",
+      "The problem is that we don't have a car.",
+      "We had a few problems on the way.",
+      "That's your problem, not mine!"
+    ]
+  },
+  {
+    "id": "1018",
+    "ukrainian": "рішення (проблеми, задачі); розв'язання",
+    "english": "solution",
+    "phrases": [
+      "I think I've found a solution!",
+      "Is there a better solution?",
+      "It isn't perfect, but it's a solution.",
+      "The solution was easier than we thought.",
+      "Running away isn't a solution.",
+      "The solutions are at the back of the book."
+    ]
+  },
+  {
+    "id": "589",
+    "ukrainian": "успіх",
+    "english": "success",
+    "phrases": [
+      "The party was a big success!",
+      "I tried to fix it, but without success.",
+      "The band had a lot of success in Japan.",
+      "Good luck, and I wish you every success!",
+      "Our cake wasn't a success. We forgot the sugar.",
+      "The show was a success, so they did it again."
+    ]
+  },
+  {
+    "id": "934",
+    "ukrainian": "вірити",
+    "english": "believe",
+    "phrases": [
+      "I don't believe you!",
+      "Do you believe in ghosts?",
+      "I can't believe it's already Friday.",
+      "Believe me, it's not a good idea.",
+      "Nobody believed his story.",
+      "Believe in yourself!"
+    ]
+  },
+  {
+    "id": "567",
+    "ukrainian": "вирішувати (приймати рішення)",
+    "english": "decide",
+    "phrases": [
+      "I can't decide what to wear.",
+      "We decided to stay at home.",
+      "It's hard to decide. They're both great.",
+      "Who decides what we watch?",
+      "Have you decided yet?",
+      "I've decided to learn the guitar."
+    ]
+  },
+  {
+    "id": "697",
+    "ukrainian": "вгадувати",
+    "english": "guess",
+    "phrases": [
+      "Guess what! We won!",
+      "Can you guess how old she is?",
+      "I guess you're right.",
+      "You'll never guess who I saw today!",
+      "I didn't know the answer, so I guessed.",
+      "Guess which hand it's in."
+    ]
+  },
+  {
+    "id": "699",
+    "ukrainian": "уявляти",
+    "english": "imagine",
+    "phrases": [
+      "Imagine you could fly!",
+      "I can't imagine life without my phone.",
+      "It's bigger than I imagined.",
+      "Imagine my surprise when I saw her!",
+      "You're just imagining things.",
+      "Can you imagine living on the moon?"
+    ]
+  },
+  {
+    "id": "568",
+    "ukrainian": "сподіватися",
+    "english": "hope",
+    "phrases": [
+      "I hope it doesn't rain.",
+      "I hope you like it!",
+      "I hope I'll see you there.",
+      "She's hoping to get a dog for her birthday.",
+      "I hope nobody saw me!",
+      "Will he come? I hope so."
+    ]
+  },
+  {
+    "id": "753",
+    "ukrainian": "планувати",
+    "english": "plan",
+    "phrases": [
+      "We're planning a surprise party for Mom.",
+      "What are you planning to do tomorrow?",
+      "I didn't plan to stay this long.",
+      "They planned the trip for months.",
+      "Things don't always go as planned.",
+      "It's all planned, so don't worry."
+    ]
+  },
+  {
+    "id": "782",
+    "ukrainian": "помічати; зауважувати",
+    "english": "notice",
+    "phrases": [
+      "Did you notice anything strange?",
+      "I didn't notice your new haircut. Sorry!",
+      "Nobody noticed that I was gone!",
+      "I noticed that the door was open.",
+      "She walked past and didn't notice me.",
+      "You won't even notice the difference."
+    ]
+  },
+  {
+    "id": "974",
+    "ukrainian": "усвідомлювати; збагнути",
+    "english": "realize",
+    "british": [
+      "realise"
+    ],
+    "phrases": [
+      "I didn't realize how late it was.",
+      "Do you realize what you've done?",
+      "She realized that she was on the wrong train.",
+      "I've just realized that it's Sunday!",
+      "I realize now that I should have listened to my parents.",
+      "She realized that learning English could be fun when she started reading books."
+    ]
+  },
+  {
+    "id": "595",
+    "ukrainian": "порівнювати",
+    "english": "compare",
+    "phrases": [
+      "Let's compare our answers.",
+      "Don't compare me to my brother!",
+      "We compared prices before we bought it.",
+      "It's nothing compared to last year.",
+      "If you compare the two photos, you'll see the difference.",
+      "You can't compare cats and dogs."
+    ]
+  },
+  {
+    "id": "596",
+    "ukrainian": "покращувати",
+    "english": "improve",
+    "phrases": [
+      "My swimming has really improved.",
+      "I want to improve my English this year.",
+      "The weather is improving, so we can go out.",
+      "You'll improve if you practice every day.",
+      "This picture is good, but you could improve the colors.",
+      "A bit of salt will improve the soup."
+    ]
+  },
+  {
+    "id": "598",
+    "ukrainian": "досягати",
+    "english": "achieve",
+    "phrases": [
+      "You can achieve anything if you work hard.",
+      "She achieved her dream and became a pilot.",
+      "I've achieved nothing today!",
+      "What do you want to achieve this year?",
+      "He achieved his goal of running ten kilometers.",
+      "We achieved it together."
+    ]
+  },
+  {
+    "id": "509",
+    "ukrainian": "створювати (щось нове)",
+    "english": "create",
+    "phrases": [
+      "We created our own comic book.",
+      "You need an email address to create an account.",
+      "She created a whole world in her story.",
+      "Who created this game?",
+      "You can create your own character in this game.",
+      "They created a beautiful garden on the roof."
+    ]
+  },
+  {
+    "id": "684",
+    "ukrainian": "відкривати (щось невідоме); виявляти",
+    "english": "discover",
+    "phrases": [
+      "We discovered a little café around the corner.",
+      "She discovered a new favorite book at the school library.",
+      "I was surprised to discover that she speaks Chinese.",
+      "They discovered a secret door behind the bookcase.",
+      "Who discovered America?",
+      "He discovered that he was good at drawing."
+    ]
+  },
+  {
+    "id": "687",
+    "ukrainian": "продовжувати",
+    "english": "continue",
+    "alternatives": [
+      "go on"
+    ],
+    "phrases": [
+      "Sorry, please continue.",
+      "We continued walking until it got dark.",
+      "The game will continue after a short break.",
+      "She continued talking, but nobody was listening.",
+      "To be continued!",
+      "The rain continued all night."
+    ]
+  },
+  {
+    "id": "688",
+    "ukrainian": "копіювати",
+    "english": "copy",
+    "phrases": [
+      "Are you copying my answers?",
+      "My little sister copies everything I do!",
+      "Copy this into your notebook.",
+      "I copied the recipe from Grandma's old book.",
+      "He got caught copying in the test.",
+      "Can I copy your notes?"
+    ]
+  },
+  {
+    "id": "467",
+    "ukrainian": "корисний (можна використати для певної мети, практичний, потрібний)",
+    "english": "useful",
+    "phrases": [
+      "This pocket knife is really useful.",
+      "Take a map. It might be useful.",
+      "A dictionary is more useful than you think.",
+      "I learned some useful words for our trip.",
+      "My phone's flashlight is so useful at night.",
+      "That's the most useful present I've ever got!"
+    ]
+  },
+  {
+    "id": "592",
+    "ukrainian": "корисний (той, що допомагає)",
+    "english": "helpful",
+    "phrases": [
+      "Thanks, that was really helpful.",
+      "The man at the station was very helpful.",
+      "It's helpful to write things down.",
+      "That's not very helpful!",
+      "I found a helpful video about it.",
+      "You've been so helpful today."
+    ]
+  },
+  {
+    "id": "788",
+    "ukrainian": "необхідний; потрібний",
+    "english": "necessary",
+    "phrases": [
+      "Is it really necessary to get up so early?",
+      "You can call me at night if necessary.",
+      "It's not necessary to bring anything.",
+      "I only packed what was necessary.",
+      "All this noise isn't necessary!",
+      "A good night's sleep is necessary before a match."
+    ]
+  },
+  {
+    "id": "1006",
+    "ukrainian": "допитливий",
+    "english": "curious",
+    "phrases": [
+      "I'm just curious!",
+      "Cats are very curious animals.",
+      "I'm curious to see what's inside.",
+      "My little brother is curious about everything.",
+      "She gave me a curious look.",
+      "I was curious, so I opened the box."
+    ]
+  },
+  {
+    "id": "786",
+    "ukrainian": "впевнений (у собі, в успіху)",
+    "english": "confident",
+    "phrases": [
+      "I'm confident that we'll win.",
+      "She looks so confident on stage!",
+      "I don't feel very confident about the test.",
+      "You'll feel more confident if you practice.",
+      "He's confident, but he isn't always right!",
+      "I'm more confident in English now."
+    ]
+  },
+  {
+    "id": "1012",
+    "ukrainian": "гордий",
+    "english": "proud",
+    "phrases": [
+      "I'm so proud of you!",
+      "Your parents must be proud.",
+      "He's very proud of his new bike.",
+      "I'm proud that I didn't give up.",
+      "She was too proud to ask for help.",
+      "That was a proud moment for our school."
+    ]
+  },
+  {
+    "id": "1010",
+    "ukrainian": "знервований; нервовий",
+    "english": "nervous",
+    "phrases": [
+      "I always feel nervous before an exam.",
+      "Were you nervous before the show?",
+      "Dogs make me nervous.",
+      "He laughs when he's nervous.",
+      "I was so nervous that I forgot my words.",
+      "There's nothing to be nervous about."
+    ]
+  },
+  {
+    "id": "1013",
+    "ukrainian": "стурбований; занепокоєний",
+    "english": "worried",
+    "phrases": [
+      "I was so worried about you!",
+      "You look worried. What's wrong?",
+      "I'm not worried. We've got lots of time.",
+      "Mom gets worried when I don't answer.",
+      "We were worried that we might miss the train.",
+      "The vet looked worried."
+    ]
+  },
+  {
+    "id": "1031",
+    "ukrainian": "хоча; незважаючи на те, що",
+    "english": "although",
+    "alternatives": [
+      "though",
+      "even though"
+    ],
+    "phrases": [
+      "Although it was raining, we went for a walk.",
+      "Although I was tired, I couldn't sleep.",
+      "We lost, although we played really well.",
+      "Although he's small, he's very strong.",
+      "I like her, although we don't agree on much.",
+      "Although it was cold, the kids went swimming."
+    ]
+  },
+  {
+    "id": "1027",
+    "ukrainian": "натомість; замість цього",
+    "english": "instead",
+    "phrases": [
+      "There's no juice. Do you want water instead?",
+      "I was going to walk, but I took the bus instead.",
+      "Let's go tomorrow instead.",
+      "He gave me a book instead of a toy.",
+      "Why don't you help instead of laughing?",
+      "We went to the park instead of going to the cinema."
+    ]
+  },
+  {
+    "id": "1030",
+    "ukrainian": "однак; проте",
+    "english": "however",
+    "phrases": [
+      "The film was long. However, I wasn't bored.",
+      "We wanted to go swimming. However, the pool was closed.",
+      "I like the blue one. However, it's too expensive.",
+      "The hotel was small. However, it was very clean.",
+      "It was raining. However, we still had fun.",
+      "He's only seven. However, he plays like an adult."
+    ]
+  },
+  {
+    "id": "1028",
+    "ukrainian": "нещодавно",
+    "english": "recently",
+    "alternatives": [
+      "lately"
+    ],
+    "phrases": [
+      "Have you seen any good films recently?",
+      "I've been really tired recently.",
+      "We recently got a kitten.",
+      "Until recently, I didn't like fish.",
+      "I haven't seen her recently.",
+      "They've only recently moved here."
+    ]
+  },
+  {
+    "id": "683",
+    "ukrainian": "крім; за винятком",
+    "english": "except",
+    "phrases": [
+      "Everyone was there except my brother.",
+      "I like everything except the color.",
+      "We're open every day except Monday.",
+      "I've done everything except math.",
+      "Nobody knew except my sister.",
+      "There was nothing in the box except paper."
+    ]
+  },
+  {
+    "id": "768",
+    "ukrainian": "майбутнє",
+    "english": "future",
+    "phrases": [
+      "What do you want to do in the future?",
+      "There are flying cars in this film about the future.",
+      "Nobody can see the future.",
+      "I'll be more careful in future.",
+      "In the future, robots might do our homework!",
+      "I've got big plans for the future."
+    ]
+  },
+  {
+    "id": "769",
+    "ukrainian": "минуле",
+    "english": "past",
+    "phrases": [
+      "That's all in the past now.",
+      "In the past, people wrote letters.",
+      "My grandpa loves talking about the past.",
+      "If I had a time machine, I'd visit the past.",
+      "You can't change the past.",
+      "In the past, there were wolves here."
+    ]
+  },
+  {
+    "id": "770",
+    "ukrainian": "теперішнє",
+    "english": "present",
+    "phrases": [
+      "Stop worrying about the future and enjoy the present!",
+      "The story goes from the past to the present.",
+      "There's no time like the present!",
+      "He's so busy with his plans that he forgets about the present.",
+      "At present, we have twenty-five students in our class.",
+      "My dog lives in the present, and he's always happy."
+    ]
+  },
+  {
+    "id": "997",
+    "ukrainian": "вік",
+    "english": "age",
+    "phrases": [
+      "We're the same age.",
+      "You look young for your age!",
+      "I learned to read at the age of four.",
+      "This game is for all ages.",
+      "I don't know her exact age.",
+      "At your age, I was afraid of the dark!"
+    ]
+  },
+  {
+    "id": "1169",
+    "ukrainian": "проєкт",
+    "english": "project",
+    "phrases": [
+      "We're doing a project about volcanoes.",
+      "I need to finish my project by Friday.",
+      "Who's working on this project with you?",
+      "Our project won first prize!",
+      "I left my science project on the bus.",
+      "Building the treehouse was a family project."
+    ]
+  },
+  {
+    "id": "893",
+    "ukrainian": "список",
+    "english": "list",
+    "phrases": [
+      "What's next on the list?",
+      "I made a list of things to pack.",
+      "She gave me a list of things to buy.",
+      "Add milk to the shopping list.",
+      "We forgot the list at home!",
+      "There's a long list of rules."
+    ]
+  },
+  {
+    "id": "989",
+    "ukrainian": "частина",
+    "english": "part",
+    "phrases": [
+      "This is my favorite part of the movie.",
+      "Part of the wall fell down.",
+      "The best part was the ending.",
+      "One part of the puzzle is missing.",
+      "I got the main part in the school play!",
+      "Which part of the city do you live in?"
+    ]
+  },
+  {
+    "id": "518",
+    "ukrainian": "пара (дві речі разом)",
+    "english": "pair",
+    "phrases": [
+      "I need a new pair of sneakers.",
+      "Work in pairs and ask each other the questions.",
+      "I only packed one pair of socks!",
+      "She has about twenty pairs of shoes.",
+      "The teacher put us into pairs.",
+      "Do you have a pair of scissors?"
+    ]
+  }
+]

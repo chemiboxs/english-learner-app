@@ -1,0 +1,670 @@
+[
+  {
+    "id": "1081",
+    "ukrainian": "тіло",
+    "english": "body",
+    "phrases": [
+      "Your body needs water.",
+      "My whole body hurts after training.",
+      "A snake has a long body and no legs.",
+      "The human body has more than 200 bones.",
+      "Her body was covered in red spots.",
+      "It's a costume with a lion's body."
+    ]
+  },
+  {
+    "id": "1080",
+    "ukrainian": "рука (від плеча до кисті)",
+    "english": "arm",
+    "phrases": [
+      "I broke my arm on the playground.",
+      "My arm hurts from carrying the bags.",
+      "The baby fell asleep in my arms.",
+      "He has a tattoo on his arm.",
+      "Lift both arms above your head.",
+      "A mosquito bit me on the arm."
+    ]
+  },
+  {
+    "id": "543",
+    "ukrainian": "шия",
+    "english": "neck",
+    "phrases": [
+      "My neck hurts. I slept badly.",
+      "Why do giraffes have such long necks?",
+      "She wears a little key around her neck.",
+      "I got sunburnt on my neck.",
+      "The cat likes it when you scratch her neck.",
+      "Put the scarf around your neck."
+    ]
+  },
+  {
+    "id": "544",
+    "ukrainian": "плече",
+    "english": "shoulder",
+    "phrases": [
+      "Someone touched me on the shoulder, and I jumped.",
+      "He carried his little sister on his shoulders.",
+      "There's a bug on your shoulder!",
+      "She fell asleep on my shoulder on the bus.",
+      "My shoulder hurts from carrying this bag.",
+      "He looked over my shoulder at my answers."
+    ]
+  },
+  {
+    "id": "545",
+    "ukrainian": "коліно",
+    "english": "knee",
+    "phrases": [
+      "I fell over and cut my knee.",
+      "The cat fell asleep on my knees.",
+      "There's a hole in the knee of my jeans.",
+      "My grandpa has a bad knee, so he walks slowly.",
+      "The water only came up to my knees.",
+      "I can't bend my knee. It hurts."
+    ]
+  },
+  {
+    "id": "546",
+    "ukrainian": "лікоть",
+    "english": "elbow",
+    "phrases": [
+      "I hit my elbow on the door. Ouch!",
+      "Can you lick your elbow? Nobody can!",
+      "He pushed me with his elbow.",
+      "There's a hole in the elbow of my sweater.",
+      "She leaned on her elbow and looked out of the window.",
+      "He put his elbow on the table and fell asleep."
+    ]
+  },
+  {
+    "id": "547",
+    "ukrainian": "живіт",
+    "english": "stomach",
+    "alternatives": [
+      "belly",
+      "tummy"
+    ],
+    "phrases": [
+      "My stomach hurts. I ate too much.",
+      "I've got butterflies in my stomach before the show!",
+      "My stomach is making funny noises.",
+      "I can't sleep on my stomach.",
+      "Never go swimming on a full stomach.",
+      "I couldn't eat because my stomach hurt."
+    ]
+  },
+  {
+    "id": "548",
+    "ukrainian": "стопа",
+    "english": "foot",
+    "phrases": [
+      "You're standing on my foot!",
+      "My foot has gone to sleep.",
+      "I can stand on one foot for five minutes.",
+      "One of my feet is bigger than the other.",
+      "He kicked the ball with his left foot.",
+      "I dropped a book on my foot."
+    ]
+  },
+  {
+    "id": "486",
+    "ukrainian": "палець",
+    "english": "finger",
+    "phrases": [
+      "I cut my finger on some paper.",
+      "Don't point your finger at people.",
+      "I've got a ring on every finger.",
+      "The baby was holding my finger.",
+      "She closed the door on my finger, and it really hurt!",
+      "I kept my fingers crossed for you."
+    ]
+  },
+  {
+    "id": "914",
+    "ukrainian": "палець ноги",
+    "english": "toe",
+    "phrases": [
+      "Ouch! That was my toe!",
+      "I hit my toe on the bed.",
+      "There's a hole in my sock, and my toe is coming out.",
+      "My shoes are too tight around my toes.",
+      "A crab bit my toe!",
+      "She painted her toes pink."
+    ]
+  },
+  {
+    "id": "1082",
+    "ukrainian": "шкіра",
+    "english": "skin",
+    "phrases": [
+      "The sun is bad for your skin.",
+      "Snakes change their skin.",
+      "Babies have really soft skin.",
+      "My skin gets dry in winter.",
+      "Don't slip on the banana skin!",
+      "This cream is good for your skin."
+    ]
+  },
+  {
+    "id": "915",
+    "ukrainian": "кров",
+    "english": "blood",
+    "phrases": [
+      "There's blood on your shirt!",
+      "I feel sick when I see blood.",
+      "She fell down, and there was a little blood on her knee.",
+      "The nurse took some blood from my arm.",
+      "Mosquitoes drink blood.",
+      "It isn't blood. It's ketchup!"
+    ]
+  },
+  {
+    "id": "810",
+    "ukrainian": "серце",
+    "english": "heart",
+    "phrases": [
+      "My heart was beating so fast!",
+      "She has a big heart.",
+      "I know this poem by heart.",
+      "She drew a little heart next to his name.",
+      "You broke my heart!",
+      "The doctor listened to my heart."
+    ]
+  },
+  {
+    "id": "820",
+    "ukrainian": "мозок",
+    "english": "brain",
+    "phrases": [
+      "Use your brain!",
+      "My brain doesn't work before breakfast.",
+      "Your brain uses a lot of energy.",
+      "An octopus has nine brains!",
+      "Sleep is good for your brain.",
+      "It's a game that makes your brain work."
+    ]
+  },
+  {
+    "id": "139",
+    "ukrainian": "губи",
+    "english": "lips",
+    "phrases": [
+      "My lips are dry because it's windy.",
+      "She put some cream on her dry lips.",
+      "His lips were blue because the water was so cold.",
+      "The clown painted his lips red.",
+      "He put his finger to his lips and said, \"Be quiet.\"",
+      "She bit her lips because she was nervous."
+    ]
+  },
+  {
+    "id": "140",
+    "ukrainian": "брови",
+    "english": "eyebrows",
+    "phrases": [
+      "My father has thick black eyebrows.",
+      "She raised her eyebrows in surprise.",
+      "My eyebrows are darker than my hair.",
+      "He drew a face with big eyes and funny eyebrows.",
+      "Your eyebrows are above your eyes.",
+      "My grandfather's eyebrows are completely white."
+    ]
+  },
+  {
+    "id": "901",
+    "ukrainian": "борода",
+    "english": "beard",
+    "phrases": [
+      "My dad looks funny without his beard.",
+      "The baby loves pulling Grandpa's beard.",
+      "He's growing a beard for the winter.",
+      "You've got soup in your beard!",
+      "Santa's beard came off!",
+      "The man with the beard is our neighbor."
+    ]
+  },
+  {
+    "id": "137",
+    "ukrainian": "зуби",
+    "english": "teeth",
+    "phrases": [
+      "The dentist said I had to look after my teeth.",
+      "Have you brushed your teeth? Then get into bed.",
+      "My teeth hurt when I drink something really cold.",
+      "I brush my teeth twice a day, even when I'm tired.",
+      "It was so cold that my teeth started to chatter.",
+      "Sharks have hundreds of sharp teeth."
+    ]
+  },
+  {
+    "id": "487",
+    "ukrainian": "хворий (нездоровий, хворобливий, недужий)",
+    "english": "sick",
+    "alternatives": [
+      "unwell"
+    ],
+    "british": [
+      "ill",
+      "poorly"
+    ],
+    "phrases": [
+      "I was sick, so I missed the school trip.",
+      "I feel sick. I think it was the ice cream.",
+      "Our dog is sick, so we're taking him to the vet.",
+      "Half the class is sick this week.",
+      "She called in sick this morning.",
+      "You can't go swimming if you're sick."
+    ]
+  },
+  {
+    "id": "488",
+    "ukrainian": "здоровий (корисний для здоров'я, міцний, у хорошому стані)",
+    "english": "healthy",
+    "phrases": [
+      "Fruit is healthy, but too much juice isn't.",
+      "My grandpa is eighty and still very healthy.",
+      "I'm trying to eat healthy food.",
+      "The vet said our dog is perfectly healthy.",
+      "Is popcorn healthy?",
+      "Swimming is a great way to stay healthy."
+    ]
+  },
+  {
+    "id": "916",
+    "ukrainian": "боліти; завдавати болю; травмувати",
+    "english": "hurt",
+    "phrases": [
+      "Ouch, that hurts!",
+      "I hurt my foot while playing football.",
+      "My feet hurt.",
+      "I didn't mean to hurt you.",
+      "He hurt his back playing tennis.",
+      "Did you hurt yourself?"
+    ]
+  },
+  {
+    "id": "1159",
+    "ukrainian": "головний біль",
+    "english": "headache",
+    "phrases": [
+      "I have a terrible headache.",
+      "All this noise gives me a headache.",
+      "Is your headache better now?",
+      "Mom's lying down because she has a headache.",
+      "I got a headache from the sun.",
+      "Drink some water if you have a headache."
+    ]
+  },
+  {
+    "id": "1099",
+    "ukrainian": "ліки",
+    "english": "medicine",
+    "phrases": [
+      "This medicine tastes awful.",
+      "Take your medicine after dinner.",
+      "The vet gave our cat some medicine.",
+      "Keep medicine away from small children.",
+      "Did the medicine help?",
+      "I don't need any medicine. I feel fine."
+    ]
+  },
+  {
+    "id": "507",
+    "ukrainian": "здоров'я",
+    "english": "health",
+    "phrases": [
+      "Sleep is really important for your health.",
+      "My grandpa is in very good health.",
+      "Smoking is bad for your health.",
+      "He had to stop playing because of his health.",
+      "You should look after your health.",
+      "Laughing is good for your health!"
+    ]
+  },
+  {
+    "id": "675",
+    "ukrainian": "шум",
+    "english": "noise",
+    "phrases": [
+      "What's that noise?",
+      "Stop making so much noise!",
+      "My bike is making a funny noise.",
+      "I can't sleep with all this noise.",
+      "The noise was coming from the roof.",
+      "Don't make any noise. He's asleep."
+    ]
+  },
+  {
+    "id": "835",
+    "ukrainian": "окуляри",
+    "english": "glasses",
+    "phrases": [
+      "Where are my glasses?",
+      "They're on your head! You're wearing your glasses!",
+      "I got new glasses last week.",
+      "He left his glasses on the table.",
+      "I sat on my glasses and broke them.",
+      "I can't read this without my glasses."
+    ]
+  },
+  {
+    "id": "1100",
+    "ukrainian": "зубна щітка",
+    "english": "toothbrush",
+    "phrases": [
+      "I forgot to pack my toothbrush!",
+      "Whose toothbrush is this?",
+      "You need a new toothbrush.",
+      "My toothbrush plays music.",
+      "The green toothbrush is mine.",
+      "He cleaned his sneakers with an old toothbrush."
+    ]
+  },
+  {
+    "id": "1101",
+    "ukrainian": "зубна паста",
+    "english": "toothpaste",
+    "phrases": [
+      "There's no toothpaste left.",
+      "You've got toothpaste on your chin.",
+      "This toothpaste tastes like strawberries.",
+      "Who left the top off the toothpaste?",
+      "Don't use so much toothpaste!",
+      "Buy some toothpaste on your way home."
+    ]
+  },
+  {
+    "id": "1273",
+    "ukrainian": "гель",
+    "english": "gel",
+    "phrases": [
+      "He puts gel in his hair.",
+      "This shower gel smells like coconut.",
+      "I used too much gel, and now my hair is hard!",
+      "The nurse put some gel on my arm.",
+      "We're out of shower gel.",
+      "Is this gel or toothpaste?"
+    ]
+  },
+  {
+    "id": "734",
+    "ukrainian": "щітка",
+    "english": "brush",
+    "phrases": [
+      "Can I use your brush? My hair's a mess.",
+      "The brush is full of cat hair.",
+      "Don't forget to wash your brush after painting.",
+      "I need a smaller brush for the eyes.",
+      "I dropped my brush in the paint!",
+      "Clean your boots with this brush."
+    ]
+  },
+  {
+    "id": "945",
+    "ukrainian": "важкий; твердий; складний",
+    "english": "hard",
+    "phrases": [
+      "This bread is too hard to eat.",
+      "The bed was as hard as a rock.",
+      "It was raining hard.",
+      "Try harder!",
+      "It's hard to say goodbye.",
+      "We worked hard all day."
+    ]
+  },
+  {
+    "id": "618",
+    "ukrainian": "змінювати",
+    "english": "change",
+    "phrases": [
+      "I need to change my shoes.",
+      "You haven't changed at all!",
+      "I've changed my mind. I'll have the soup.",
+      "We changed trains twice.",
+      "Can we change seats? I can't see.",
+      "He changed his password and then forgot it."
+    ]
+  },
+  {
+    "id": "375",
+    "ukrainian": "відпочивати",
+    "english": "rest",
+    "phrases": [
+      "I'm tired. Can we rest for a bit?",
+      "We rested under a tree because it was so hot.",
+      "You need to rest if you want to get better.",
+      "Grandpa is resting, so please be quiet.",
+      "Rest your leg and don't run for a week.",
+      "We walked all day and only rested twice."
+    ]
+  },
+  {
+    "id": "601",
+    "ukrainian": "вправа (фізична або навчальна)",
+    "english": "exercise",
+    "phrases": [
+      "I do my exercises every morning before breakfast.",
+      "Let's do exercise four on page ten.",
+      "I don't understand this exercise.",
+      "You need to get more exercise.",
+      "This exercise is good for your back.",
+      "Walking the dog is good exercise."
+    ]
+  },
+  {
+    "id": "694",
+    "ukrainian": "падати",
+    "english": "fall",
+    "phrases": [
+      "I fell off my bike.",
+      "Careful! You'll fall!",
+      "He fell down the stairs.",
+      "My tooth fell out at school!",
+      "The snow was falling all night.",
+      "The picture fell off the wall."
+    ]
+  },
+  {
+    "id": "415",
+    "ukrainian": "торкатися",
+    "english": "touch",
+    "phrases": [
+      "Don't touch that! It's hot.",
+      "I can touch my toes. Can you?",
+      "Don't touch the walls. The paint's still wet.",
+      "Something touched my leg in the water!",
+      "He's so tall that he can touch the ceiling.",
+      "Who touched my computer?"
+    ]
+  },
+  {
+    "id": "1046",
+    "ukrainian": "високий (про зріст)",
+    "english": "tall",
+    "phrases": [
+      "How tall are you?",
+      "My brother is taller than my dad now.",
+      "Giraffes are the tallest animals in the world.",
+      "She's tall for her age.",
+      "You have to be this tall to go on the ride.",
+      "A tall man sat down right in front of me."
+    ]
+  },
+  {
+    "id": "1152",
+    "ukrainian": "тонкий; худий",
+    "english": "thin",
+    "alternatives": [
+      "skinny",
+      "slim"
+    ],
+    "phrases": [
+      "This jacket is too thin for winter.",
+      "I like pizza with a thin crust.",
+      "The dog was thin and hungry.",
+      "These walls are so thin that I can hear everything.",
+      "She has long, thin fingers.",
+      "Cut the bread into thin slices."
+    ]
+  },
+  {
+    "id": "1153",
+    "ukrainian": "негарний; потворний",
+    "english": "ugly",
+    "phrases": [
+      "What an ugly sweater!",
+      "The monster was big and ugly.",
+      "It's ugly, but it's comfortable.",
+      "That's the ugliest fish I've ever seen!",
+      "I think that new building is ugly.",
+      "Our dog is a bit ugly, but we love him."
+    ]
+  },
+  {
+    "id": "767",
+    "ukrainian": "живий",
+    "english": "alive",
+    "phrases": [
+      "Is the fish still alive?",
+      "The dinosaurs aren't alive anymore.",
+      "My phone fell in the water, but it's still alive!",
+      "They found the man alive after three days.",
+      "My great-grandma was alive during the war.",
+      "Drinking water kept them alive."
+    ]
+  },
+  {
+    "id": "1133",
+    "ukrainian": "мусити; повинен",
+    "english": "must",
+    "alternatives": [
+      "have to"
+    ],
+    "phrases": [
+      "You must be quiet in the library.",
+      "I must remember to call Grandma.",
+      "You must be tired after your trip.",
+      "We mustn't be late.",
+      "You must see this movie!",
+      "Dogs must stay outside."
+    ]
+  },
+  {
+    "id": "1132",
+    "ukrainian": "слід; варто",
+    "english": "should",
+    "phrases": [
+      "You should see a doctor.",
+      "What should I do?",
+      "We should go home now.",
+      "You shouldn't eat so fast.",
+      "Should I wear a coat?",
+      "You should try it. It's fun!"
+    ]
+  },
+  {
+    "id": "1119",
+    "ukrainian": "з (певного моменту); відтоді як",
+    "english": "since",
+    "phrases": [
+      "I've known him since first grade.",
+      "She's been sick since Monday.",
+      "We haven't seen them since last summer.",
+      "It's been raining since this morning.",
+      "I've loved dinosaurs since I was three.",
+      "Nothing has changed since then."
+    ]
+  },
+  {
+    "id": "1117",
+    "ukrainian": "тому (в минулому)",
+    "english": "ago",
+    "phrases": [
+      "We moved here two years ago.",
+      "He left five minutes ago.",
+      "I lost this tooth a week ago.",
+      "My grandparents met fifty years ago.",
+      "Dinosaurs lived millions of years ago.",
+      "How long ago did it happen?"
+    ]
+  },
+  {
+    "id": "959",
+    "ukrainian": "нещасний випадок; аварія",
+    "english": "accident",
+    "phrases": [
+      "It was an accident! I'm sorry!",
+      "I broke it by accident.",
+      "There's been an accident on the main road.",
+      "Nobody was hurt in the accident.",
+      "I called my teacher \"Mom\" by accident!",
+      "He had an accident on his bike."
+    ]
+  },
+  {
+    "id": "852",
+    "ukrainian": "народитися",
+    "english": "born",
+    "phrases": [
+      "Where were you born?",
+      "I was born in the middle of the night.",
+      "The puppies were born yesterday!",
+      "My brother was born when I was three.",
+      "My parents were born in the same city.",
+      "He was born with a full head of hair."
+    ]
+  },
+  {
+    "id": "854",
+    "ukrainian": "помирати",
+    "english": "die",
+    "phrases": [
+      "My phone is about to die.",
+      "My fish died, and I was really sad.",
+      "The flowers died because nobody watered them.",
+      "Don't worry, the dog doesn't die in this film.",
+      "The dinosaurs died out millions of years ago.",
+      "I nearly died laughing!"
+    ]
+  },
+  {
+    "id": "1103",
+    "ukrainian": "температура",
+    "english": "temperature",
+    "phrases": [
+      "What's the temperature today?",
+      "Mom took my temperature.",
+      "The temperature drops at night.",
+      "You have a high temperature, so stay in bed.",
+      "The temperature of the water is just right.",
+      "Fish can feel small changes in temperature."
+    ]
+  },
+  {
+    "id": "1003",
+    "ukrainian": "обережний",
+    "english": "careful",
+    "phrases": [
+      "Be careful! It's hot.",
+      "You need to be careful with this glass.",
+      "I was careful, but I still dropped it.",
+      "Be careful with my phone!",
+      "Be careful what you say to her.",
+      "She's a very careful driver."
+    ]
+  },
+  {
+    "id": "1084",
+    "ukrainian": "стоматолог",
+    "english": "dentist",
+    "phrases": [
+      "I'm going to the dentist on Friday.",
+      "The dentist said my teeth are fine.",
+      "Nobody likes going to the dentist!",
+      "My dentist gives me a sticker every time.",
+      "The dentist told me to eat less candy.",
+      "Are you scared of the dentist?"
+    ]
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "5114",
+    "tip": "Звучать однаково! Wait — чекати. Weight — вага: gh не читається.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "wait",
+        "ukrainian": "чекати",
+        "phrases": [
+          "Wait for me!",
+          "We had to wait an hour for the bus.",
+          "I can't wait to see you!",
+          "Please wait outside."
+        ]
+      },
+      {
+        "english": "weight",
+        "ukrainian": "вага",
+        "phrases": [
+          "What is the weight of this box?",
+          "The elephant's weight is five tons.",
+          "The doctor checked my height and weight.",
+          "The shelf broke under the weight of the books."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5115",
+    "tip": "Звучать однаково! Break — ламати. Brake — гальмо, гальмувати: на кінці ake, як cake.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "break",
+        "ukrainian": "ламати, розбивати; перерва",
+        "phrases": [
+          "Be careful, don't break the cup!",
+          "Let's take a break, I'm tired.",
+          "Did the boys break your toy?",
+          "Glasses break easily."
+        ]
+      },
+      {
+        "english": "brake",
+        "ukrainian": "гальмо; гальмувати",
+        "phrases": [
+          "The brake on my bike doesn't work.",
+          "The driver had to brake because a cat ran across the road.",
+          "Push the brake to stop the car.",
+          "Always brake before you turn."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5116",
+    "tip": "Звучать однаково! Road — дорога. Rode — їхав, від ride.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "road",
+        "ukrainian": "дорога",
+        "phrases": [
+          "Look both ways before you cross the road.",
+          "There are many cars on this road.",
+          "The road goes through the forest.",
+          "Don't play near the road!"
+        ]
+      },
+      {
+        "english": "rode",
+        "ukrainian": "їхав (на велосипеді, коні)",
+        "phrases": [
+          "He rode his bike to school yesterday.",
+          "The princess rode a white horse.",
+          "We rode an elephant in India.",
+          "She rode the bus for the first time."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5117",
+    "tip": "Звучать однаково! Sail — вітрило, плисти. Sale — розпродаж: на кінці ale.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "sail",
+        "ukrainian": "вітрило; плисти під вітрилом",
+        "phrases": [
+          "The boat has a big white sail.",
+          "They want to sail around the world.",
+          "The wind filled the sail.",
+          "We can sail to the island tomorrow."
+        ]
+      },
+      {
+        "english": "sale",
+        "ukrainian": "розпродаж; продаж",
+        "phrases": [
+          "I bought these shoes on sale.",
+          "There's a big sale at the toy store.",
+          "Their house is for sale.",
+          "Everything is half price at the sale."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5118",
+    "tip": "Звучать однаково! Tail — хвіст. Tale — казка: на кінці ale.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "tail",
+        "ukrainian": "хвіст",
+        "phrases": [
+          "The dog is wagging its tail.",
+          "A monkey has a long tail.",
+          "The cat was playing with its own tail.",
+          "Don't pull the cat's tail!"
+        ]
+      },
+      {
+        "english": "tale",
+        "ukrainian": "казка, розповідь",
+        "phrases": [
+          "Cinderella is my favorite fairy tale.",
+          "Grandpa told us a tale about a dragon.",
+          "It's an old tale about three pigs.",
+          "Every tale in this book has a happy end."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5119",
+    "tip": "Звучать однаково! Plane — літак. Plain — простий: у середині ai.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "plane",
+        "ukrainian": "літак",
+        "phrases": [
+          "The plane landed at noon.",
+          "We flew to London by plane.",
+          "I had a window seat on the plane.",
+          "A plane is flying above the clouds."
+        ]
+      },
+      {
+        "english": "plain",
+        "ukrainian": "простий, без візерунка чи добавок",
+        "phrases": [
+          "She wore a plain white shirt.",
+          "I like plain yogurt without sugar.",
+          "The walls are plain, with no pictures.",
+          "He ate plain rice for lunch."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5120",
+    "tip": "Звучать однаково! Piece — шматок: у ньому є pie (пиріг). Peace — мир: ea.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "piece",
+        "ukrainian": "шматок",
+        "phrases": [
+          "Can I have a piece of cake?",
+          "I need a piece of paper.",
+          "One piece of the puzzle is missing.",
+          "He cut the pizza and gave me a big piece."
+        ]
+      },
+      {
+        "english": "peace",
+        "ukrainian": "мир; спокій",
+        "phrases": [
+          "We all want peace, not war.",
+          "The two countries made peace.",
+          "The white bird is a symbol of peace.",
+          "Leave me in peace, I'm reading!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5121",
+    "tip": "Звучать однаково! Hair — волосся: ai. Hare — заєць: на кінці are.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "hair",
+        "ukrainian": "волосся",
+        "phrases": [
+          "She has long dark hair.",
+          "I wash my hair twice a week.",
+          "Your hair looks nice today.",
+          "Dad has no hair on his head."
+        ]
+      },
+      {
+        "english": "hare",
+        "ukrainian": "заєць",
+        "phrases": [
+          "A hare has longer ears than a rabbit.",
+          "The hare ran away from the fox.",
+          "The story is about a hare and a slow turtle.",
+          "In winter this hare is white."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5122",
+    "tip": "Звучать однаково! Dear — дорогий, любий. Deer — олень: ee.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "dear",
+        "ukrainian": "дорогий, любий",
+        "phrases": [
+          "Dear Grandma, thank you for the gift!",
+          "He is a dear friend of mine.",
+          "I start my letters with “Dear friend”.",
+          "Dear Anna, how are you?"
+        ]
+      },
+      {
+        "english": "deer",
+        "ukrainian": "олень",
+        "phrases": [
+          "We saw a deer in the forest.",
+          "A deer has long, thin legs.",
+          "The deer ran across the road.",
+          "A baby deer has white spots."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5123",
+    "tip": "Звучать однаково! Bear — ведмідь: у ньому є ear (вухо). Bare — голий, босий: на кінці are.",
+    "listen": "sentence",
+    "words": [
+      {
+        "english": "bear",
+        "ukrainian": "ведмідь",
+        "phrases": [
+          "The bear sleeps all winter.",
+          "A big brown bear is catching fish.",
+          "I have a teddy bear.",
+          "The bear loves honey."
+        ]
+      },
+      {
+        "english": "bare",
+        "ukrainian": "голий, босий, нічим не вкритий",
+        "phrases": [
+          "Don't walk on the snow in bare feet!",
+          "The trees are bare in winter.",
+          "The room was empty, and the walls were bare.",
+          "He sat on the bare floor."
+        ]
+      }
+    ]
+  }
+]

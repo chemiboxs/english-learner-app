@@ -1,0 +1,684 @@
+[
+  {
+    "id": "161",
+    "ukrainian": "апельсин",
+    "english": "orange",
+    "phrases": [
+      "Can you help me peel this orange?",
+      "I had an orange and a yogurt for breakfast.",
+      "She cut the orange into four pieces.",
+      "This orange is sweet and juicy.",
+      "There's only one orange left. Do you want half?",
+      "These oranges are full of seeds, but they taste great."
+    ]
+  },
+  {
+    "id": "162",
+    "ukrainian": "морква",
+    "english": "carrot",
+    "phrases": [
+      "You need two carrots and an onion for this soup.",
+      "There are some carrots in the fridge if you're hungry.",
+      "I like carrots raw, but I hate them cooked.",
+      "The horse ate the carrot right out of my hand.",
+      "My carrot cake was a bit dry, but everyone ate it.",
+      "We made the snowman's nose from a carrot."
+    ]
+  },
+  {
+    "id": "163",
+    "ukrainian": "картопля",
+    "english": "potato",
+    "phrases": [
+      "Would you like rice or potatoes with your chicken?",
+      "I burned my tongue on a hot potato.",
+      "You can make chips from these potatoes.",
+      "My grandfather grows potatoes in his garden.",
+      "My job was to peel the potatoes, and it took ages.",
+      "This potato is too big for the soup, so cut it in half."
+    ]
+  },
+  {
+    "id": "164",
+    "ukrainian": "огірок",
+    "english": "cucumber",
+    "phrases": [
+      "I don't really like cucumber. It tastes like water!",
+      "Can you cut up the cucumber for the salad?",
+      "A cucumber is long and green.",
+      "I had a cheese and cucumber sandwich for lunch.",
+      "We made a salad with tomatoes and cucumbers.",
+      "My grandmother grows cucumbers in her garden."
+    ]
+  },
+  {
+    "id": "165",
+    "ukrainian": "помідор",
+    "english": "tomato",
+    "phrases": [
+      "I dropped my tomato, and now there's juice all over my shirt.",
+      "These tomatoes aren't ripe yet. They're still green.",
+      "The tomato soup was too hot, so I waited a bit.",
+      "She cut the tomato into small pieces.",
+      "The tomatoes from my grandma's garden are the best.",
+      "I had cheese and tomato on my sandwich."
+    ]
+  },
+  {
+    "id": "166",
+    "ukrainian": "цибуля",
+    "english": "onion",
+    "phrases": [
+      "No onions on my burger, please!",
+      "I always cry when I cut an onion.",
+      "The whole flat smells of onions because Dad's cooking.",
+      "Do we have any onions? I need one for the soup.",
+      "My dad fried an onion with some mushrooms.",
+      "Add one small onion to the soup."
+    ]
+  },
+  {
+    "id": "167",
+    "ukrainian": "полуниця",
+    "english": "strawberry",
+    "phrases": [
+      "Strawberries are my favorite summer fruit.",
+      "We ate so many strawberries that we felt sick.",
+      "I love strawberry ice cream.",
+      "There's one strawberry left. Who wants it?",
+      "We picked strawberries in my grandmother's garden.",
+      "The birds ate most of our strawberries this year."
+    ]
+  },
+  {
+    "id": "168",
+    "ukrainian": "виноград",
+    "english": "grape",
+    "phrases": [
+      "Do these grapes have seeds in them?",
+      "Would you like a grape?",
+      "I put some grapes in the freezer. Try one!",
+      "She was eating grapes and watching TV.",
+      "Have you washed the grapes?",
+      "He drank a glass of grape juice."
+    ]
+  },
+  {
+    "id": "169",
+    "ukrainian": "лимон",
+    "english": "lemon",
+    "phrases": [
+      "This lemon is so sour that it made my eyes water.",
+      "The lemon is yellow and very sour.",
+      "I drink tea with lemon when I have a cold.",
+      "She cut the lemon in half.",
+      "We need one lemon for the cake.",
+      "Life gave us lemons, so we made lemonade!"
+    ]
+  },
+  {
+    "id": "369",
+    "ukrainian": "вибирати",
+    "english": "choose",
+    "alternatives": [
+      "pick",
+      "select"
+    ],
+    "phrases": [
+      "You can choose any book you like.",
+      "I can't choose! I like them all.",
+      "Why did you choose that one?",
+      "We couldn't choose a name for the puppy.",
+      "It's your birthday, so you choose the film.",
+      "He was chosen for the school team."
+    ]
+  },
+  {
+    "id": "491",
+    "ukrainian": "також (до того ж)",
+    "english": "also",
+    "alternatives": [
+      "too",
+      "as well"
+    ],
+    "phrases": [
+      "I play the piano, and I also sing.",
+      "He's my cousin, but he's also my best friend.",
+      "We also need some bread and milk.",
+      "It's cheap, and it's also really good.",
+      "My mom is also called Anna.",
+      "You can also get there by train."
+    ]
+  },
+  {
+    "id": "706",
+    "ukrainian": "вишня",
+    "english": "cherry",
+    "phrases": [
+      "Watch out for the cherry stones.",
+      "I climbed the tree to get the cherries.",
+      "There's only one cherry left.",
+      "She put a cherry on top of the ice cream.",
+      "The birds ate all our cherries!",
+      "I'd like some cherry juice."
+    ]
+  },
+  {
+    "id": "746",
+    "ukrainian": "ананас",
+    "english": "pineapple",
+    "phrases": [
+      "How do you cut a pineapple?",
+      "Pineapple on pizza? No way!",
+      "This pineapple isn't ripe yet.",
+      "I'd like a pineapple juice, please.",
+      "SpongeBob lives in a pineapple under the sea.",
+      "The pineapple made my tongue hurt."
+    ]
+  },
+  {
+    "id": "561",
+    "ukrainian": "фрукт",
+    "english": "fruit",
+    "phrases": [
+      "Try this fruit. It's really sweet!",
+      "Is a tomato a fruit or a vegetable?",
+      "I had some fruit instead of cake.",
+      "There's a bowl of fruit on the table.",
+      "We made fruit salad for everyone.",
+      "This fruit smells really strange."
+    ]
+  },
+  {
+    "id": "562",
+    "ukrainian": "овоч",
+    "english": "vegetable",
+    "phrases": [
+      "You can't leave the table until you eat your vegetables!",
+      "I like most vegetables, but not broccoli.",
+      "My grandma grows all her own vegetables.",
+      "What vegetables shall we put in the soup?",
+      "Carrots are the only vegetable my brother eats.",
+      "We need to eat more vegetables."
+    ]
+  },
+  {
+    "id": "654",
+    "ukrainian": "м'ясо",
+    "english": "meat",
+    "phrases": [
+      "My sister doesn't eat meat.",
+      "Is there any meat in this soup?",
+      "This meat is a bit tough.",
+      "The dog stole the meat from the table!",
+      "We're cooking meat on the barbecue.",
+      "I like the potatoes more than the meat."
+    ]
+  },
+  {
+    "id": "534",
+    "ukrainian": "рис",
+    "english": "rice",
+    "phrases": [
+      "Would you like rice or chips?",
+      "Can you eat rice with chopsticks?",
+      "I forgot about the rice, and it burned.",
+      "Wash the rice before you cook it.",
+      "We had fish with rice for dinner last night.",
+      "My little sister got rice all over the floor."
+    ]
+  },
+  {
+    "id": "655",
+    "ukrainian": "макарони",
+    "english": "pasta",
+    "alternatives": [
+      "macaroni"
+    ],
+    "phrases": [
+      "I could eat pasta every day!",
+      "Don't cook the pasta for too long.",
+      "I'd like the pasta with tomato sauce, please.",
+      "We made our own pasta in Italy.",
+      "There's some cold pasta in the fridge.",
+      "What kind of pasta do you like best?"
+    ]
+  },
+  {
+    "id": "882",
+    "ukrainian": "салат",
+    "english": "salad",
+    "phrases": [
+      "I'll have the chicken salad, please.",
+      "I don't want any onions in my salad.",
+      "My mom makes a great potato salad.",
+      "There's a snail in my salad!",
+      "Would you like salad with that?",
+      "Dad's making a salad, and I'm doing the pasta."
+    ]
+  },
+  {
+    "id": "335",
+    "ukrainian": "піца",
+    "english": "pizza",
+    "phrases": [
+      "Let's order a pizza tonight.",
+      "I'll have a pizza with extra cheese, please.",
+      "Do you like pineapple on pizza?",
+      "There's one slice of pizza left.",
+      "The pizza was cold when it arrived.",
+      "We made our own pizza at home."
+    ]
+  },
+  {
+    "id": "823",
+    "ukrainian": "сендвіч; бутерброд",
+    "english": "sandwich",
+    "phrases": [
+      "I'll make you a sandwich.",
+      "I'd like a chicken sandwich, please.",
+      "My sandwich fell on the floor.",
+      "What's in your sandwich?",
+      "A seagull stole my sandwich!",
+      "We made sandwiches for the trip."
+    ]
+  },
+  {
+    "id": "448",
+    "ukrainian": "цукор",
+    "english": "sugar",
+    "phrases": [
+      "Do you take sugar in your tea?",
+      "I put salt in my tea instead of sugar!",
+      "There's a lot of sugar in cola.",
+      "You need 200 grams of sugar for this cake.",
+      "We're out of sugar. Can you buy some?",
+      "No sugar for me, thanks."
+    ]
+  },
+  {
+    "id": "449",
+    "ukrainian": "сіль",
+    "english": "salt",
+    "phrases": [
+      "Can you pass the salt, please?",
+      "This soup needs more salt.",
+      "I put too much salt in the pasta.",
+      "The sea is full of salt.",
+      "You forgot the salt!",
+      "Do you want salt on your popcorn?"
+    ]
+  },
+  {
+    "id": "535",
+    "ukrainian": "масло (вершкове)",
+    "english": "butter",
+    "phrases": [
+      "I'd like some toast with butter and jam.",
+      "The butter is too hard. Take it out of the fridge.",
+      "My dad puts butter on everything!",
+      "Melt the butter and add the sugar.",
+      "I like popcorn with butter.",
+      "The cat was licking the butter!"
+    ]
+  },
+  {
+    "id": "186",
+    "ukrainian": "мед",
+    "english": "honey",
+    "phrases": [
+      "There's a bee in the honey!",
+      "This honey comes from my grandpa's own bees.",
+      "I like honey on my pancakes.",
+      "Be careful, the honey is really sticky!",
+      "Winnie the Pooh got stuck because he ate too much honey.",
+      "You can use honey instead of sugar in this recipe."
+    ]
+  },
+  {
+    "id": "657",
+    "ukrainian": "варення",
+    "english": "jam",
+    "phrases": [
+      "Do you want jam on your pancakes?",
+      "I can't open this jam jar.",
+      "You've got jam on your nose.",
+      "We made ten jars of strawberry jam.",
+      "I had toast and jam for breakfast.",
+      "Who put the empty jam jar back?"
+    ]
+  },
+  {
+    "id": "332",
+    "ukrainian": "печиво",
+    "english": "cookie",
+    "british": [
+      "biscuit",
+      "biscuits"
+    ],
+    "phrases": [
+      "Who took the last cookie?",
+      "I burned the cookies, but they still tasted OK.",
+      "Can I have another cookie, please?",
+      "These cookies are still warm!",
+      "There are cookies in the jar. Help yourself.",
+      "My grandma makes the best chocolate cookies."
+    ]
+  },
+  {
+    "id": "333",
+    "ukrainian": "цукерка",
+    "english": "candy",
+    "british": [
+      "sweet",
+      "sweets"
+    ],
+    "phrases": [
+      "I ate too much candy, and now I feel sick.",
+      "Do you want a piece of candy?",
+      "My brother hid all his candy from me.",
+      "This candy is so sour!",
+      "We got lots of candy on Halloween.",
+      "Candy is bad for your teeth."
+    ]
+  },
+  {
+    "id": "708",
+    "ukrainian": "шоколад",
+    "english": "chocolate",
+    "phrases": [
+      "Who ate all my chocolate?",
+      "Chocolate is bad for dogs.",
+      "I can't stop eating this chocolate!",
+      "My chocolate melted in the sun.",
+      "Would you like milk or dark chocolate?",
+      "The baby got chocolate in her hair."
+    ]
+  },
+  {
+    "id": "536",
+    "ukrainian": "кава",
+    "english": "coffee",
+    "phrases": [
+      "My parents can't start the day without coffee.",
+      "I like the smell of coffee, but I hate the taste.",
+      "Mom spilled her coffee on the laptop.",
+      "Do you want milk in your coffee?",
+      "Don't talk to Dad before his first coffee!",
+      "They're having coffee in the garden."
+    ]
+  },
+  {
+    "id": "1140",
+    "ukrainian": "пекти",
+    "english": "bake",
+    "phrases": [
+      "Let's bake some cookies!",
+      "My grandma bakes bread every week.",
+      "Bake it for thirty minutes.",
+      "Who baked this cake?",
+      "I love baking with my mom.",
+      "We baked a pie for our new neighbors."
+    ]
+  },
+  {
+    "id": "1139",
+    "ukrainian": "смажити",
+    "english": "fry",
+    "phrases": [
+      "Dad is frying some eggs.",
+      "Fry the potatoes until they're brown.",
+      "Do you want your egg boiled or fried?",
+      "I'm learning to fry pancakes.",
+      "Don't fry it for too long.",
+      "We caught a fish and fried it for dinner."
+    ]
+  },
+  {
+    "id": "367",
+    "ukrainian": "змішувати",
+    "english": "mix",
+    "alternatives": [
+      "stir"
+    ],
+    "phrases": [
+      "Mix the eggs and the sugar in a bowl.",
+      "If you mix red and yellow, you get orange.",
+      "Oil and water don't mix.",
+      "Just add water and mix.",
+      "I mixed all the paints together and got brown.",
+      "Don't mix the white clothes with the red ones!"
+    ]
+  },
+  {
+    "id": "371",
+    "ukrainian": "солодкий",
+    "english": "sweet",
+    "phrases": [
+      "This orange isn't very sweet.",
+      "I don't like sweet popcorn. I like it salty.",
+      "That's so sweet of you!",
+      "The cake is a bit too sweet for me.",
+      "These grapes are much sweeter than the ones we bought yesterday.",
+      "What a sweet puppy!"
+    ]
+  },
+  {
+    "id": "1064",
+    "ukrainian": "дуже смачний",
+    "english": "delicious",
+    "alternatives": [
+      "tasty",
+      "yummy"
+    ],
+    "phrases": [
+      "This is delicious! What's in it?",
+      "Dinner was delicious, thank you.",
+      "Something smells delicious.",
+      "Your grandma's pies are delicious.",
+      "We had a delicious lunch by the sea.",
+      "It looks strange, but it's delicious."
+    ]
+  },
+  {
+    "id": "885",
+    "ukrainian": "свіжий",
+    "english": "fresh",
+    "phrases": [
+      "This bread is so fresh that it's still warm.",
+      "Is this milk fresh?",
+      "I need some fresh air.",
+      "These eggs are fresh from the farm.",
+      "Put some fresh water in the dog's bowl.",
+      "Do you have any fresh fish today?"
+    ]
+  },
+  {
+    "id": "1166",
+    "ukrainian": "рецепт",
+    "english": "recipe",
+    "phrases": [
+      "This is my grandma's secret recipe.",
+      "Can you send me the recipe for these cookies?",
+      "We didn't follow the recipe, but it was still good.",
+      "The recipe says to add two eggs.",
+      "I found an easy recipe for pancakes.",
+      "Do you have a recipe without nuts?"
+    ]
+  },
+  {
+    "id": "894",
+    "ukrainian": "меню; список варіантів",
+    "english": "menu",
+    "phrases": [
+      "Can we see the menu, please?",
+      "Is there a kids' menu?",
+      "I always choose the same thing from the menu.",
+      "The menu was only in French!",
+      "Click on the menu in the top corner.",
+      "There's nothing on the menu that I like."
+    ]
+  },
+  {
+    "id": "385",
+    "ukrainian": "достатньо",
+    "english": "enough",
+    "phrases": [
+      "Is there enough cake for everyone?",
+      "I didn't get enough sleep last night.",
+      "You're not old enough to watch this.",
+      "We don't have enough chairs.",
+      "That's enough! Stop fighting!",
+      "The water isn't warm enough for me."
+    ]
+  },
+  {
+    "id": "1130",
+    "ukrainian": "багато (часу, води, грошей)",
+    "english": "much",
+    "alternatives": [
+      "a lot"
+    ],
+    "phrases": [
+      "How much does it cost?",
+      "We don't have much time.",
+      "I miss my old school so much!",
+      "I don't eat much meat.",
+      "There's too much salt in this.",
+      "It's much warmer today."
+    ]
+  },
+  {
+    "id": "497",
+    "ukrainian": "кілька (небагато, мало)",
+    "english": "few",
+    "phrases": [
+      "I'll be there in a few minutes.",
+      "I've got a few questions.",
+      "Can I borrow a few pens?",
+      "Very few people know about this beach.",
+      "We stayed there for a few days.",
+      "He invited a few friends to his house."
+    ]
+  },
+  {
+    "id": "495",
+    "ukrainian": "менше (менша кількість, меншою мірою)",
+    "english": "less",
+    "phrases": [
+      "I should spend less time on my phone.",
+      "It costs less if you buy it online.",
+      "We've got less than an hour.",
+      "Next time, use less salt.",
+      "There was less traffic than usual.",
+      "I have less homework than my brother."
+    ]
+  },
+  {
+    "id": "1049",
+    "ukrainian": "ресторан",
+    "english": "restaurant",
+    "phrases": [
+      "Let's go to a restaurant for my birthday.",
+      "This restaurant makes the best pizza in town.",
+      "The restaurant was full, so we went home.",
+      "My cousin works in a restaurant kitchen.",
+      "We always go to the same restaurant.",
+      "Is there a good restaurant near the hotel?"
+    ]
+  },
+  {
+    "id": "730",
+    "ukrainian": "офіціант",
+    "english": "waiter",
+    "alternatives": [
+      "server"
+    ],
+    "phrases": [
+      "The waiter dropped all the plates!",
+      "Let's ask the waiter for the menu.",
+      "The waiter forgot my drink.",
+      "My brother is working as a waiter this summer.",
+      "We gave the waiter a tip.",
+      "Excuse me, are you our waiter?"
+    ]
+  },
+  {
+    "id": "693",
+    "ukrainian": "насолоджуватися",
+    "english": "enjoy",
+    "phrases": [
+      "Enjoy your meal!",
+      "Did you enjoy the film?",
+      "I really enjoyed your party.",
+      "She enjoys being on her own.",
+      "Enjoy your vacation!",
+      "I don't enjoy getting up early."
+    ]
+  },
+  {
+    "id": "1041",
+    "ukrainian": "різати",
+    "english": "cut",
+    "phrases": [
+      "Can you cut the cake?",
+      "I cut my knee on a sharp rock.",
+      "She cut her hair really short.",
+      "Who cut a hole in my jeans?",
+      "Dad is cutting the grass.",
+      "These scissors don't cut very well."
+    ]
+  },
+  {
+    "id": "469",
+    "ukrainian": "різний; несхожий; інакший",
+    "english": "different",
+    "phrases": [
+      "You look different today. Is it your hair?",
+      "My sister and I are completely different.",
+      "This one tastes different.",
+      "Let's try something different today.",
+      "It's the same shirt, but in a different color.",
+      "Things were different when my grandma was young."
+    ]
+  },
+  {
+    "id": "384",
+    "ukrainian": "такий самий (однаковий)",
+    "english": "same",
+    "phrases": [
+      "We have the same shoes!",
+      "I had the same dream again last night.",
+      "My best friend and I go to the same school.",
+      "We were born on the same day.",
+      "I'll have the same, please.",
+      "It's not the same without you."
+    ]
+  },
+  {
+    "id": "658",
+    "ukrainian": "пиріг",
+    "english": "pie",
+    "phrases": [
+      "I'd like a piece of apple pie, please.",
+      "The pie is still hot, so wait a bit.",
+      "My brother ate half the pie!",
+      "What's in this pie?",
+      "We made a pie with cherries from our tree.",
+      "Nobody makes a pie like my grandma."
+    ]
+  },
+  {
+    "id": "659",
+    "ukrainian": "млинець",
+    "english": "pancake",
+    "phrases": [
+      "I can eat six pancakes!",
+      "Dad threw the pancake in the air, and it hit the ceiling.",
+      "The first pancake is always the worst.",
+      "Do you want syrup on your pancakes?",
+      "We always have pancakes on Sundays.",
+      "The dog got the last pancake."
+    ]
+  }
+]

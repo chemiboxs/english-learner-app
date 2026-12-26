@@ -1,0 +1,210 @@
+[
+  {
+    "id": "5078",
+    "tip": "Borrow — взяти в когось на час. Lend — дати комусь на час.",
+    "words": [
+      {
+        "english": "borrow",
+        "ukrainian": "позичити (взяти в когось)",
+        "phrases": [
+          "Can I borrow your pen?",
+          "I borrow books from the library.",
+          "May I borrow your bike for an hour?",
+          "He wants to borrow money from me."
+        ]
+      },
+      {
+        "english": "lend",
+        "ukrainian": "позичити (дати комусь)",
+        "phrases": [
+          "Can you lend me your pen?",
+          "I'll lend you my umbrella.",
+          "Please lend him some money.",
+          "My brother won't lend me his bike."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5079",
+    "tip": "Learn — вчитися самому. Teach — навчати інших.",
+    "words": [
+      {
+        "english": "learn",
+        "ukrainian": "вчитися, вивчати",
+        "phrases": [
+          "I want to learn how to swim.",
+          "Children learn very fast.",
+          "I learn a lot from my teacher.",
+          "Most babies learn to walk at age one."
+        ]
+      },
+      {
+        "english": "teach",
+        "ukrainian": "навчати (когось)",
+        "phrases": [
+          "Can you teach me how to swim?",
+          "My parents teach children at a school.",
+          "I want to teach my dog a trick.",
+          "Who will teach us math this year?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5080",
+    "tip": "Remember — пам'ятати самому. Remind — нагадати комусь: remind me.",
+    "words": [
+      {
+        "english": "remember",
+        "ukrainian": "пам'ятати",
+        "phrases": [
+          "I can't remember his name.",
+          "Do you remember our first day at school?",
+          "Remember to lock the door!",
+          "I'll always remember this trip."
+        ]
+      },
+      {
+        "english": "remind",
+        "ukrainian": "нагадувати (комусь)",
+        "phrases": [
+          "Please remind me to call Grandma.",
+          "Can you remind him about the party?",
+          "I'll remind you tomorrow.",
+          "Don't forget to remind us!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5081",
+    "tip": "Miss — запізнитися на щось; сумувати за кимось. Lose — загубити; програти.",
+    "words": [
+      {
+        "english": "miss",
+        "ukrainian": "пропустити, запізнитися; сумувати",
+        "phrases": [
+          "Hurry, or we'll miss the bus!",
+          "I miss my grandma when she's away.",
+          "Don't miss the first lesson.",
+          "Come home soon, we miss you!"
+        ]
+      },
+      {
+        "english": "lose",
+        "ukrainian": "загубити; програти",
+        "phrases": [
+          "Don't lose your keys!",
+          "If you lose, don't cry. It's only a game!",
+          "Hold on to your ticket, or you'll lose it.",
+          "Did you lose a tooth?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5082",
+    "tip": "Come — рухатися СЮДИ, до мене. Go — рухатися ТУДИ, звідси.",
+    "words": [
+      {
+        "english": "come",
+        "ukrainian": "приходити (сюди)",
+        "phrases": [
+          "Come here and sit next to me!",
+          "Can you come to my house today?",
+          "Can you come and help me?",
+          "When will you come back to us?"
+        ]
+      },
+      {
+        "english": "go",
+        "ukrainian": "іти, їхати (туди)",
+        "phrases": [
+          "Let's go to the zoo.",
+          "It's late, I have to go.",
+          "Go away and leave me alone!",
+          "Where did everybody go?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5083",
+    "tip": "Win — виграти гру чи приз. Beat — перемогти КОГОСЬ: beat him, beat the team.",
+    "words": [
+      {
+        "english": "win",
+        "ukrainian": "виграти (гру, приз)",
+        "phrases": [
+          "I want to win the game.",
+          "Did you win a prize?",
+          "Which team will win the cup?",
+          "You can't win every time."
+        ]
+      },
+      {
+        "english": "beat",
+        "ukrainian": "перемогти (когось)",
+        "phrases": [
+          "I can beat you at chess.",
+          "Nobody can beat our team.",
+          "My sister always tries to beat me.",
+          "We have to beat them this time!"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5084",
+    "tip": "Bored — мені нудно. Boring — щось нудне: фільм, урок.",
+    "words": [
+      {
+        "english": "bored",
+        "ukrainian": "знуджений (мені нудно)",
+        "phrases": [
+          "I'm bored, let's play something.",
+          "The children were bored on the long trip.",
+          "Are you bored?",
+          "I get bored when it rains."
+        ]
+      },
+      {
+        "english": "boring",
+        "ukrainian": "нудний (фільм, урок)",
+        "phrases": [
+          "This movie is so boring!",
+          "It was a long and boring trip.",
+          "I don't want to read this boring book.",
+          "That game looks boring."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5085",
+    "tip": "Many — те, що можна порахувати: many apples. Much — те, що не рахуємо: much water.",
+    "words": [
+      {
+        "english": "much",
+        "ukrainian": "багато (не можна порахувати)",
+        "phrases": [
+          "How much water do you drink?",
+          "There isn't much milk left.",
+          "Don't eat so much sugar.",
+          "We don't have much time."
+        ]
+      },
+      {
+        "english": "many",
+        "ukrainian": "багато (можна порахувати)",
+        "phrases": [
+          "How many brothers do you have?",
+          "There are many stars in the sky.",
+          "I don't have many friends here.",
+          "She has too many shoes."
+        ]
+      }
+    ]
+  }
+]
